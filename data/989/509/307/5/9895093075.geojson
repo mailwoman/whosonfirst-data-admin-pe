@@ -9,7 +9,20 @@
     "geom:bbox":"-71.58151,-16.32369,-71.58151,-16.32369",
     "geom:latitude":-16.32369,
     "geom:longitude":-71.58151,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Cono Norte",
+    "gn:country_code":"PE",
+    "gn:dem":2593,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157065,
+    "gn:latitude":-16.32369,
+    "gn:longitude":-71.58151,
+    "gn:modification_date":"2020-05-07",
+    "gn:name":"Cono Norte",
     "gn:population":47347,
+    "gn:timezone":"America/Lima",
     "iso:country":"PE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421198069 (Arequipa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157065: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157065"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093075,
-    "wof:lastmodified":1795747158,
+    "wof:lastmodified":1795933033,
     "wof:name":"Cono Norte",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

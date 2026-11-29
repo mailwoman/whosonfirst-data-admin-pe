@@ -9,7 +9,20 @@
     "geom:bbox":"-74.53774,-8.39818,-74.53774,-8.39818",
     "geom:latitude":-8.39818,
     "geom:longitude":-74.53774,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"2501",
+    "gn:asciiname":"San Fernando",
+    "gn:country_code":"PE",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157037,
+    "gn:latitude":-8.39818,
+    "gn:longitude":-74.53774,
+    "gn:modification_date":"2020-05-07",
+    "gn:name":"San Fernando",
     "gn:population":67844,
+    "gn:timezone":"America/Lima",
     "iso:country":"PE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421171957 (Coronel Portillo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157037"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093072,
-    "wof:lastmodified":1795747158,
+    "wof:lastmodified":1795933033,
     "wof:name":"San Fernando",
     "wof:parent_id":421171957,
     "wof:placetype":"locality",

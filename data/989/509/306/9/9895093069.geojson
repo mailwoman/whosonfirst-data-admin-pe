@@ -9,7 +9,20 @@
     "geom:bbox":"-76.97335,-12.05048,-76.97335,-12.05048",
     "geom:latitude":-12.05048,
     "geom:longitude":-76.97335,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1501",
+    "gn:asciiname":"Santa Anita - Los Ficus",
+    "gn:country_code":"PE",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157007,
+    "gn:latitude":-12.05048,
+    "gn:longitude":-76.97335,
+    "gn:modification_date":"2020-05-07",
+    "gn:name":"Santa Anita - Los Ficus",
     "gn:population":184614,
+    "gn:timezone":"America/Lima",
     "iso:country":"PE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421202549 (Lima), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157007: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157007"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093069,
-    "wof:lastmodified":1795747158,
+    "wof:lastmodified":1795933033,
     "wof:name":"Santa Anita - Los Ficus",
     "wof:parent_id":421202549,
     "wof:placetype":"locality",
