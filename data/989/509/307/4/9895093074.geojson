@@ -9,7 +9,20 @@
     "geom:bbox":"-77.53045,-9.51656,-77.53045,-9.51656",
     "geom:latitude":-9.51656,
     "geom:longitude":-77.53045,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Centenario",
+    "gn:country_code":"PE",
+    "gn:dem":3039,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157064,
+    "gn:latitude":-9.51656,
+    "gn:longitude":-77.53045,
+    "gn:modification_date":"2020-05-07",
+    "gn:name":"Centenario",
     "gn:population":47581,
+    "gn:timezone":"America/Lima",
     "iso:country":"PE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421187921 (Huaraz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157064: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157064"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093074,
-    "wof:lastmodified":1795747158,
+    "wof:lastmodified":1795933033,
     "wof:name":"Centenario",
     "wof:parent_id":421187921,
     "wof:placetype":"locality",

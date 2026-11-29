@@ -9,7 +9,20 @@
     "geom:bbox":"-71.52724,-16.37057,-71.52724,-16.37057",
     "geom:latitude":-16.37057,
     "geom:longitude":-71.52724,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Selva Alegre",
+    "gn:country_code":"PE",
+    "gn:dem":2455,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157128,
+    "gn:latitude":-16.37057,
+    "gn:longitude":-71.52724,
+    "gn:modification_date":"2020-05-09",
+    "gn:name":"Selva Alegre",
     "gn:population":72696,
+    "gn:timezone":"America/Lima",
     "iso:country":"PE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421198069 (Arequipa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157128"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093078,
-    "wof:lastmodified":1795747158,
+    "wof:lastmodified":1795933033,
     "wof:name":"Selva Alegre",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",
