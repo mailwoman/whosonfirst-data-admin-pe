@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.54794,-13.29391,-74.50794,-13.25391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539108809408: \"8d0eca03-5962-4ce7-bd7a-57edfd15e4a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8679695
+        "gn:id":8679695,
+        "ovtr:id":"8d0eca03-5962-4ce7-bd7a-57edfd15e4a9"
     },
     "wof:country":"PE",
     "wof:geomhash":"ee2a7d2f4f2cdeb5802b39204b208726",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226226115,
-    "wof:lastmodified":1566677516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Minascorral",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

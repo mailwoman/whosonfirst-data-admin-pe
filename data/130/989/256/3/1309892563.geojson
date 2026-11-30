@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.33667,-12.30264,-75.29667,-12.26264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492953707145: \"15909482-3873-4caa-bbb3-657182090b33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3925983
+        "gn:id":3925983,
+        "ovtr:id":"15909482-3873-4caa-bbb3-657182090b33"
     },
     "wof:country":"PE",
     "wof:geomhash":"c1e7be71512ebcbf73d0cb66bec1b13f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309892563,
-    "wof:lastmodified":1566676454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vista Allegre",
     "wof:parent_id":1108694037,
     "wof:placetype":"locality",

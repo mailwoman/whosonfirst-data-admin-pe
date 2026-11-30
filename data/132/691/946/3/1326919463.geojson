@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.82427,-12.37935,-74.78427,-12.33935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252777154616: \"c104b153-ca16-4564-acf0-9fabebaae875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664169
+        "gn:id":8664169,
+        "ovtr:id":"c104b153-ca16-4564-acf0-9fabebaae875"
     },
     "wof:country":"PE",
     "wof:geomhash":"7bf3ca2e1a36449c9628e1166ad59012",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326919463,
-    "wof:lastmodified":1566673988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marcupata",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

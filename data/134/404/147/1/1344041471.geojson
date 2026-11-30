@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.90073,-12.68462,-74.86073,-12.64462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746654814652: \"b068f896-7e8d-4e67-9676-22d04596a8d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662668
+        "gn:id":8662668,
+        "ovtr:id":"b068f896-7e8d-4e67-9676-22d04596a8d6"
     },
     "wof:country":"PE",
     "wof:geomhash":"1bc61ff7f56c3df1739c930649759539",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344041471,
-    "wof:lastmodified":1566674400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huanas Pampa",
     "wof:parent_id":421175167,
     "wof:placetype":"locality",

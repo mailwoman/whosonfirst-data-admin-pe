@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.35917,-13.66889,-73.31917,-13.62889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804411331998: \"9856fbd9-ed4c-4e10-9241-27e73b83b669\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308304
+        "gn:id":6308304,
+        "ovtr:id":"9856fbd9-ed4c-4e10-9241-27e73b83b669"
     },
     "wof:country":"PE",
     "wof:geomhash":"55a397acff996be95b1d29abcf8fef76",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343763335,
-    "wof:lastmodified":1566674258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poltoccsa",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

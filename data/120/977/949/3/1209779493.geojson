@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.22861,-2.31833,-74.18861,-2.27833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729016662577: \"2a94df40-2f3c-446e-9456-fe2a7feb1e2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6277046
+        "gn:id":6277046,
+        "ovtr:id":"2a94df40-2f3c-446e-9456-fe2a7feb1e2a"
     },
     "wof:country":"PE",
     "wof:geomhash":"8bccb8598b9594f409f6fb629d64e8b2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209779493,
-    "wof:lastmodified":1566675389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muchavista",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

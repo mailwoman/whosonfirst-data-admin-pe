@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.37583,-13.70855,-73.33583,-13.66855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197760534266: \"95a19945-020f-45e6-8a0a-b2eeb54b8634\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308313
+        "gn:id":6308313,
+        "ovtr:id":"95a19945-020f-45e6-8a0a-b2eeb54b8634"
     },
     "wof:country":"PE",
     "wof:geomhash":"da58c53d051318bda394b90f84d58f0a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343360005,
-    "wof:lastmodified":1566674061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patacocha",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

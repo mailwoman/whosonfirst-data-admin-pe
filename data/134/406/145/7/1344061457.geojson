@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.23223,-13.31193,-74.19223,-13.27193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394817427116: \"920d0975-4340-45da-93ad-a4aedeae0cfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947125
+        "gn:id":3947125,
+        "ovtr:id":"920d0975-4340-45da-93ad-a4aedeae0cfd"
     },
     "wof:country":"PE",
     "wof:geomhash":"eede8129d3d84271103f05eeb8f3f3e3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344061457,
-    "wof:lastmodified":1566674195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atongana",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

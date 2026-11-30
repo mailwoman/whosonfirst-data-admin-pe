@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.05163,-9.13741,-78.01163,-9.09741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663398541991: \"99e2aa62-3e9a-435e-9b9c-abe8a8f47d1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3699881
+        "gn:id":3699881,
+        "ovtr:id":"99e2aa62-3e9a-435e-9b9c-abe8a8f47d1c"
     },
     "wof:country":"PE",
     "wof:geomhash":"d1ea10a5a73e946c3c676667665ddf83",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242983399,
-    "wof:lastmodified":1566676904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Achacuas",
     "wof:parent_id":421170661,
     "wof:placetype":"locality",

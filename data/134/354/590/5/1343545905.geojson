@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.05722,-13.46167,-72.01722,-13.42167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449670915119: \"1ae6637c-1ebd-4431-ad40-179739bd3e93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -109,7 +115,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6393479
+        "gn:id":6393479,
+        "ovtr:id":"1ae6637c-1ebd-4431-ad40-179739bd3e93"
     },
     "wof:country":"PE",
     "wof:geomhash":"f81d555235444c40ffdc0848867d29bf",
@@ -123,7 +130,7 @@
         }
     ],
     "wof:id":1343545905,
-    "wof:lastmodified":1566674086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coricancha",
     "wof:parent_id":421183001,
     "wof:placetype":"locality",

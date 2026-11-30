@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.72186,-11.65376,-74.68186,-11.61376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510291987510: \"51c1744a-e363-40d6-b61b-8e5a9cc8d9b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6307388
+        "gn:id":6307388,
+        "ovtr:id":"51c1744a-e363-40d6-b61b-8e5a9cc8d9b4"
     },
     "wof:country":"PE",
     "wof:geomhash":"57758851cf4879be2743550f609b997b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276750601,
-    "wof:lastmodified":1566674934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hatunhuasi",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

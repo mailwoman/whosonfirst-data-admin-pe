@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.59213,-12.16543,-74.55213,-12.12543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8652061828122: \"4d9c20c3-2c05-465f-81ae-2718641419e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8665102
+        "gn:id":8665102,
+        "ovtr:id":"4d9c20c3-2c05-465f-81ae-2718641419e5"
     },
     "wof:country":"PE",
     "wof:geomhash":"facbf35eec3497a7e6cb76c4b4d182e1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243161371,
-    "wof:lastmodified":1566676948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uchuysihuis",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.72694,-8.0175,-77.68694,-7.9775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510581276560: \"658f596b-52b0-4117-b2e2-f73396084e44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3744414
+        "gn:id":3744414,
+        "ovtr:id":"658f596b-52b0-4117-b2e2-f73396084e44"
     },
     "wof:country":"PE",
     "wof:geomhash":"e8b99124aff7ae2d6a391e5c8498ae41",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343540347,
-    "wof:lastmodified":1566674088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ushnobal",
     "wof:parent_id":1108693885,
     "wof:placetype":"locality",

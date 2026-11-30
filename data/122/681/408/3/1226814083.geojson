@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.2814,-9.93926,-75.2414,-9.89926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890655528607: \"ea3067c6-0c9a-47f7-baeb-830b72b646f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693220
+        "gn:id":3693220,
+        "ovtr:id":"ea3067c6-0c9a-47f7-baeb-830b72b646f6"
     },
     "wof:country":"PE",
     "wof:geomhash":"06e10f1a21fb7f3c72da6969cad305d0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226814083,
-    "wof:lastmodified":1566677305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto Mairo",
     "wof:parent_id":421175175,
     "wof:placetype":"locality",

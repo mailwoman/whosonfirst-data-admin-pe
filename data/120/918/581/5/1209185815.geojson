@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.18961,-3.52635,-72.14961,-3.48635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057301004574: \"bfb4c569-2607-45d8-b059-6aabaed0bccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6395465
+        "gn:id":6395465,
+        "ovtr:id":"bfb4c569-2607-45d8-b059-6aabaed0bccd"
     },
     "wof:country":"PE",
     "wof:geomhash":"36e890292dbe0db9754a7fe2194956ab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209185815,
-    "wof:lastmodified":1566675583,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose de Orosa",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

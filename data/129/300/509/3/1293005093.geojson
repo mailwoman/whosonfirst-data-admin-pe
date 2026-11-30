@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.42,-13.98667,-74.38,-13.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375317064634: \"e1f08e3f-d2b7-4bb0-b6e1-5b3da9641164\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927402
+        "gn:id":3927402,
+        "ovtr:id":"e1f08e3f-d2b7-4bb0-b6e1-5b3da9641164"
     },
     "wof:country":"PE",
     "wof:geomhash":"ee958e8ad5f7a6d94594cdb9a3381a0c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293005093,
-    "wof:lastmodified":1566674520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tipiorcco",
     "wof:parent_id":1108693939,
     "wof:placetype":"locality",

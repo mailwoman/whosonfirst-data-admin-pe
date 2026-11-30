@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.7462,-13.54592,-73.7062,-13.50592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150817138463: \"784cd83e-d5d7-4e63-8c55-0403d0ca4a7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6374631
+        "gn:id":6374631,
+        "ovtr:id":"784cd83e-d5d7-4e63-8c55-0403d0ca4a7a"
     },
     "wof:country":"PE",
     "wof:geomhash":"458e7b90fd9cacc5ef8fdb2bc2c7927a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209616445,
-    "wof:lastmodified":1566675484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huancamara",
     "wof:parent_id":421194079,
     "wof:placetype":"locality",

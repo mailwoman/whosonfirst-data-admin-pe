@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.41031,-11.17421,-75.37031,-11.13421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099336091327: \"116fadbc-6739-4a10-bd8f-439bac3a6682\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6560677
+        "gn:id":6560677,
+        "ovtr:id":"116fadbc-6739-4a10-bd8f-439bac3a6682"
     },
     "wof:country":"PE",
     "wof:geomhash":"50312cf3762a485c10833fc4cea93e5e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243148803,
-    "wof:lastmodified":1566676771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Challhuapuquio",
     "wof:parent_id":421187849,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.23694,-9.4648,-78.19694,-9.4248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874722739035: \"644a921b-4dc3-4bd5-8f64-2d56922cd8ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3699225
+        "gn:id":3699225,
+        "ovtr:id":"644a921b-4dc3-4bd5-8f64-2d56922cd8ae"
     },
     "wof:country":"PE",
     "wof:geomhash":"c42f4349bf5386d96668cb2997a4965f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209108343,
-    "wof:lastmodified":1566675640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buena Vista Baja",
     "wof:parent_id":1108694019,
     "wof:placetype":"locality",

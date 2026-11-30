@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.35583,-13.75194,-73.31583,-13.71194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415968461948: \"0a7256d4-0c91-4e5f-8bc0-09db0695e6cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308384
+        "gn:id":6308384,
+        "ovtr:id":"0a7256d4-0c91-4e5f-8bc0-09db0695e6cd"
     },
     "wof:country":"PE",
     "wof:geomhash":"fcbe49e8c6effd745fa3775ae30d7cc3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343958791,
-    "wof:lastmodified":1566674287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuncayuc",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

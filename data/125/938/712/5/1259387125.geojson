@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.03667,-13.52,-73.99667,-13.48",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347967222975: \"04b7bbe6-da0a-4a65-a095-e6319a91d56c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926035
+        "gn:id":3926035,
+        "ovtr:id":"04b7bbe6-da0a-4a65-a095-e6319a91d56c"
     },
     "wof:country":"PE",
     "wof:geomhash":"33bc84a8aec2d94e6ceb1a19af07e90e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259387125,
-    "wof:lastmodified":1566677003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viscacha Pata",
     "wof:parent_id":1108693943,
     "wof:placetype":"locality",

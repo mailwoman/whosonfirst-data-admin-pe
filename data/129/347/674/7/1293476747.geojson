@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.27309,-10.87242,-75.23309,-10.83242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399265672861: \"be791328-d2e8-44b9-b8cb-f49d599a22d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6564157
+        "gn:id":6564157,
+        "ovtr:id":"be791328-d2e8-44b9-b8cb-f49d599a22d2"
     },
     "wof:country":"PE",
     "wof:geomhash":"4493b128366aaea70d702bd6fd1006c2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293476747,
-    "wof:lastmodified":1566674660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Rosa de Puninas",
     "wof:parent_id":421187849,
     "wof:placetype":"locality",

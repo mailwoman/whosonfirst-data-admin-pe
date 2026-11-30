@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.97477,-12.60199,-74.93477,-12.56199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024503293125: \"bd0969a1-1267-4078-bf40-06ad9e8cb965\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662824
+        "gn:id":8662824,
+        "ovtr:id":"bd0969a1-1267-4078-bf40-06ad9e8cb965"
     },
     "wof:country":"PE",
     "wof:geomhash":"199f69292c228ce162a65b04e78f6a7b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225829191,
-    "wof:lastmodified":1566677673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanaccollpa",
     "wof:parent_id":421175167,
     "wof:placetype":"locality",

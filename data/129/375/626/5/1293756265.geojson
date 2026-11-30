@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.50866,-12.07472,-76.46866,-12.03472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701657528740: \"a4b367c9-5085-49e1-9e06-cf580dca768d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932613
+        "gn:id":3932613,
+        "ovtr:id":"a4b367c9-5085-49e1-9e06-cf580dca768d"
     },
     "wof:country":"PE",
     "wof:geomhash":"de34e3e968b2bf5532a1e168eb73e306",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293756265,
-    "wof:lastmodified":1566674874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payacache",
     "wof:parent_id":1108693967,
     "wof:placetype":"locality",

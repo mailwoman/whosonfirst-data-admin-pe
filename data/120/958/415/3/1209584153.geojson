@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.6468,-17.36086,-69.6068,-17.32086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622489237204: \"5d696f7f-2ede-4f5b-b512-80d8f33b253d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3928677
+        "gn:id":3928677,
+        "ovtr:id":"5d696f7f-2ede-4f5b-b512-80d8f33b253d"
     },
     "wof:country":"PE",
     "wof:geomhash":"38d16e4a234f6995df55b1d24a25841b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209584153,
-    "wof:lastmodified":1566675523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sicullani",
     "wof:parent_id":1108694033,
     "wof:placetype":"locality",

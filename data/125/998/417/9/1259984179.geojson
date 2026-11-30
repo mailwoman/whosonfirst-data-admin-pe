@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.23667,-13.55333,-74.19667,-13.51333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898516220534: \"ea1fe215-8f30-4920-8ba5-fd1c9f41ba8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932366
+        "gn:id":3932366,
+        "ovtr:id":"ea1fe215-8f30-4920-8ba5-fd1c9f41ba8d"
     },
     "wof:country":"PE",
     "wof:geomhash":"8f7dc9b0b615e760bbe49fcc9197b3ea",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259984179,
-    "wof:lastmodified":1566677016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pichuycucho",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

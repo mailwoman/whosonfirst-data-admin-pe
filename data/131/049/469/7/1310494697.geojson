@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.85279,-14.47167,-74.81279,-14.43167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638663013335: \"cdf7ac31-2ee5-4b40-b05d-26e2d2004b52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944824
+        "gn:id":3944824,
+        "ovtr:id":"cdf7ac31-2ee5-4b40-b05d-26e2d2004b52"
     },
     "wof:country":"PE",
     "wof:geomhash":"314b9cde4e40164a309c0112b38cc6d3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310494697,
-    "wof:lastmodified":1566675986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerenayoc",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

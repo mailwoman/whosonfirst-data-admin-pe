@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.54378,-17.39666,-70.50378,-17.35666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175060348770: \"45397b4f-624b-4795-b2bb-e8141257b464\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946013
+        "gn:id":3946013,
+        "ovtr:id":"45397b4f-624b-4795-b2bb-e8141257b464"
     },
     "wof:country":"PE",
     "wof:geomhash":"b1d45e5624956e22676c91623ccce027",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310669267,
-    "wof:lastmodified":1566676162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calumbraya",
     "wof:parent_id":1108694029,
     "wof:placetype":"locality",

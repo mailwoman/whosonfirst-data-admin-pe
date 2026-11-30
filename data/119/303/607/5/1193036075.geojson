@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.74017,-9.74394,-76.70017,-9.70394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663046125234: \"056cb006-8269-484c-abf6-d3ed7ae5eeab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6665944
+        "gn:id":6665944,
+        "ovtr:id":"056cb006-8269-484c-abf6-d3ed7ae5eeab"
     },
     "wof:country":"PE",
     "wof:geomhash":"aa01828fe079e72ca71ef246ff863b4b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193036075,
-    "wof:lastmodified":1566675735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jachahuain",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

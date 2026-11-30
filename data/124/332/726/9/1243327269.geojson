@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.11794,-2.20547,-74.07794,-2.16547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027302254062: \"3808c1e7-6253-41cd-9cbc-66f8cd7225bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,7 +73,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6277058
+        "gn:id":6277058,
+        "ovtr:id":"3808c1e7-6253-41cd-9cbc-66f8cd7225bd"
     },
     "wof:country":"PE",
     "wof:geomhash":"e071b179cb50b3dac874a39b893dea8b",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1243327269,
-    "wof:lastmodified":1566676813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monteverde",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

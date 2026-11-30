@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.91801,-5.5255,-78.87801,-5.4855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892907427466: \"e9957081-1103-4ea4-8ee8-11e588f82d10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762211
+        "gn:id":3762211,
+        "ovtr:id":"e9957081-1103-4ea4-8ee8-11e588f82d10"
     },
     "wof:country":"PE",
     "wof:geomhash":"4a84b111a8cbbe873ee8640afb31d173",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276788251,
-    "wof:lastmodified":1566675141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altamina",
     "wof:parent_id":421185275,
     "wof:placetype":"locality",

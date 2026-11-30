@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.08862,-17.65418,-70.04862,-17.61418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716494059467: \"3c169838-1c7a-4480-bcdb-987d7396cf78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3940634
+        "gn:id":3940634,
+        "ovtr:id":"3c169838-1c7a-4480-bcdb-987d7396cf78"
     },
     "wof:country":"PE",
     "wof:geomhash":"965dbaf5a57b2b592666e96a0f378ce1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343717873,
-    "wof:lastmodified":1566674251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guacano Chico",
     "wof:parent_id":1108694033,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.05794,-4.63341,-80.01794,-4.59341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617765278134: \"5ea176bf-b31e-41b4-b320-2f1a6a53f269\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3754235
+        "gn:id":3754235,
+        "ovtr:id":"5ea176bf-b31e-41b4-b320-2f1a6a53f269"
     },
     "wof:country":"PE",
     "wof:geomhash":"ebcaa0438fd77450669c39619eb74d99",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226808155,
-    "wof:lastmodified":1566677353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toma Pampa de Quiroz",
     "wof:parent_id":421171561,
     "wof:placetype":"locality",

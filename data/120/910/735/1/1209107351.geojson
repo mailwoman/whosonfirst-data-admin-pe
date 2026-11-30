@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.20333,-14.10333,-72.16333,-14.06333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416610169785: \"b95aa1bf-8ede-4644-aa6e-a58b44e637a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932159
+        "gn:id":3932159,
+        "ovtr:id":"b95aa1bf-8ede-4644-aa6e-a58b44e637a2"
     },
     "wof:country":"PE",
     "wof:geomhash":"e09289d486191e0da56d8f9656a7296f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209107351,
-    "wof:lastmodified":1566675642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pisacasa",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

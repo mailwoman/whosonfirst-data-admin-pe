@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.96934,-7.68013,-78.92934,-7.64013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479336933523: \"2b11bf9f-89d4-4be4-a1c0-add3e6f70f39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693977
+        "gn:id":3693977,
+        "ovtr:id":"2b11bf9f-89d4-4be4-a1c0-add3e6f70f39"
     },
     "wof:country":"PE",
     "wof:geomhash":"09b5721be5ca524545bc95423fcb8610",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293179991,
-    "wof:lastmodified":1566674843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampas de Jaguay",
     "wof:parent_id":421193361,
     "wof:placetype":"locality",

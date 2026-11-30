@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.69699,-6.14458,-79.65699,-6.10458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625521120632: \"e1ed26f8-4912-4151-a9d4-3b1a3dac1b99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3819954
+        "gn:id":3819954,
+        "ovtr:id":"e1ed26f8-4912-4151-a9d4-3b1a3dac1b99"
     },
     "wof:country":"PE",
     "wof:geomhash":"e0f090bdee03eff1a8a2a568b82a612f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226415859,
-    "wof:lastmodified":1566677575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molino del Carmen",
     "wof:parent_id":421187855,
     "wof:placetype":"locality",

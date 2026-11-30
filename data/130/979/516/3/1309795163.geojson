@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.76196,-12.23918,-74.72196,-12.19918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589956840032: \"b06dfb40-c73c-4db7-b351-f8ec1897e47e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664514
+        "gn:id":8664514,
+        "ovtr:id":"b06dfb40-c73c-4db7-b351-f8ec1897e47e"
     },
     "wof:country":"PE",
     "wof:geomhash":"81dd0a28cb75eaa6bbbd4831a8808b2f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309795163,
-    "wof:lastmodified":1566676398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chagueleta",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

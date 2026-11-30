@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.42849,-9.3832,-78.38849,-9.3432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258682525996: \"525471fe-e4c8-4f85-8dcb-08dc167ea86b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -91,7 +97,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3691273
+        "gn:id":3691273,
+        "ovtr:id":"525471fe-e4c8-4f85-8dcb-08dc167ea86b"
     },
     "wof:country":"PE",
     "wof:geomhash":"e6cf5c352bc7eecebf81e458fb0f6f80",
@@ -105,7 +112,7 @@
         }
     ],
     "wof:id":1327042689,
-    "wof:lastmodified":1566673897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tortuga",
     "wof:parent_id":1108694019,
     "wof:placetype":"locality",

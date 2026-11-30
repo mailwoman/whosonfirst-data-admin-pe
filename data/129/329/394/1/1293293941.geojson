@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.50333,-14.38667,-72.46333,-14.34667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830479338592: \"0d72ad78-b1f8-4f3f-bdcf-b2f684537ada\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939297
+        "gn:id":3939297,
+        "ovtr:id":"0d72ad78-b1f8-4f3f-bdcf-b2f684537ada"
     },
     "wof:country":"PE",
     "wof:geomhash":"d665b84caa1aacd0c9589c5bf6b5f87b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293293941,
-    "wof:lastmodified":1566674809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huaraiuito",
     "wof:parent_id":1108693909,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.60985,-16.08697,-71.56985,-16.04697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725289616126: \"c14da608-e944-4566-817d-4dc30c6bc77b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933274
+        "gn:id":3933274,
+        "ovtr:id":"c14da608-e944-4566-817d-4dc30c6bc77b"
     },
     "wof:country":"PE",
     "wof:geomhash":"6f8aefe4f461e397086fc88e188a4bfe",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226651671,
-    "wof:lastmodified":1566677633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampa de Arrieros",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

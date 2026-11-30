@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.41732,-12.63211,-74.37732,-12.59211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498398702739: \"e7f1fd81-be4f-4d04-8a07-9eaf6e7704dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8651188
+        "gn:id":8651188,
+        "ovtr:id":"e7f1fd81-be4f-4d04-8a07-9eaf6e7704dd"
     },
     "wof:country":"PE",
     "wof:geomhash":"d22c6e3ee1d6289f1b620e8222a55098",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360278429,
-    "wof:lastmodified":1566676283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rampalca",
     "wof:parent_id":421184603,
     "wof:placetype":"locality",

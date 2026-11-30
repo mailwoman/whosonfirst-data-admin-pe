@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.15761,-8.96332,-76.11761,-8.92332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444096988804: \"fe99c919-0bb0-41dc-bc75-117f9c44f32a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -103,7 +109,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6672530
+        "gn:id":6672530,
+        "ovtr:id":"fe99c919-0bb0-41dc-bc75-117f9c44f32a"
     },
     "wof:country":"PE",
     "wof:geomhash":"c70ee4956ebff0204cb0164280714b7e",
@@ -117,7 +124,7 @@
         }
     ],
     "wof:id":1360173063,
-    "wof:lastmodified":1566676310,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Isidro",
     "wof:parent_id":421187925,
     "wof:placetype":"locality",

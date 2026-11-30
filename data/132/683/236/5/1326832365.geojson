@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.9236,-8.75761,-77.8836,-8.71761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767939981524: \"9f00fad8-caa1-46ad-898d-72f9584e79d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3690656
+        "gn:id":3690656,
+        "ovtr:id":"9f00fad8-caa1-46ad-898d-72f9584e79d6"
     },
     "wof:country":"PE",
     "wof:geomhash":"bf0ace8f0a10efa9ab9385c8af45e786",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326832365,
-    "wof:lastmodified":1566673943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuramarca",
     "wof:parent_id":421170661,
     "wof:placetype":"locality",

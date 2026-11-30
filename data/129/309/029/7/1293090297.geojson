@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.43274,-12.99004,-74.39274,-12.95004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802011143305: \"9ac5d89f-c816-48fc-966d-681026d9602c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3925841
+        "gn:id":3925841,
+        "ovtr:id":"9ac5d89f-c816-48fc-966d-681026d9602c"
     },
     "wof:country":"PE",
     "wof:geomhash":"c31ee0518288161334ddb52acd5215de",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293090297,
-    "wof:lastmodified":1566674536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanachoje",
     "wof:parent_id":421188721,
     "wof:placetype":"locality",

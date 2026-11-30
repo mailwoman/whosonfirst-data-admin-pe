@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.5188,-9.6251,-76.4788,-9.5851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001881678705: \"7f1e996c-2aef-4ced-a326-22bbcfebf0e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670442
+        "gn:id":6670442,
+        "ovtr:id":"7f1e996c-2aef-4ced-a326-22bbcfebf0e3"
     },
     "wof:country":"PE",
     "wof:geomhash":"f7ec8f7edb41f233b531aee17506ff84",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310283457,
-    "wof:lastmodified":1566676138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanta Coto",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.33066,-8.26934,-77.29066,-8.22934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847001977951: \"317b96bd-9cef-4318-b28c-1988e64f4ee3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6385053
+        "gn:id":6385053,
+        "ovtr:id":"317b96bd-9cef-4318-b28c-1988e64f4ee3"
     },
     "wof:country":"PE",
     "wof:geomhash":"0b862558b8e938ff5bfd4cc17122d685",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344228121,
-    "wof:lastmodified":1566674137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urpaycito",
     "wof:parent_id":421172463,
     "wof:placetype":"locality",

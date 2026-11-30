@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.29339,-13.07618,-74.25339,-13.03618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348568163065: \"8e213f81-5b1f-4846-9670-947665b5f57c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8670058
+        "gn:id":8670058,
+        "ovtr:id":"8e213f81-5b1f-4846-9670-947665b5f57c"
     },
     "wof:country":"PE",
     "wof:geomhash":"3785a1e8a169602b4187d15ceb36f99f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327235963,
-    "wof:lastmodified":1566673852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llamoctachi",
     "wof:parent_id":421188721,
     "wof:placetype":"locality",

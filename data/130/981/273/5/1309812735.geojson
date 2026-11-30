@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.90707,-6.47746,-77.86707,-6.43746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658752735078: \"191aa8fa-9b01-44cf-baf2-a9880dbbd5f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -94,7 +100,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6383336
+        "gn:id":6383336,
+        "ovtr:id":"191aa8fa-9b01-44cf-baf2-a9880dbbd5f7"
     },
     "wof:country":"PE",
     "wof:geomhash":"8dbe067bc8f5e8daabe113e6e754dc97",
@@ -108,7 +115,7 @@
         }
     ],
     "wof:id":1309812735,
-    "wof:lastmodified":1566676466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Graneros",
     "wof:parent_id":421170663,
     "wof:placetype":"locality",

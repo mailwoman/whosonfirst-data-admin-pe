@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.93245,-13.21293,-73.89245,-13.17293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483479954984: \"a45d70a4-9235-41f2-99e0-182e0f9682fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947211
+        "gn:id":3947211,
+        "ovtr:id":"a45d70a4-9235-41f2-99e0-182e0f9682fd"
     },
     "wof:country":"PE",
     "wof:geomhash":"e03173406e3161f56805884b78c91d61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326528551,
-    "wof:lastmodified":1566673960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asnacpampa",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

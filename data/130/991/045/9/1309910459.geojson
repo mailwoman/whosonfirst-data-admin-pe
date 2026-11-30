@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.5119,-12.54154,-74.4719,-12.50154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377167187495: \"eeb40496-8dd2-4dd5-8cb1-a2f05407c6e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8651566
+        "gn:id":8651566,
+        "ovtr:id":"eeb40496-8dd2-4dd5-8cb1-a2f05407c6e4"
     },
     "wof:country":"PE",
     "wof:geomhash":"d95414e1b89479ac5c6d06103e56a16b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309910459,
-    "wof:lastmodified":1566676353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pomaranra",
     "wof:parent_id":421184603,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.52831,-11.45987,-74.48831,-11.41987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586936270555: \"db392bd5-a122-4a51-ae05-82bd4e62c731\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6302916
+        "gn:id":6302916,
+        "ovtr:id":"db392bd5-a122-4a51-ae05-82bd4e62c731"
     },
     "wof:country":"PE",
     "wof:geomhash":"64c67d6d4237db20313a8244a6c84b2b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277156699,
-    "wof:lastmodified":1566675087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nueva Palestina",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

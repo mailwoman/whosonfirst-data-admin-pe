@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.96379,-13.98321,-73.92379,-13.94321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408054169719: \"92d53215-cbd0-4f94-876f-9a53e6b314e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6374484
+        "gn:id":6374484,
+        "ovtr:id":"92d53215-cbd0-4f94-876f-9a53e6b314e0"
     },
     "wof:country":"PE",
     "wof:geomhash":"dd3f3242fdf8687cfd7625ff2b455cc6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243452887,
-    "wof:lastmodified":1566676961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilli Pillu",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

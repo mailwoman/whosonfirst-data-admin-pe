@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.38164,-4.17017,-70.34164,-4.13017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201324077648: \"4cbc49d9-650e-4ae2-8c6f-69a67e6a7dd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828901
+        "gn:id":3828901,
+        "ovtr:id":"4cbc49d9-650e-4ae2-8c6f-69a67e6a7dd3"
     },
     "wof:country":"PE",
     "wof:geomhash":"987fd6c540138fd71668a94fe6833f48",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243245459,
-    "wof:lastmodified":1566676745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pobrealegre",
     "wof:parent_id":421175219,
     "wof:placetype":"locality",

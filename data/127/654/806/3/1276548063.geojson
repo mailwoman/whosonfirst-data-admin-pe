@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.68583,-13.68971,-73.64583,-13.64971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972568464556: \"ec179f58-13a5-4812-b8d4-d676044c482c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938555
+        "gn:id":3938555,
+        "ovtr:id":"ec179f58-13a5-4812-b8d4-d676044c482c"
     },
     "wof:country":"PE",
     "wof:geomhash":"20e101d94345367df886a55b9e6baff6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276548063,
-    "wof:lastmodified":1566675257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huranmarca",
     "wof:parent_id":421194079,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.90037,-15.03647,-69.86037,-14.99647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856743384931: \"abb39e5a-ba9b-4859-b0df-e53218d78c64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932430
+        "gn:id":3932430,
+        "ovtr:id":"abb39e5a-ba9b-4859-b0df-e53218d78c64"
     },
     "wof:country":"PE",
     "wof:geomhash":"c4cdfdc839d6413dc3edef14ca6cb1dc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293647923,
-    "wof:lastmodified":1566674586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pichacane",
     "wof:parent_id":1108693921,
     "wof:placetype":"locality",

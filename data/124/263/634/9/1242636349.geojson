@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.34823,-5.51853,-79.30823,-5.47853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402129185219: \"bd6f9460-f0a5-49ad-9774-bf5a7977f302\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3698697
+        "gn:id":3698697,
+        "ovtr:id":"bd6f9460-f0a5-49ad-9774-bf5a7977f302"
     },
     "wof:country":"PE",
     "wof:geomhash":"fca6e5e1c17a5036c62f28d86cbd8f6b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242636349,
-    "wof:lastmodified":1566676934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cashamano",
     "wof:parent_id":421192883,
     "wof:placetype":"locality",

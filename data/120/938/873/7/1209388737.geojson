@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.25333,-16.37,-69.21333,-16.33",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908121552946: \"28e04d8b-0584-4501-a13a-1ff2c5085565\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936222
+        "gn:id":3936222,
+        "ovtr:id":"28e04d8b-0584-4501-a13a-1ff2c5085565"
     },
     "wof:country":"PE",
     "wof:geomhash":"54ede24d2e8fd49e5ddef6ab7142d7f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209388737,
-    "wof:lastmodified":1566675286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llaquipa",
     "wof:parent_id":421186269,
     "wof:placetype":"locality",

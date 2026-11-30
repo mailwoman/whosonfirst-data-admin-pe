@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.48065,-14.5149,-69.44065,-14.4749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811750470919: \"16be7c3e-f4a3-4501-959e-798ff8c29cd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11558237
+        "gn:id":11558237,
+        "ovtr:id":"16be7c3e-f4a3-4501-959e-798ff8c29cd4"
     },
     "wof:country":"PE",
     "wof:geomhash":"5d886ad5cc0885e4225b2a8b99c29a18",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326904331,
-    "wof:lastmodified":1566673970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kallapapata",
     "wof:parent_id":1108693913,
     "wof:placetype":"locality",

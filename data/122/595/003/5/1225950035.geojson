@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.58204,-17.02923,-71.54204,-16.98923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989350832992: \"0b10c168-f90b-455b-95ac-30c6c4e40e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931048
+        "gn:id":3931048,
+        "ovtr:id":"0b10c168-f90b-455b-95ac-30c6c4e40e58"
     },
     "wof:country":"PE",
     "wof:geomhash":"5963d37b916a47f718500361c09ca767",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225950035,
-    "wof:lastmodified":1566677290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quelgua Chica",
     "wof:parent_id":421182365,
     "wof:placetype":"locality",

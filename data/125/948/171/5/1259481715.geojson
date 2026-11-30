@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.94318,-15.49654,-73.90318,-15.45654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880753499943: \"ff9b2b2f-3513-4de6-9065-8a7e68ccb09b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933916
+        "gn:id":3933916,
+        "ovtr:id":"ff9b2b2f-3513-4de6-9065-8a7e68ccb09b"
     },
     "wof:country":"PE",
     "wof:geomhash":"d3e4041a6ba04649ec5b8c91d20f28bf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259481715,
-    "wof:lastmodified":1566677071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osocucho",
     "wof:parent_id":421194075,
     "wof:placetype":"locality",

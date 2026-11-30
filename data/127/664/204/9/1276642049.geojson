@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.56444,-7.9125,-77.52444,-7.8725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591069109575: \"16068aa4-77c5-4fce-b782-9fe42930caed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3744958
+        "gn:id":3744958,
+        "ovtr:id":"16068aa4-77c5-4fce-b782-9fe42930caed"
     },
     "wof:country":"PE",
     "wof:geomhash":"fb3f0e37ead111fc9015edd867dfc934",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276642049,
-    "wof:lastmodified":1566675193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruz Colorado",
     "wof:parent_id":421172463,
     "wof:placetype":"locality",

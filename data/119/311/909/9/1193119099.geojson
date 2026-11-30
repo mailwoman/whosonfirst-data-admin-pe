@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.44307,-4.15083,-70.40307,-4.11083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599439690726: \"0eb6ac4b-b1c8-4724-9da4-638449bad781\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828902
+        "gn:id":3828902,
+        "ovtr:id":"0eb6ac4b-b1c8-4724-9da4-638449bad781"
     },
     "wof:country":"PE",
     "wof:geomhash":"93d5dc9e756b1e6fd1b97d2e6f18b158",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193119099,
-    "wof:lastmodified":1566675760,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buensuceso",
     "wof:parent_id":421175219,
     "wof:placetype":"locality",

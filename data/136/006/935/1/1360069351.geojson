@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.52293,-12.76204,-74.48293,-12.72204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182042940375: \"924f9749-1b30-42ce-a301-072c3e550c62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661430
+        "gn:id":8661430,
+        "ovtr:id":"924f9749-1b30-42ce-a301-072c3e550c62"
     },
     "wof:country":"PE",
     "wof:geomhash":"697f6c23a202dd88975f65bba99737dd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360069351,
-    "wof:lastmodified":1566676275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carhuacata",
     "wof:parent_id":421184603,
     "wof:placetype":"locality",

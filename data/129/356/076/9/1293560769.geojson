@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.99041,-5.03854,-73.95041,-4.99854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050500930605: \"9e2721b0-5d80-4acc-a741-b645a4d0a647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6307962
+        "gn:id":6307962,
+        "ovtr:id":"9e2721b0-5d80-4acc-a741-b645a4d0a647"
     },
     "wof:country":"PE",
     "wof:geomhash":"c8417227cddf540dd937ecb299b03d64",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293560769,
-    "wof:lastmodified":1566674719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuraccocha",
     "wof:parent_id":1108694055,
     "wof:placetype":"locality",

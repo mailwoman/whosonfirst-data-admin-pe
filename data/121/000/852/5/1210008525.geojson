@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.56818,-7.32573,-78.52818,-7.28573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175007806275: \"caaecd91-9d71-4c33-bf6b-a9943ae272e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3692362
+        "gn:id":3692362,
+        "ovtr:id":"caaecd91-9d71-4c33-bf6b-a9943ae272e8"
     },
     "wof:country":"PE",
     "wof:geomhash":"5bbf5656f9ced0dbf6b5d5d864374135",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210008525,
-    "wof:lastmodified":1566675668,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel de Matara",
     "wof:parent_id":421172423,
     "wof:placetype":"locality",

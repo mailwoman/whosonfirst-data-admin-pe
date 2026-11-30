@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.32955,-15.5038,-69.28955,-15.4638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333636803379: \"0cd350d3-2397-4bbf-a44e-05abdd995028\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945435
+        "gn:id":3945435,
+        "ovtr:id":"0cd350d3-2397-4bbf-a44e-05abdd995028"
     },
     "wof:country":"PE",
     "wof:geomhash":"9764651d5b84315c087a1f5165d4b0d9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327492045,
-    "wof:lastmodified":1566673831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karipuyo",
     "wof:parent_id":421171963,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.4391,-13.51473,-70.3991,-13.47473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330088447029: \"4d4af02e-20b2-45f1-a0ee-868267096146\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936406
+        "gn:id":3936406,
+        "ovtr:id":"4d4af02e-20b2-45f1-a0ee-868267096146"
     },
     "wof:country":"PE",
     "wof:geomhash":"013de00e846d31fd2adfac681a0fcca3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209990385,
-    "wof:lastmodified":1566675374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linquipata",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

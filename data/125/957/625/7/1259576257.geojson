@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.75828,-14.40773,-74.71828,-14.36773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220282451681: \"394fd3a3-3701-4fd8-9c7d-74a70a4a54d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927393
+        "gn:id":3927393,
+        "ovtr:id":"394fd3a3-3701-4fd8-9c7d-74a70a4a54d4"
     },
     "wof:country":"PE",
     "wof:geomhash":"7a6c145c79841550d7bec8145c7d7560",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259576257,
-    "wof:lastmodified":1566677141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiracanche",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

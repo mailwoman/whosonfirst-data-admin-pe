@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.88304,-14.11327,-74.84304,-14.07327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578767464924: \"d8bf8c25-8411-4cd1-9615-037509c5974f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943585
+        "gn:id":3943585,
+        "ovtr:id":"d8bf8c25-8411-4cd1-9615-037509c5974f"
     },
     "wof:country":"PE",
     "wof:geomhash":"79262bea540861d13900cdffbe19c776",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226447023,
-    "wof:lastmodified":1566677321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choclosure",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

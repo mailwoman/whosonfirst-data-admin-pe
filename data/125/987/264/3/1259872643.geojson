@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.06405,-13.51243,-74.02405,-13.47243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555115293031: \"65c72537-baa8-4614-bcfa-49bc7fb695e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8667935
+        "gn:id":8667935,
+        "ovtr:id":"65c72537-baa8-4614-bcfa-49bc7fb695e4"
     },
     "wof:country":"PE",
     "wof:geomhash":"b240559c4cd9dbade36a498392d74fdd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259872643,
-    "wof:lastmodified":1566677227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pataccorral",
     "wof:parent_id":1108693943,
     "wof:placetype":"locality",

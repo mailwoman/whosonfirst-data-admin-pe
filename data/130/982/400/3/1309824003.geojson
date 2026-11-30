@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.74603,-9.62177,-76.70603,-9.58177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774529220896: \"7bac79ee-285d-48c3-9852-f77b7f63ecd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6665608
+        "gn:id":6665608,
+        "ovtr:id":"7bac79ee-285d-48c3-9852-f77b7f63ecd9"
     },
     "wof:country":"PE",
     "wof:geomhash":"9310fcfe3c7e01eb1346432901c1122c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309824003,
-    "wof:lastmodified":1566676415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quiulla Pampa",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

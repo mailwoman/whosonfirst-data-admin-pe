@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.57694,-13.66167,-74.53694,-13.62167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668504953734: \"4b6dd491-7398-411b-ab13-358c85846f66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6365981
+        "gn:id":6365981,
+        "ovtr:id":"4b6dd491-7398-411b-ab13-358c85846f66"
     },
     "wof:country":"PE",
     "wof:geomhash":"102d4e5cfb445cb0a1c4ac323416538a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276332765,
-    "wof:lastmodified":1566675015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parrasccasa",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

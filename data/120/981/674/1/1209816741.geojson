@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.27,-14.35333,-72.23,-14.31333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712704833289: \"33c8272c-6111-4112-babd-a5a3dc2dc45f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3937892
+        "gn:id":3937892,
+        "ovtr:id":"33c8272c-6111-4112-babd-a5a3dc2dc45f"
     },
     "wof:country":"PE",
     "wof:geomhash":"566a80a96fef6c3fccdd4f96d9645eca",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209816741,
-    "wof:lastmodified":1566675653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Japupampa",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

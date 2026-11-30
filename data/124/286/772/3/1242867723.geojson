@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.95005,-9.50239,-75.91005,-9.46239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845171448217: \"5f30a285-81ea-4356-8ea1-e8db7e871191\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659372
+        "gn:id":6659372,
+        "ovtr:id":"5f30a285-81ea-4356-8ea1-e8db7e871191"
     },
     "wof:country":"PE",
     "wof:geomhash":"8c9a0107892c0c7bb687249ad954e771",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242867723,
-    "wof:lastmodified":1566676662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chunatagua",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

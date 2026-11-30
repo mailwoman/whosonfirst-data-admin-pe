@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.49694,-13.99611,-72.45694,-13.95611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856431165328: \"1938f3fc-9776-48a7-8519-e32c3e679a93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3942214
+        "gn:id":3942214,
+        "ovtr:id":"1938f3fc-9776-48a7-8519-e32c3e679a93"
     },
     "wof:country":"PE",
     "wof:geomhash":"ab11811728bded6a87451d0a8c373259",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209722403,
-    "wof:lastmodified":1566675661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corichichina",
     "wof:parent_id":1108693905,
     "wof:placetype":"locality",

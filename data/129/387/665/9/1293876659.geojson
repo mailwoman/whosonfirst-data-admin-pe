@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.24497,-12.96692,-74.20497,-12.92692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374833590077: \"addc1e11-9c8b-4070-898b-bc80dc853633\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8649976
+        "gn:id":8649976,
+        "ovtr:id":"addc1e11-9c8b-4070-898b-bc80dc853633"
     },
     "wof:country":"PE",
     "wof:geomhash":"ced477bb815169597bab1a706a73501b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293876659,
-    "wof:lastmodified":1566674827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haintuloy",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

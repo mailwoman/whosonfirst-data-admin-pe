@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.98118,-12.35489,-73.94118,-12.31489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323075860887: \"729e80fe-1b03-49db-a1cb-b45e52c0dd37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8700814
+        "gn:id":8700814,
+        "ovtr:id":"729e80fe-1b03-49db-a1cb-b45e52c0dd37"
     },
     "wof:country":"PE",
     "wof:geomhash":"2a96f1b41ba5386a6f202b631cd33f7c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242662261,
-    "wof:lastmodified":1566676685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villavista",
     "wof:parent_id":421194085,
     "wof:placetype":"locality",

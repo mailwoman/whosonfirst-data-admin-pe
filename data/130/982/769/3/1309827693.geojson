@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.93072,-5.72712,-78.89072,-5.68712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373829987470: \"e1cb70e0-0c54-4a06-ae24-7d61c579a325\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762393
+        "gn:id":3762393,
+        "ovtr:id":"e1cb70e0-0c54-4a06-ae24-7d61c579a325"
     },
     "wof:country":"PE",
     "wof:geomhash":"91cc673f370820fc1eb100c253b200bd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309827693,
-    "wof:lastmodified":1566676416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruzpa Huesi",
     "wof:parent_id":421185275,
     "wof:placetype":"locality",

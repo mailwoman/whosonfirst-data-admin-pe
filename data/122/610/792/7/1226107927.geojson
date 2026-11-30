@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.55709,-16.86723,-70.51709,-16.82723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192178201013: \"c2cf277b-250b-4b0f-958d-97fcdc56a4d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943521
+        "gn:id":3943521,
+        "ovtr:id":"c2cf277b-250b-4b0f-958d-97fcdc56a4d5"
     },
     "wof:country":"PE",
     "wof:geomhash":"0681b121d87683f92aca74d9fdcc8cbd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226107927,
-    "wof:lastmodified":1566677328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chongorcota",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

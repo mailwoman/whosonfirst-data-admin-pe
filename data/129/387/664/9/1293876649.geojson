@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.00943,-13.67409,-73.96943,-13.63409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249245971182: \"2666b596-09fe-4c92-a4d7-3bc37b177e97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930820
+        "gn:id":3930820,
+        "ovtr:id":"2666b596-09fe-4c92-a4d7-3bc37b177e97"
     },
     "wof:country":"PE",
     "wof:geomhash":"bb9b63d41ae2f5dd4b50796265cda01f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293876649,
-    "wof:lastmodified":1566674826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quillqui",
     "wof:parent_id":1108693943,
     "wof:placetype":"locality",

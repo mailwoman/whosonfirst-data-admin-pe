@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.25056,-13.81306,-72.21056,-13.77306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403246549136: \"810dd925-900c-4441-bef5-e0c0671f3024\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3934211
+        "gn:id":3934211,
+        "ovtr:id":"810dd925-900c-4441-bef5-e0c0671f3024"
     },
     "wof:country":"PE",
     "wof:geomhash":"a46756e10823a1057264f754ee3778d6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276873273,
-    "wof:lastmodified":1566674993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocaccahua",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

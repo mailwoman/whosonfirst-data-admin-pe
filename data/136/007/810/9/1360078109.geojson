@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.44926,-14.72407,-74.40926,-14.68407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626970104877: \"02229ad5-a69d-41e3-a4ef-77f72e9b1bde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3937682
+        "gn:id":3937682,
+        "ovtr:id":"02229ad5-a69d-41e3-a4ef-77f72e9b1bde"
     },
     "wof:country":"PE",
     "wof:geomhash":"6b23474422990b02a62a7e41b335f546",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360078109,
-    "wof:lastmodified":1566676254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jengohuase",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

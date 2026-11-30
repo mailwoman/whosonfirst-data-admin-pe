@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.45412,-14.33894,-74.41412,-14.29894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904847128060: \"9b0c8789-e134-49a5-95b8-c34cd9b896f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931291
+        "gn:id":3931291,
+        "ovtr:id":"9b0c8789-e134-49a5-95b8-c34cd9b896f6"
     },
     "wof:country":"PE",
     "wof:geomhash":"083ceaa367302e2ed583a17685f0ec17",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309998973,
-    "wof:lastmodified":1566676378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puncojasa",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

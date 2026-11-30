@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.22284,-15.53212,-73.18284,-15.49212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867737821875: \"f5b6801e-488f-47bd-b7da-ef3ea926020f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3940514
+        "gn:id":3940514,
+        "ovtr:id":"f5b6801e-488f-47bd-b7da-ef3ea926020f"
     },
     "wof:country":"PE",
     "wof:geomhash":"9a3eebe60fb2faf5d45bf72f1c63a166",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209721337,
-    "wof:lastmodified":1566675658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacienda Cocharcas",
     "wof:parent_id":1108694027,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.69817,-16.8679,-70.65817,-16.8279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028574084525: \"893d2d72-6c0e-4af0-9f02-de62952e9ce0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3929916
+        "gn:id":3929916,
+        "ovtr:id":"893d2d72-6c0e-4af0-9f02-de62952e9ce0"
     },
     "wof:country":"PE",
     "wof:geomhash":"74341f3593ddd578e8f8c1ef73876850",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242948751,
-    "wof:lastmodified":1566676704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salviani",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

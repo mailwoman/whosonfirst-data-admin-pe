@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.47818,-5.90164,-79.43818,-5.86164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998845276760: \"1ad60b84-f8a1-4292-b2fb-c979b40353be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762092
+        "gn:id":3762092,
+        "ovtr:id":"1ad60b84-f8a1-4292-b2fb-c979b40353be"
     },
     "wof:country":"PE",
     "wof:geomhash":"149fc2674da4aadfd0023ad1596dd8fa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276629267,
-    "wof:lastmodified":1566675225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tallaca",
     "wof:parent_id":421192883,
     "wof:placetype":"locality",

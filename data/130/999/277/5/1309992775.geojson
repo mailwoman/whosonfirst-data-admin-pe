@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.09734,-11.67062,-75.05734,-11.63062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509443920025: \"9a76a0ef-917d-48aa-b54f-9ef6a3cfd8b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6674895
+        "gn:id":6674895,
+        "ovtr:id":"9a76a0ef-917d-48aa-b54f-9ef6a3cfd8b5"
     },
     "wof:country":"PE",
     "wof:geomhash":"8fef87da69c17ad008004948c9a0ec9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309992775,
-    "wof:lastmodified":1566676376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaurinja",
     "wof:parent_id":1108694035,
     "wof:placetype":"locality",

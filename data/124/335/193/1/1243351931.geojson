@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.64845,-9.93054,-76.60845,-9.89054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656430161109: \"b2910a65-4554-4265-b576-ee6b6613024c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6666240
+        "gn:id":6666240,
+        "ovtr:id":"b2910a65-4554-4265-b576-ee6b6613024c"
     },
     "wof:country":"PE",
     "wof:geomhash":"4ea85ebb5a6ba43b84fce56e7916079e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243351931,
-    "wof:lastmodified":1566676815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shulluyacu",
     "wof:parent_id":421194939,
     "wof:placetype":"locality",

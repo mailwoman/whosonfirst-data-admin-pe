@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.2635,-17.36438,-70.2235,-17.32438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917931622711: \"1d943d16-6347-47fd-8d94-d3d21fd29e89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926132
+        "gn:id":3926132,
+        "ovtr:id":"1d943d16-6347-47fd-8d94-d3d21fd29e89"
     },
     "wof:country":"PE",
     "wof:geomhash":"4df097773d1cacbd1a865a0d10cef800",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226807165,
-    "wof:lastmodified":1566677353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villacollo",
     "wof:parent_id":1108694031,
     "wof:placetype":"locality",

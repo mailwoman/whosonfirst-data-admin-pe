@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.85618,-12.56042,-73.81618,-12.52042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554284508695: \"fc82dccc-d216-4034-b452-d35b74852a24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8689279
+        "gn:id":8689279,
+        "ovtr:id":"fc82dccc-d216-4034-b452-d35b74852a24"
     },
     "wof:country":"PE",
     "wof:geomhash":"427add64d164488f7017c8a4e7bdbfd0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209399549,
-    "wof:lastmodified":1566675324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Granjasivia",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

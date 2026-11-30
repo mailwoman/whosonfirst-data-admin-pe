@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.24553,-14.10212,-69.20553,-14.06212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699564228925: \"b4d93959-7ab4-4a6f-9aee-6abe2604cffa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11558312
+        "gn:id":11558312,
+        "ovtr:id":"b4d93959-7ab4-4a6f-9aee-6abe2604cffa"
     },
     "wof:country":"PE",
     "wof:geomhash":"d748cb2d3e9b15b1652dca538bfbf010",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310664785,
-    "wof:lastmodified":1566676159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padreyoc",
     "wof:parent_id":1108693913,
     "wof:placetype":"locality",

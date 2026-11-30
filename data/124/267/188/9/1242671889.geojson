@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.84399,-12.29357,-74.80399,-12.25357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730259163075: \"a622b5a0-c43b-4803-aab9-9678a0469455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664247
+        "gn:id":8664247,
+        "ovtr:id":"a622b5a0-c43b-4803-aab9-9678a0469455"
     },
     "wof:country":"PE",
     "wof:geomhash":"36ffcecd485ecc1e26f97ad33adb2b32",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242671889,
-    "wof:lastmodified":1566676714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mollipata",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

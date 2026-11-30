@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.70233,-12.72287,-74.66233,-12.68287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529190081182: \"cf25f6ed-1fa8-45b1-8333-9b15fb13eafa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662212
+        "gn:id":8662212,
+        "ovtr:id":"cf25f6ed-1fa8-45b1-8333-9b15fb13eafa"
     },
     "wof:country":"PE",
     "wof:geomhash":"0f3be29ae9689efb7ca94818fcd9b43d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209709837,
-    "wof:lastmodified":1566675396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Checo Cruz",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

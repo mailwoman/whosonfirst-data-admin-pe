@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.39917,-17.065,-69.35917,-17.025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428963611803: \"8447107e-8992-42b7-ac08-59e172643cee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938219
+        "gn:id":3938219,
+        "ovtr:id":"8447107e-8992-42b7-ac08-59e172643cee"
     },
     "wof:country":"PE",
     "wof:geomhash":"98bd89cc2422fe6edb3486daf37857f8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276618107,
-    "wof:lastmodified":1566675057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Irpairpa",
     "wof:parent_id":421186269,
     "wof:placetype":"locality",

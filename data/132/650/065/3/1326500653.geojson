@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.64404,-7.01315,-79.60404,-6.97315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135875759491: \"aa63b75a-2875-4502-b480-807be143ba28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10957788
+        "gn:id":10957788,
+        "ovtr:id":"aa63b75a-2875-4502-b480-807be143ba28"
     },
     "wof:country":"PE",
     "wof:geomhash":"2b0c7ed352da4fa20dde7c2a63f5bda1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326500653,
-    "wof:lastmodified":1566673799,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Huavo",
     "wof:parent_id":421185309,
     "wof:placetype":"locality",

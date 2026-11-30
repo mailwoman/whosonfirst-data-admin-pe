@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.32664,-15.45202,-71.28664,-15.41202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532739157407: \"ce8c98f2-1a58-4e34-a8f4-196e7d7cf00d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3957123
+        "gn:id":3957123,
+        "ovtr:id":"ce8c98f2-1a58-4e34-a8f4-196e7d7cf00d"
     },
     "wof:country":"PE",
     "wof:geomhash":"74761f380f0540050f211eac5ce42f5e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243454183,
-    "wof:lastmodified":1566676963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quihuiri",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

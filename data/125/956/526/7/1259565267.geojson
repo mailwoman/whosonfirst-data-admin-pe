@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.82974,-3.93789,-70.78974,-3.89789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008140072358: \"ebd0e453-6a13-4fe7-a01f-b368f30d685a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3746968
+        "gn:id":3746968,
+        "ovtr:id":"ebd0e453-6a13-4fe7-a01f-b368f30d685a"
     },
     "wof:country":"PE",
     "wof:geomhash":"c9d53ff39cb5adcccbbe3261f362ba8e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259565267,
-    "wof:lastmodified":1566677209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paranaquira",
     "wof:parent_id":421175219,
     "wof:placetype":"locality",

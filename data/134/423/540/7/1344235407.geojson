@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.03051,-9.90931,-75.99051,-9.86931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690020003394: \"5b38dcf7-4f09-4d24-9c7a-eae0483f3b66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670268
+        "gn:id":6670268,
+        "ovtr:id":"5b38dcf7-4f09-4d24-9c7a-eae0483f3b66"
     },
     "wof:country":"PE",
     "wof:geomhash":"b1937d97e08fd21d5c0502d15c729a03",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344235407,
-    "wof:lastmodified":1566674190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manta Cocha",
     "wof:parent_id":421197577,
     "wof:placetype":"locality",

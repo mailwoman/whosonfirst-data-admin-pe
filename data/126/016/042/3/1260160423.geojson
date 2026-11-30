@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.46973,-11.91574,-75.42973,-11.87574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386174759840: \"a1c7ba05-3efd-45cb-bac4-8a12da84e5c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6674639
+        "gn:id":6674639,
+        "ovtr:id":"a1c7ba05-3efd-45cb-bac4-8a12da84e5c8"
     },
     "wof:country":"PE",
     "wof:geomhash":"0bf9a589cd1656117276641214ab45c4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260160423,
-    "wof:lastmodified":1566675877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llacuari Pampa",
     "wof:parent_id":421188715,
     "wof:placetype":"locality",

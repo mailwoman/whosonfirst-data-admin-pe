@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.85579,-7.36556,-78.81579,-7.32556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345779917378: \"2accf1e6-e03c-42cb-a8c5-ca375e53086b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3692211
+        "gn:id":3692211,
+        "ovtr:id":"2accf1e6-e03c-42cb-a8c5-ca375e53086b"
     },
     "wof:country":"PE",
     "wof:geomhash":"cf3f8ce933fdcb3dfe940b1b7808a5f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343553247,
-    "wof:lastmodified":1566674112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Cruz de Toled",
     "wof:parent_id":1108694039,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.75274,-15.10743,-71.71274,-15.06743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218567336984: \"dd84e9c0-9da3-4d29-8a43-334a01bb50d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930554
+        "gn:id":3930554,
+        "ovtr:id":"dd84e9c0-9da3-4d29-8a43-334a01bb50d6"
     },
     "wof:country":"PE",
     "wof:geomhash":"c7f29b5098106dc0e20bfc8f111aded5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209129371,
-    "wof:lastmodified":1566675418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancho Pata",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

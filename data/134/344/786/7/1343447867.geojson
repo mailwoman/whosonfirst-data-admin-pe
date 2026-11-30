@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.58611,-12.05611,-75.54611,-12.01611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845776084636: \"416e6e0f-6e26-4649-a134-ec38ab331a2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6304267
+        "gn:id":6304267,
+        "ovtr:id":"416e6e0f-6e26-4649-a134-ec38ab331a2b"
     },
     "wof:country":"PE",
     "wof:geomhash":"7f73611112ebc07416836608ba92ce45",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343447867,
-    "wof:lastmodified":1566674460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huacahuanusha",
     "wof:parent_id":1108694035,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.82194,-9.44459,-76.78194,-9.40459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910210172619: \"f283dc98-74e3-42cc-ba59-46a495de4682\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6675614
+        "gn:id":6675614,
+        "ovtr:id":"f283dc98-74e3-42cc-ba59-46a495de4682"
     },
     "wof:country":"PE",
     "wof:geomhash":"91d14f25e795348948ee60af047f9936",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326708721,
-    "wof:lastmodified":1566673931,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro de Maranon",
     "wof:parent_id":1108693923,
     "wof:placetype":"locality",

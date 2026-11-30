@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.15143,-9.85554,-76.11143,-9.81554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305205226034: \"b248d9d7-164e-40d9-b860-416dcec1b2b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670293
+        "gn:id":6670293,
+        "ovtr:id":"b248d9d7-164e-40d9-b860-416dcec1b2b7"
     },
     "wof:country":"PE",
     "wof:geomhash":"fc2f05093395b4589f84df0d9f762bbf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327222245,
-    "wof:lastmodified":1566673811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pacapuoro",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

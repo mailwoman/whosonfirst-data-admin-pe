@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.44608,-14.40813,-74.40608,-14.36813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179589364983: \"e790418b-bf66-48cc-97cc-8e272ab1dec2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939290
+        "gn:id":3939290,
+        "ovtr:id":"e790418b-bf66-48cc-97cc-8e272ab1dec2"
     },
     "wof:country":"PE",
     "wof:geomhash":"1ff214615c627f0b9fec2500265ef41f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326928965,
-    "wof:lastmodified":1566673788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huarajo Huaijo",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

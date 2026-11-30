@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.77277,-13.12596,-75.73277,-13.08596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256769840054: \"d5d58da4-ef6f-4012-aa65-984d07097496\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946894
+        "gn:id":3946894,
+        "ovtr:id":"d5d58da4-ef6f-4012-aa65-984d07097496"
     },
     "wof:country":"PE",
     "wof:geomhash":"283831b36184da424a6831dcbebc9c8e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310588969,
-    "wof:lastmodified":1566676216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bacahuasi",
     "wof:parent_id":1108694021,
     "wof:placetype":"locality",

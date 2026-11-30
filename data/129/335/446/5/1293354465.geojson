@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.01196,-14.15888,-69.97196,-14.11888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122651757018: \"80aaccb3-0776-4d2b-8024-544ed7e506b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3965713
+        "gn:id":3965713,
+        "ovtr:id":"80aaccb3-0776-4d2b-8024-544ed7e506b6"
     },
     "wof:country":"PE",
     "wof:geomhash":"3c3cafb4fa865487ed33ede043e65397",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293354465,
-    "wof:lastmodified":1566674708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sallacconi",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

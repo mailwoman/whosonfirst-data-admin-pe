@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.38537,-13.43232,-74.34537,-13.39232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833914821063: \"5d317aa3-47ec-4a8a-8132-94cb21ed0dbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3942423
+        "gn:id":3942423,
+        "ovtr:id":"5d317aa3-47ec-4a8a-8132-94cb21ed0dbe"
     },
     "wof:country":"PE",
     "wof:geomhash":"28f8c6567d64375254db01d12ee1631d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292907993,
-    "wof:lastmodified":1566674763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Condor Paccha",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

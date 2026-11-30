@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.22127,-15.74308,-71.18127,-15.70308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057889692370: \"7e4ab993-455f-4386-bb0b-e5407152075c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3951547
+        "gn:id":3951547,
+        "ovtr:id":"7e4ab993-455f-4386-bb0b-e5407152075c"
     },
     "wof:country":"PE",
     "wof:geomhash":"6ee2e324343c9762ea406eae77483e7f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193015713,
-    "wof:lastmodified":1566675695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chulluhuire",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

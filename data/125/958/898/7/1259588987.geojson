@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.32089,-16.64125,-72.28089,-16.60125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161978701109: \"e2dc87f3-432c-4638-a65b-462f362ac096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939609
+        "gn:id":3939609,
+        "ovtr:id":"e2dc87f3-432c-4638-a65b-462f362ac096"
     },
     "wof:country":"PE",
     "wof:geomhash":"f2d0bff5ac7f649ae262bf63995f31bc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259588987,
-    "wof:lastmodified":1566677195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huanamarca",
     "wof:parent_id":421175159,
     "wof:placetype":"locality",

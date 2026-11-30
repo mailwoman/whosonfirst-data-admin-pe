@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.76759,-13.55661,-74.72759,-13.51661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604926894766: \"0af845a8-c234-424b-8011-04fa458352eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938468
+        "gn:id":3938468,
+        "ovtr:id":"0af845a8-c234-424b-8011-04fa458352eb"
     },
     "wof:country":"PE",
     "wof:geomhash":"6f61e3e0970e194630f02efad51ac2d7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293097273,
-    "wof:lastmodified":1566674538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iglesia Huasi",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

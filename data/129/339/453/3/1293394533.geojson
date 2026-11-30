@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.62869,-13.29176,-73.58869,-13.25176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080707026823: \"8eb0b48f-a410-490d-adf4-44eebe14eb91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3937542
+        "gn:id":3937542,
+        "ovtr:id":"8eb0b48f-a410-490d-adf4-44eebe14eb91"
     },
     "wof:country":"PE",
     "wof:geomhash":"32d68c55497cfafdc154ea7ddb79d2aa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293394533,
-    "wof:lastmodified":1566674573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jotopuquio",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

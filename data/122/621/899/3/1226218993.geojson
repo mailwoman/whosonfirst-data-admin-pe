@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.75213,-11.39451,-75.71213,-11.35451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752891124979: \"728485d3-96a3-43f0-89d2-ae8ce234b5a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962103
+        "gn:id":3962103,
+        "ovtr:id":"728485d3-96a3-43f0-89d2-ae8ce234b5a1"
     },
     "wof:country":"PE",
     "wof:geomhash":"6fa4b6fb27bc8db0bf1c5cd3224b25a2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226218993,
-    "wof:lastmodified":1566677340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuyrohuasi",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

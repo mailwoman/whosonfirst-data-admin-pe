@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.94311,-12.261,-74.90311,-12.221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147721380597: \"7e60093b-5b88-4f6c-bad3-646e2b1d1068\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664002
+        "gn:id":8664002,
+        "ovtr:id":"7e60093b-5b88-4f6c-bad3-646e2b1d1068"
     },
     "wof:country":"PE",
     "wof:geomhash":"7aa769f588e1bf5c8476a775f6d2fdbf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226438241,
-    "wof:lastmodified":1566677312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Callaiasa",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

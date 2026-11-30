@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.35633,-6.85114,-76.31633,-6.81114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612717056306: \"8899d380-9d68-4a21-8454-002ad7e53a2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -130,7 +136,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11039852
+        "gn:id":11039852,
+        "ovtr:id":"8899d380-9d68-4a21-8454-002ad7e53a2c"
     },
     "wof:country":"PE",
     "wof:geomhash":"59830a98dc1b8f5bbc29763279254cea",
@@ -144,7 +151,7 @@
         }
     ],
     "wof:id":1360041735,
-    "wof:lastmodified":1636500258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chincha Alta",
     "wof:parent_id":1108693999,
     "wof:placetype":"locality",

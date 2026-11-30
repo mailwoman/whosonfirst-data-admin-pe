@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.81716,-13.04888,-73.77716,-13.00888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697155074494: \"94c2ebd1-8509-4ad0-a0b9-e405dde942ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8665372
+        "gn:id":8665372,
+        "ovtr:id":"94c2ebd1-8509-4ad0-a0b9-e405dde942ed"
     },
     "wof:country":"PE",
     "wof:geomhash":"18aca8e3453ef7058230a2e046acdf5b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344158205,
-    "wof:lastmodified":1566674163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ynajaja Pampa",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

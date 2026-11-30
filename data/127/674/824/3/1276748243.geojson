@@ -27,6 +27,12 @@
     "lbl:bbox":"-72.28453,-13.72046,-72.24453,-13.68046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305704630679: \"6448a6d4-70c6-4d27-b81c-04f6d56e90bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3941542
+        "gn:id":3941542,
+        "ovtr:id":"6448a6d4-70c6-4d27-b81c-04f6d56e90bc"
     },
     "wof:country":"PE",
     "wof:geomhash":"69246417ad75adfbd5444366822e29b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276748243,
-    "wof:lastmodified":1566674979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cutucotay",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

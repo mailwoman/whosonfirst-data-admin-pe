@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.51944,-13.95167,-73.47944,-13.91167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152079788927: \"0158be36-c4ed-425b-a619-e9e7c7dc0f2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939281
+        "gn:id":3939281,
+        "ovtr:id":"0158be36-c4ed-425b-a619-e9e7c7dc0f2f"
     },
     "wof:country":"PE",
     "wof:geomhash":"4a9b1081171a93f0ed3da2482f543fc7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276873563,
-    "wof:lastmodified":1566674990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huarampasi",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

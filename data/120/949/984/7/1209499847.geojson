@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.28198,-14.2357,-71.24198,-14.1957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739362207563: \"25eaf2bb-a752-4187-b806-fb51ece0be9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3954498
+        "gn:id":3954498,
+        "ovtr:id":"25eaf2bb-a752-4187-b806-fb51ece0be9a"
     },
     "wof:country":"PE",
     "wof:geomhash":"420480b1a8b0df7635e0a33ae5a6d051",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209499847,
-    "wof:lastmodified":1566675450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cochacunca",
     "wof:parent_id":421187843,
     "wof:placetype":"locality",

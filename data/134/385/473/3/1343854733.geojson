@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.48562,-14.37573,-71.44562,-14.33573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160013684107: \"6f973f79-44af-425d-8068-1665f83edf71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3953291
+        "gn:id":3953291,
+        "ovtr:id":"6f973f79-44af-425d-8068-1665f83edf71"
     },
     "wof:country":"PE",
     "wof:geomhash":"4fe37eae8eed86deaa3b24fe50a2d45c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343854733,
-    "wof:lastmodified":1566674248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chirupampa",
     "wof:parent_id":421187839,
     "wof:placetype":"locality",

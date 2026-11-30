@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.84555,-12.75154,-74.80555,-12.71154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462009862104: \"a8533c24-0619-45f9-bc4d-e597f6ae986d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662638
+        "gn:id":8662638,
+        "ovtr:id":"a8533c24-0619-45f9-bc4d-e597f6ae986d"
     },
     "wof:country":"PE",
     "wof:geomhash":"b715c8b23e538d93a59be4a4253fa8d8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226635229,
-    "wof:lastmodified":1566677607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Castillapata",
     "wof:parent_id":421175167,
     "wof:placetype":"locality",

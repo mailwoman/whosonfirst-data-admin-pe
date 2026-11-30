@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.76039,-11.1259,-74.72039,-11.0859",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458645677507: \"67420139-1502-4a99-b029-17c990c045eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6303101
+        "gn:id":6303101,
+        "ovtr:id":"67420139-1502-4a99-b029-17c990c045eb"
     },
     "wof:country":"PE",
     "wof:geomhash":"d1d1e76eae9d7accb4cac59a3422b7ea",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193113747,
-    "wof:lastmodified":1566675767,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Rosa de Alto Cheni",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

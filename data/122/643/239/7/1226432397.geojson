@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.90102,-12.48129,-73.86102,-12.44129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414169838230: \"0abf7bd0-bbbc-4d26-9c7d-5b4f9c8a548b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8701612
+        "gn:id":8701612,
+        "ovtr:id":"0abf7bd0-bbbc-4d26-9c7d-5b4f9c8a548b"
     },
     "wof:country":"PE",
     "wof:geomhash":"ed76960629ed44ba40641eb021ed72d9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226432397,
-    "wof:lastmodified":1566677314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sevita Baja",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.05194,-13.17583,-72.01194,-13.13583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741371011985: \"6c6062be-9e67-4584-8694-4576f9e5efb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6393730
+        "gn:id":6393730,
+        "ovtr:id":"6c6062be-9e67-4584-8694-4576f9e5efb9"
     },
     "wof:country":"PE",
     "wof:geomhash":"5ad47132291162e2c172016fbe58c801",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276216777,
-    "wof:lastmodified":1566674955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quisuarani",
     "wof:parent_id":421175157,
     "wof:placetype":"locality",

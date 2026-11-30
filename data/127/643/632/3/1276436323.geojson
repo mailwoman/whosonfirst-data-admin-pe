@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.52784,-12.79219,-75.48784,-12.75219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438300731066: \"c7610654-6654-4278-acb3-9f87c5448760\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3925415
+        "gn:id":3925415,
+        "ovtr:id":"c7610654-6654-4278-acb3-9f87c5448760"
     },
     "wof:country":"PE",
     "wof:geomhash":"19058fd34dd9affe35eb84501ef90501",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276436323,
-    "wof:lastmodified":1566674938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuracpunco",
     "wof:parent_id":421175167,
     "wof:placetype":"locality",

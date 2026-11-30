@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.91676,-7.94996,-77.87676,-7.90996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471309827879: \"beb78b82-800d-4d49-a71e-a4d4d792ea60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3743771
+        "gn:id":3743771,
+        "ovtr:id":"beb78b82-800d-4d49-a71e-a4d4d792ea60"
     },
     "wof:country":"PE",
     "wof:geomhash":"15702965ea117888ddc7d20a1262fe4a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344228119,
-    "wof:lastmodified":1566674134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gomespampa",
     "wof:parent_id":421177079,
     "wof:placetype":"locality",

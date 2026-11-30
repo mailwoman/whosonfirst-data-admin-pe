@@ -29,6 +29,12 @@
     "lbl:bbox":"-74.00333,-15.18667,-73.96333,-15.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377683608252: \"eb1befc6-42cd-4cdd-8a4c-213c919393c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930747
+        "gn:id":3930747,
+        "ovtr:id":"eb1befc6-42cd-4cdd-8a4c-213c919393c2"
     },
     "wof:country":"PE",
     "wof:geomhash":"725eaaad7aa25ca73da822cc7a34b802",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310104157,
-    "wof:lastmodified":1566676140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quinta Alicia",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

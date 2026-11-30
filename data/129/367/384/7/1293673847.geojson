@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.31655,-14.22658,-71.27655,-14.18658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291455871400: \"cd225fdd-2060-4039-82c3-cb05b8cb1d1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3954480
+        "gn:id":3954480,
+        "ovtr:id":"cd225fdd-2060-4039-82c3-cb05b8cb1d1e"
     },
     "wof:country":"PE",
     "wof:geomhash":"3ecf73d8548322e28df59de9d7f1dcf9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293673847,
-    "wof:lastmodified":1566674733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sunchochumo",
     "wof:parent_id":421187843,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.1123,-9.77745,-76.0723,-9.73745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542944884358: \"5edd08e5-1563-41fa-8f84-fd2ccb880fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670385
+        "gn:id":6670385,
+        "ovtr:id":"5edd08e5-1563-41fa-8f84-fd2ccb880fbf"
     },
     "wof:country":"PE",
     "wof:geomhash":"6e2b62a9eaafcbba9abe598d631d240e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360263509,
-    "wof:lastmodified":1566676327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayubamba",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

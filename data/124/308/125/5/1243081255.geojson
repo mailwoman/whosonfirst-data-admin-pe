@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.33856,-5.82332,-78.29856,-5.78332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567099008414: \"d3a75afb-578e-49f1-8273-864bf637be77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9873645
+        "gn:id":9873645,
+        "ovtr:id":"d3a75afb-578e-49f1-8273-864bf637be77"
     },
     "wof:country":"PE",
     "wof:geomhash":"99908cff2d7ca0345bb6b687990cd429",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243081255,
-    "wof:lastmodified":1566676617,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Espranza",
     "wof:parent_id":421172895,
     "wof:placetype":"locality",

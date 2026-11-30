@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.24944,-13.97889,-73.20944,-13.93889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386281271198: \"c851901e-294d-4078-b7a8-6de9087b49d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308634
+        "gn:id":6308634,
+        "ovtr:id":"c851901e-294d-4078-b7a8-6de9087b49d6"
     },
     "wof:country":"PE",
     "wof:geomhash":"224ab8f54f800805264b8364fc18bd6e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293884875,
-    "wof:lastmodified":1566674895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuncaccasa",
     "wof:parent_id":421175161,
     "wof:placetype":"locality",

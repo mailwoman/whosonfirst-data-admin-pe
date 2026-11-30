@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.12,-13.80333,-74.08,-13.76333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722393098563: \"86ee094d-c395-4e75-bdaa-6825e3d7c911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933425
+        "gn:id":3933425,
+        "ovtr:id":"86ee094d-c395-4e75-bdaa-6825e3d7c911"
     },
     "wof:country":"PE",
     "wof:geomhash":"26a98cb914ba6f1055b6a7c8f7a2d89f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360189033,
-    "wof:lastmodified":1566676292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pallccahuasi",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

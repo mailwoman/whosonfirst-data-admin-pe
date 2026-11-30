@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.60332,-12.80585,-74.56332,-12.76585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464842599031: \"51ac5848-959f-45d3-8309-6bdd123729f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661413
+        "gn:id":8661413,
+        "ovtr:id":"51ac5848-959f-45d3-8309-6bdd123729f7"
     },
     "wof:country":"PE",
     "wof:geomhash":"fe237212944590f435a2f2c6323dc96e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360173871,
-    "wof:lastmodified":1566676314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yacoraquina",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

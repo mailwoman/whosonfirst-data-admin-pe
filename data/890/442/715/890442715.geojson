@@ -16,6 +16,12 @@
     "lbl:bbox":"-78.21766,-7.02493,-78.17766,-6.98493",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230360757807: \"01b2de65-6525-499e-a086-28bfd497897a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -34,6 +40,7 @@
     "wof:concordances":{
         "gn:id":8224856,
         "gp:id":419310,
+        "ovtr:id":"01b2de65-6525-499e-a086-28bfd497897a",
         "qs_pg:id":760109
     },
     "wof:country":"PE",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":890442715,
-    "wof:lastmodified":1566676561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruzconga",
     "wof:parent_id":421183859,
     "wof:placetype":"locality",

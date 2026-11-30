@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.77,-13.30333,-75.73,-13.26333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943183998561: \"34a4585c-8310-41ed-bb9c-7bec83b68bee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939007
+        "gn:id":3939007,
+        "ovtr:id":"34a4585c-8310-41ed-bb9c-7bec83b68bee"
     },
     "wof:country":"PE",
     "wof:geomhash":"ea5abae09bd39116fd6f9cf1d229b954",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343441389,
-    "wof:lastmodified":1566674458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayapuquio",
     "wof:parent_id":1108694021,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.12238,-13.90186,-73.08238,-13.86186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157192600722: \"58286494-43b8-438b-a952-0813e18c8ef9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6309348
+        "gn:id":6309348,
+        "ovtr:id":"58286494-43b8-438b-a952-0813e18c8ef9"
     },
     "wof:country":"PE",
     "wof:geomhash":"e0e7579b4b14679dc5846f9acc5f4df4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259880775,
-    "wof:lastmodified":1566677248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mosobamba",
     "wof:parent_id":421175161,
     "wof:placetype":"locality",

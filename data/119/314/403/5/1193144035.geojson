@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.38541,-13.60502,-73.34541,-13.56502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196140362827: \"7e14fa72-3e20-4e14-b786-f29a84b20cc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308232
+        "gn:id":6308232,
+        "ovtr:id":"7e14fa72-3e20-4e14-b786-f29a84b20cc3"
     },
     "wof:country":"PE",
     "wof:geomhash":"31dc359bf505c49a83d7478dffc1d38a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193144035,
-    "wof:lastmodified":1566675724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazana Huayco",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

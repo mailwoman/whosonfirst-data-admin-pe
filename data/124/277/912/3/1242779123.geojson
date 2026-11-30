@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.56255,-13.97163,-73.52255,-13.93163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474478122766: \"6938e5c6-fda7-499c-8704-f015d2a86b20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6375049
+        "gn:id":6375049,
+        "ovtr:id":"6938e5c6-fda7-499c-8704-f015d2a86b20"
     },
     "wof:country":"PE",
     "wof:geomhash":"630092ea5bc310467c2920ddb6169cc1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242779123,
-    "wof:lastmodified":1566676878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lahuaccenia",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

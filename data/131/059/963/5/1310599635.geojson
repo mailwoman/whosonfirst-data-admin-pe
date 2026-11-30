@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.44563,-14.26804,-74.40563,-14.22804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635518832662: \"74143e06-5b2e-473f-9924-37fa5f570aa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927671
+        "gn:id":3927671,
+        "ovtr:id":"74143e06-5b2e-473f-9924-37fa5f570aa5"
     },
     "wof:country":"PE",
     "wof:geomhash":"9943069d6e4b13db7a52d9d4f0196d5f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310599635,
-    "wof:lastmodified":1566676164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tayaallcca",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

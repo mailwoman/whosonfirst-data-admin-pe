@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.62,-14.35333,-72.58,-14.31333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809734149793: \"71be98cb-dc44-413c-9915-36ff67e83d84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3928138
+        "gn:id":3928138,
+        "ovtr:id":"71be98cb-dc44-413c-9915-36ff67e83d84"
     },
     "wof:country":"PE",
     "wof:geomhash":"37d7519ba6b7c7f4382086a0274f7811",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343365809,
-    "wof:lastmodified":1566674062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taccrapata",
     "wof:parent_id":1108693909,
     "wof:placetype":"locality",

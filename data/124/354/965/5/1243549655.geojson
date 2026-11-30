@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.02917,-13.6425,-71.98917,-13.6025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084394627738: \"e77ab7df-50f4-43b0-af1a-e6147c1c964b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6392495
+        "gn:id":6392495,
+        "ovtr:id":"e77ab7df-50f4-43b0-af1a-e6147c1c964b"
     },
     "wof:country":"PE",
     "wof:geomhash":"31832b510f1285f815a87af38ee970d4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243549655,
-    "wof:lastmodified":1566676594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capilla Pata",
     "wof:parent_id":421194639,
     "wof:placetype":"locality",

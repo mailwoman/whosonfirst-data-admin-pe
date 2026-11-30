@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.9449,-15.29372,-71.9049,-15.25372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729266184079: \"4424ceb8-6904-4bb5-b1a3-b664b71f39e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930793
+        "gn:id":3930793,
+        "ovtr:id":"4424ceb8-6904-4bb5-b1a3-b664b71f39e9"
     },
     "wof:country":"PE",
     "wof:geomhash":"874add1b49c30c106d98f188e36b82ee",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309929269,
-    "wof:lastmodified":1566676427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quimsachata",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

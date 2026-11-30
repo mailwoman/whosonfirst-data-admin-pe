@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.6175,-11.16472,-75.5775,-11.12472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982497848640: \"922a7849-f11b-4a7b-afbf-c38f92dc851b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3958954
+        "gn:id":3958954,
+        "ovtr:id":"922a7849-f11b-4a7b-afbf-c38f92dc851b"
     },
     "wof:country":"PE",
     "wof:geomhash":"622b429d5fee4966094db8cd2cd0c724",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242664413,
-    "wof:lastmodified":1566676685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Acsuchacra",
     "wof:parent_id":421187849,
     "wof:placetype":"locality",

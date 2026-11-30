@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.05584,-14.15349,-75.01584,-14.11349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978589392672: \"c8806ab0-e3ff-425b-ac0f-7beeaf281945\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3959762
+        "gn:id":3959762,
+        "ovtr:id":"c8806ab0-e3ff-425b-ac0f-7beeaf281945"
     },
     "wof:country":"PE",
     "wof:geomhash":"5f89130f2dafec7d84aa6d357a28095e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209008743,
-    "wof:lastmodified":1566675298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jarhuayacu",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

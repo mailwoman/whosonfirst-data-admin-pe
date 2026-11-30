@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.55518,-16.4433,-69.51518,-16.4033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949374191205: \"df65b35f-991d-4e02-935d-8801bd82a083\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943083
+        "gn:id":3943083,
+        "ovtr:id":"df65b35f-991d-4e02-935d-8801bd82a083"
     },
     "wof:country":"PE",
     "wof:geomhash":"5661ff03be26113a10dd70038de5ca8e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343525497,
-    "wof:lastmodified":1566674109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chusecane",
     "wof:parent_id":1108693919,
     "wof:placetype":"locality",

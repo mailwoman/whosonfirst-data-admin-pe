@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.95333,-9.18667,-75.91333,-9.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880268070855: \"68e52b96-17f3-45fd-8045-8559ff0a0c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3697524
+        "gn:id":3697524,
+        "ovtr:id":"68e52b96-17f3-45fd-8045-8559ff0a0c33"
     },
     "wof:country":"PE",
     "wof:geomhash":"02c25691aae1b3f59f78f8776ccc86be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243241889,
-    "wof:lastmodified":1566676745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daniel Alomias Robles",
     "wof:parent_id":421187925,
     "wof:placetype":"locality",

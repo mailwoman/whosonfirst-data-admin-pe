@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.28136,-13.40788,-74.24136,-13.36788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240055875467: \"6eb5805d-63d2-413c-a7b1-22e0cc5bfba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3948113
+        "gn:id":3948113,
+        "ovtr:id":"6eb5805d-63d2-413c-a7b1-22e0cc5bfba7"
     },
     "wof:country":"PE",
     "wof:geomhash":"08bab081037a5001f4963f7e932e8864",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327235973,
-    "wof:lastmodified":1566673851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allpachaca",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

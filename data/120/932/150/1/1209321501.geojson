@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.64306,-14.19139,-73.60306,-14.15139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466703207146: \"80851a44-fc32-4ea0-adc8-3f9ae68d0594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3959025
+        "gn:id":3959025,
+        "ovtr:id":"80851a44-fc32-4ea0-adc8-3f9ae68d0594"
     },
     "wof:country":"PE",
     "wof:geomhash":"531d78b0d3759340b41873f45a8e83ba",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209321501,
-    "wof:lastmodified":1566675505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anaccocha",
     "wof:parent_id":1108693947,
     "wof:placetype":"locality",

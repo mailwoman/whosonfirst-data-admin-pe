@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.03667,-5.98667,-77.99667,-5.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442700028917: \"22a613f8-69f9-410f-8986-c329e4e68c4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3692535
+        "gn:id":3692535,
+        "ovtr:id":"22a613f8-69f9-410f-8986-c329e4e68c4a"
     },
     "wof:country":"PE",
     "wof:geomhash":"5d625609292f0a08176aeb6835131f13",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310710975,
-    "wof:lastmodified":1566675981,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Geronimo",
     "wof:parent_id":1108694047,
     "wof:placetype":"locality",

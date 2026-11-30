@@ -29,6 +29,12 @@
     "lbl:bbox":"-71.975,-13.77917,-71.935,-13.73917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464648644087: \"31a9529c-8342-46b1-812c-aec9e8794327\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933792
+        "gn:id":3933792,
+        "ovtr:id":"31a9529c-8342-46b1-812c-aec9e8794327"
     },
     "wof:country":"PE",
     "wof:geomhash":"117c93f591cf2d08a67f33d7af32d0db",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309995903,
-    "wof:lastmodified":1566676375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paccaritambo",
     "wof:parent_id":421194639,
     "wof:placetype":"locality",

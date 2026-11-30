@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.35333,-14.20333,-72.31333,-14.16333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830772532491: \"f8650fac-5acd-481d-a0a4-7f917b561839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931960
+        "gn:id":3931960,
+        "ovtr:id":"f8650fac-5acd-481d-a0a4-7f917b561839"
     },
     "wof:country":"PE",
     "wof:geomhash":"962c0a10cea2c86f5ee13e85651c91f3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293884481,
-    "wof:lastmodified":1566674894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pomasoca",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

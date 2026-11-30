@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.92307,-4.99127,-79.88307,-4.95127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473188951840: \"deb420cf-a969-4a18-8940-270f72e1d5de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6660917
+        "gn:id":6660917,
+        "ovtr:id":"deb420cf-a969-4a18-8940-270f72e1d5de"
     },
     "wof:country":"PE",
     "wof:geomhash":"6f6daffcdf9d8aa441345d599fa1fb38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293663439,
-    "wof:lastmodified":1566674693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampa Culca",
     "wof:parent_id":421171561,
     "wof:placetype":"locality",

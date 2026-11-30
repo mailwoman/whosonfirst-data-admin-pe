@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.54968,-6.60179,-76.50968,-6.56179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861194015534: \"b45980c6-028b-45c9-907c-54cc26a966c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10865774
+        "gn:id":10865774,
+        "ovtr:id":"b45980c6-028b-45c9-907c-54cc26a966c8"
     },
     "wof:country":"PE",
     "wof:geomhash":"d5e18c77b717d6c128b2cf76d8cd7e5c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310374113,
-    "wof:lastmodified":1566676064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Celedin",
     "wof:parent_id":1108694057,
     "wof:placetype":"locality",

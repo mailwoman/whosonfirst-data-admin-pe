@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.01564,-17.34369,-70.97564,-17.30369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997850144630: \"21b957f9-42ad-4136-896c-0790e84e6916\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930119
+        "gn:id":3930119,
+        "ovtr:id":"21b957f9-42ad-4136-896c-0790e84e6916"
     },
     "wof:country":"PE",
     "wof:geomhash":"4dc1441864e4ed3f99416b9b1447e079",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276512731,
-    "wof:lastmodified":1566675022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sacatilla",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.20333,-13.62,-74.16333,-13.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015822011831: \"5881f571-7ac7-4661-9402-58941797ea14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932420
+        "gn:id":3932420,
+        "ovtr:id":"5881f571-7ac7-4661-9402-58941797ea14"
     },
     "wof:country":"PE",
     "wof:geomhash":"4d4760afbf601a5715758ccb941ebde2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293097249,
-    "wof:lastmodified":1566674535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pichanaccasa",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

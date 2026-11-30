@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.12465,-4.0252,-71.08465,-3.9852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451428140740: \"fbcdfde7-fb9e-49d7-a1c1-6162f92a2bc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3827880
+        "gn:id":3827880,
+        "ovtr:id":"fbcdfde7-fb9e-49d7-a1c1-6162f92a2bc2"
     },
     "wof:country":"PE",
     "wof:geomhash":"12c9e124992568892bf3b0536662e02f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309777701,
-    "wof:lastmodified":1566676380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emilia Barcia Bonifati",
     "wof:parent_id":421175219,
     "wof:placetype":"locality",

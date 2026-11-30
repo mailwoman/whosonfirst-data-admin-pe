@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.8809,-15.81188,-72.8409,-15.77188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471125321714: \"90dfc9b6-c58c-461f-a9b9-90b0b0f3a4f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3951302
+        "gn:id":3951302,
+        "ovtr:id":"90dfc9b6-c58c-461f-a9b9-90b0b0f3a4f6"
     },
     "wof:country":"PE",
     "wof:geomhash":"5744f9f48b69807ff7c6014b34071ffe",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242879797,
-    "wof:lastmodified":1566676648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apalampa",
     "wof:parent_id":1108694027,
     "wof:placetype":"locality",

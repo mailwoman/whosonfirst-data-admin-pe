@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.49444,-11.09222,-77.45444,-11.05222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473843751643: \"e62aae68-adf4-4dfb-b514-cec0871192d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926159
+        "gn:id":3926159,
+        "ovtr:id":"e62aae68-adf4-4dfb-b514-cec0871192d4"
     },
     "wof:country":"PE",
     "wof:geomhash":"9b165b3dc384d90adfc579258b9a44ec",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309978779,
-    "wof:lastmodified":1566676363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vilcahuaura",
     "wof:parent_id":1108693961,
     "wof:placetype":"locality",

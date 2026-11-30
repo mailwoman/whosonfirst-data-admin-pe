@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.80777,-12.2167,-74.76777,-12.1767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774110461113: \"9d8a1ea9-68df-4804-b44b-f4e70188e4d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -130,7 +136,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664257
+        "gn:id":8664257,
+        "ovtr:id":"9d8a1ea9-68df-4804-b44b-f4e70188e4d8"
     },
     "wof:country":"PE",
     "wof:geomhash":"ff00b9d6f2b527589110caa98f6ce554",
@@ -144,7 +151,7 @@
         }
     ],
     "wof:id":1226331515,
-    "wof:lastmodified":1636500371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bella Vista",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

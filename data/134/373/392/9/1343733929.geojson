@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.98425,-3.87785,-72.94425,-3.83785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275808320272: \"dab78801-6dbf-467c-b599-c849af648af1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3737527
+        "gn:id":3737527,
+        "ovtr:id":"dab78801-6dbf-467c-b599-c849af648af1"
     },
     "wof:country":"PE",
     "wof:geomhash":"6c76570ae5d912f86717b61a916d7279",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343733929,
-    "wof:lastmodified":1566674418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Libertad",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

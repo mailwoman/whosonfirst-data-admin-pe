@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.96162,-9.32578,-76.92162,-9.28578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471902066271: \"1a59af39-b65b-4a6d-a57e-66dae5766892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6675571
+        "gn:id":6675571,
+        "ovtr:id":"1a59af39-b65b-4a6d-a57e-66dae5766892"
     },
     "wof:country":"PE",
     "wof:geomhash":"5cb754b0827be7460fe92dc41bc7f799",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327037917,
-    "wof:lastmodified":1566673893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huan Huash",
     "wof:parent_id":421187851,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.25333,-14.10333,-72.21333,-14.06333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842877514827: \"7dac7bae-6b15-4fc5-9236-6e9611068fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931060
+        "gn:id":3931060,
+        "ovtr:id":"7dac7bae-6b15-4fc5-9236-6e9611068fec"
     },
     "wof:country":"PE",
     "wof:geomhash":"b8254e77e38d75854ff3419cb18fb6f7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276118753,
-    "wof:lastmodified":1566675011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quehuire",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

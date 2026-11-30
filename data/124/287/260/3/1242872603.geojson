@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.09003,-13.2699,-74.05003,-13.2299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012860235327: \"9d1b26c8-5955-4c1e-b5a9-0397e178d8f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8675230
+        "gn:id":8675230,
+        "ovtr:id":"9d1b26c8-5955-4c1e-b5a9-0397e178d8f1"
     },
     "wof:country":"PE",
     "wof:geomhash":"12d531b443d20309acc130d156376c0e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242872603,
-    "wof:lastmodified":1566676647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccocnapata",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

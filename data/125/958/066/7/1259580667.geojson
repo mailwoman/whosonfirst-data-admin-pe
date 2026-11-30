@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.91335,-12.53837,-73.87335,-12.49837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929013850808: \"c49d5f3f-c6b9-4746-b81e-6820c410e389\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8689285
+        "gn:id":8689285,
+        "ovtr:id":"c49d5f3f-c6b9-4746-b81e-6820c410e389"
     },
     "wof:country":"PE",
     "wof:geomhash":"e01529bf33548692b73366da806cd6bd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259580667,
-    "wof:lastmodified":1566677195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuviviana",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

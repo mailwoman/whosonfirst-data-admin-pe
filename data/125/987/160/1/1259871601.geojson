@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.27066,-6.35705,-79.23066,-6.31705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879983321005: \"6557a5e2-c36f-4951-a6a4-6b50222b0878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3743277
+        "gn:id":3743277,
+        "ovtr:id":"6557a5e2-c36f-4951-a6a4-6b50222b0878"
     },
     "wof:country":"PE",
     "wof:geomhash":"9342445b529b3c29c88f3f673c8b8eae",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259871601,
-    "wof:lastmodified":1566677221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caluncate",
     "wof:parent_id":1108693987,
     "wof:placetype":"locality",

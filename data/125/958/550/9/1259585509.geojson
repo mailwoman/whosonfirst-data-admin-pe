@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.95655,-9.23737,-76.91655,-9.19737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027569842014: \"f6419d70-a49f-4257-8952-99837aab99c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6675482
+        "gn:id":6675482,
+        "ovtr:id":"f6419d70-a49f-4257-8952-99837aab99c2"
     },
     "wof:country":"PE",
     "wof:geomhash":"bc3e903fc8b058ad2b55bab355471751",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259585509,
-    "wof:lastmodified":1566677191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumarian",
     "wof:parent_id":421187851,
     "wof:placetype":"locality",

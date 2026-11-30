@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.5297,-12.91414,-74.4897,-12.87414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371215779316: \"b2dae4b9-3247-46f0-9317-7207bbdbdce6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661339
+        "gn:id":8661339,
+        "ovtr:id":"b2dae4b9-3247-46f0-9317-7207bbdbdce6"
     },
     "wof:country":"PE",
     "wof:geomhash":"02b5d05e5475f973d635942b9a73cdae",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226635225,
-    "wof:lastmodified":1566677608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayhuasan",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

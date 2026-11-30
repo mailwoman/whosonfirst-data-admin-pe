@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.01281,-12.38463,-74.97281,-12.34463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732081533364: \"e34004c1-520b-4c2a-9cbf-6df02531d711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8663427
+        "gn:id":8663427,
+        "ovtr:id":"e34004c1-520b-4c2a-9cbf-6df02531d711"
     },
     "wof:country":"PE",
     "wof:geomhash":"4a6308a96b18a04da9520417370acfe7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343557267,
-    "wof:lastmodified":1566674115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayta Corral",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

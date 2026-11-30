@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.18235,-14.52893,-74.14235,-14.48893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398379738055: \"ea299b65-324e-48da-b622-30f81fb731cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933793
+        "gn:id":3933793,
+        "ovtr:id":"ea299b65-324e-48da-b622-30f81fb731cc"
     },
     "wof:country":"PE",
     "wof:geomhash":"422878612e248daf943bf625aa9f8e8d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326723475,
-    "wof:lastmodified":1566673711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paccaricorral",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

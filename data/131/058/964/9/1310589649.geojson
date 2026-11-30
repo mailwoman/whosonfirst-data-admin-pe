@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.31551,-9.65166,-75.27551,-9.61166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489851969423: \"109ac580-ce4b-483e-9a31-26d52a70d297\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6304850
+        "gn:id":6304850,
+        "ovtr:id":"109ac580-ce4b-483e-9a31-26d52a70d297"
     },
     "wof:country":"PE",
     "wof:geomhash":"1372b93ab37a452fad20ab86d00fc167",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310589649,
-    "wof:lastmodified":1566676212,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan del Codo",
     "wof:parent_id":421194457,
     "wof:placetype":"locality",

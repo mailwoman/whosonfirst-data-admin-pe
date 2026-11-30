@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.14502,-12.74773,-74.10502,-12.70773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256162273591: \"7669b757-e855-4a7e-bd82-7b1a177e89f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8649832
+        "gn:id":8649832,
+        "ovtr:id":"7669b757-e855-4a7e-bd82-7b1a177e89f1"
     },
     "wof:country":"PE",
     "wof:geomhash":"16cb87bab3ac87025726b9ab9e0bc66b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360290003,
-    "wof:lastmodified":1566676305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carhuauran",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

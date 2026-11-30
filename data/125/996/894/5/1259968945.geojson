@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.75114,-12.93547,-74.71114,-12.89547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766833890287: \"46710cb1-871c-4d24-b788-49704c7b0207\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662146
+        "gn:id":8662146,
+        "ovtr:id":"46710cb1-871c-4d24-b788-49704c7b0207"
     },
     "wof:country":"PE",
     "wof:geomhash":"9331f6455abc35bf08d0843e0c922fba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259968945,
-    "wof:lastmodified":1566677026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cashacancha",
     "wof:parent_id":421188721,
     "wof:placetype":"locality",

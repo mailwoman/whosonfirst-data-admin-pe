@@ -29,6 +29,12 @@
     "lbl:bbox":"-72.70333,-13.57,-72.66333,-13.53",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641962172093: \"5b795391-0401-439e-88d6-a11fd6b80f2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3934713
+        "gn:id":3934713,
+        "ovtr:id":"5b795391-0401-439e-88d6-a11fd6b80f2e"
     },
     "wof:country":"PE",
     "wof:geomhash":"29482188b55d185bcbabd8877ee548db",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343763019,
-    "wof:lastmodified":1566674252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molle Molle",
     "wof:parent_id":421170655,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-75.55218,-12.65768,-75.51218,-12.61768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787014264309: \"30f53413-217a-49f1-843a-6b89d7f9dd3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946737
+        "gn:id":3946737,
+        "ovtr:id":"30f53413-217a-49f1-843a-6b89d7f9dd3f"
     },
     "wof:country":"PE",
     "wof:geomhash":"49bfcd96a04e4b4d4dc05651c751db6b",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1343830577,
-    "wof:lastmodified":1566674212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bethania",
     "wof:parent_id":421175167,
     "wof:placetype":"locality",

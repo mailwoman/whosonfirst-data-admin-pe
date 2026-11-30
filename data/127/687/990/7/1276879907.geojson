@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.25,-13.61944,-73.21,-13.57944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091498268938: \"fcec9ba6-a825-4954-a8ba-2abf9724dd18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6309022
+        "gn:id":6309022,
+        "ovtr:id":"fcec9ba6-a825-4954-a8ba-2abf9724dd18"
     },
     "wof:country":"PE",
     "wof:geomhash":"4cadefc3811ec011a0417f7c072e38cb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276879907,
-    "wof:lastmodified":1566674987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toctopata",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.01541,-15.03562,-73.97541,-14.99562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716812305062: \"87f99979-c646-4464-af52-8c6bcd849754\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11007876
+        "gn:id":11007876,
+        "ovtr:id":"87f99979-c646-4464-af52-8c6bcd849754"
     },
     "wof:country":"PE",
     "wof:geomhash":"03700de89179c9a0600752896ec6f84c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259878295,
-    "wof:lastmodified":1566677222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayjo Huasi",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

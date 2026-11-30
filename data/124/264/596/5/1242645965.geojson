@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.58971,-6.90936,-76.54971,-6.86936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059503037729: \"70f09f1c-56a0-48bc-9f7e-ce230e594831\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7545133
+        "gn:id":7545133,
+        "ovtr:id":"70f09f1c-56a0-48bc-9f7e-ce230e594831"
     },
     "wof:country":"PE",
     "wof:geomhash":"b6a48d305f2b057014c916ab59027fab",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242645965,
-    "wof:lastmodified":1566676924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Centro America",
     "wof:parent_id":1108693993,
     "wof:placetype":"locality",

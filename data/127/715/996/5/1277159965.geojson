@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.61988,-12.77958,-76.57988,-12.73958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082071814892: \"1383980b-f8c3-4bb5-89b7-03b596ffc446\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6303329
+        "gn:id":6303329,
+        "ovtr:id":"1383980b-f8c3-4bb5-89b7-03b596ffc446"
     },
     "wof:country":"PE",
     "wof:geomhash":"c83cd9a56a708c778e03f733f3c00211",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277159965,
-    "wof:lastmodified":1566675086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santacruz de Asia",
     "wof:parent_id":1108693957,
     "wof:placetype":"locality",

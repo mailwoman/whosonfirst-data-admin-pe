@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.36613,-13.76104,-73.32613,-13.72104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007490104685: \"17e5af5c-d5cf-41b6-a531-5be9723dba24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308387
+        "gn:id":6308387,
+        "ovtr:id":"17e5af5c-d5cf-41b6-a531-5be9723dba24"
     },
     "wof:country":"PE",
     "wof:geomhash":"b887974e9015063d15b5a72627f03cf4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293488493,
-    "wof:lastmodified":1566674624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chinchilpayniyoc",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

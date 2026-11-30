@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.01592,-9.98551,-74.97592,-9.94551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102213479632: \"d49b8ce0-35aa-4884-acef-2525d5cf809b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6564280
+        "gn:id":6564280,
+        "ovtr:id":"d49b8ce0-35aa-4884-acef-2525d5cf809b"
     },
     "wof:country":"PE",
     "wof:geomhash":"6ba89d080cb0fc31fa0066df44a6043c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209081261,
-    "wof:lastmodified":1566675345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mosquitoplaya",
     "wof:parent_id":421175175,
     "wof:placetype":"locality",

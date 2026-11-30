@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.3068,-13.25037,-74.2668,-13.21037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888445390476: \"1300cbf5-770c-494c-bb23-24405a18a0b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943190
+        "gn:id":3943190,
+        "ovtr:id":"1300cbf5-770c-494c-bb23-24405a18a0b7"
     },
     "wof:country":"PE",
     "wof:geomhash":"eab28db992d8d2f7280a7cc38a1ce027",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310599639,
-    "wof:lastmodified":1566676164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chunyac",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

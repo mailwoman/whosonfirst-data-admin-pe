@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.45333,-13.55333,-74.41333,-13.51333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157958978258: \"137b5ca6-162a-4c8d-95b3-366bd7522ca0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3933250
+        "gn:id":3933250,
+        "ovtr:id":"137b5ca6-162a-4c8d-95b3-366bd7522ca0"
     },
     "wof:country":"PE",
     "wof:geomhash":"3a5afeb179adabefee75eec6daa50a9d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243547457,
-    "wof:lastmodified":1566676604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampahuasi",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

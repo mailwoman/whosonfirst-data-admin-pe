@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.3776,-9.9417,-76.3376,-9.9017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321211711454: \"2cb31069-e677-47e7-b058-fb4b447e6c34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670319
+        "gn:id":6670319,
+        "ovtr:id":"2cb31069-e677-47e7-b058-fb4b447e6c34"
     },
     "wof:country":"PE",
     "wof:geomhash":"9a8c15bfa5953b0a9c4b23baf23b6033",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226624555,
-    "wof:lastmodified":1566677628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huacalli",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.38722,-13.23278,-72.34722,-13.19278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107082050230: \"a563475d-49c6-4416-9a7f-b503df83ad5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6393150
+        "gn:id":6393150,
+        "ovtr:id":"a563475d-49c6-4416-9a7f-b503df83ad5f"
     },
     "wof:country":"PE",
     "wof:geomhash":"70ecd679fcd97d45ce227d2d074492de",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293509345,
-    "wof:lastmodified":1566674695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piscacucho",
     "wof:parent_id":421183001,
     "wof:placetype":"locality",

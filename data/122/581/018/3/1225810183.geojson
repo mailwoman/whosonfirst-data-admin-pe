@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.71222,-10.54361,-76.67222,-10.50361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794343535219: \"7354595a-1d5c-4d8b-bc5f-fc353c963b05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962948
+        "gn:id":3962948,
+        "ovtr:id":"7354595a-1d5c-4d8b-bc5f-fc353c963b05"
     },
     "wof:country":"PE",
     "wof:geomhash":"75646aab258a7ab2be99579a5c68a422",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225810183,
-    "wof:lastmodified":1566677474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangracancha",
     "wof:parent_id":1108693911,
     "wof:placetype":"locality",

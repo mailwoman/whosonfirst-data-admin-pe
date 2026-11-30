@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.51166,-14.95751,-75.47166,-14.91751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817464156727: \"fa791b36-a890-4086-80bf-7c1f545dec3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931493
+        "gn:id":3931493,
+        "ovtr:id":"fa791b36-a890-4086-80bf-7c1f545dec3b"
     },
     "wof:country":"PE",
     "wof:geomhash":"3e4e6a1fd66dda7eda2e7a1fe51ea0ff",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193266137,
-    "wof:lastmodified":1566675779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto Caballas",
     "wof:parent_id":421180077,
     "wof:placetype":"locality",

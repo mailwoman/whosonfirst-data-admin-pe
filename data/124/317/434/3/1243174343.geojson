@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.15457,-10.38756,-77.11457,-10.34756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945708328321: \"c58c1fc0-8338-4789-8e54-d2687686ee54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6664873
+        "gn:id":6664873,
+        "ovtr:id":"c58c1fc0-8338-4789-8e54-d2687686ee54"
     },
     "wof:country":"PE",
     "wof:geomhash":"f5d4d8cd848672eb4dfd20543e3512be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243174343,
-    "wof:lastmodified":1566676970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canchan Pampa",
     "wof:parent_id":1108694009,
     "wof:placetype":"locality",

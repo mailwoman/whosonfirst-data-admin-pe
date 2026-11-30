@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.02,-13.20333,-73.98,-13.16333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068057814456: \"b2e86580-0801-4b2b-a806-bf1052e4bfc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3935825
+        "gn:id":3935825,
+        "ovtr:id":"b2e86580-0801-4b2b-a806-bf1052e4bfc9"
     },
     "wof:country":"PE",
     "wof:geomhash":"d19e42056e63fadeafbc93b0a9155ec5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326528569,
-    "wof:lastmodified":1566673955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lucaspata",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

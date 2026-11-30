@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.85094,-6.39082,-79.81094,-6.35082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403381695215: \"ab113639-dfa9-423a-9c41-747d140e9746\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3694008
+        "gn:id":3694008,
+        "ovtr:id":"ab113639-dfa9-423a-9c41-747d140e9746"
     },
     "wof:country":"PE",
     "wof:geomhash":"9d1808a5bbfc0cbc64291589e976fa69",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343544349,
-    "wof:lastmodified":1566674088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampa de Lino",
     "wof:parent_id":421187855,
     "wof:placetype":"locality",

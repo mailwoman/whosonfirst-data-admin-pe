@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.73174,-9.60789,-76.69174,-9.56789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511213685190: \"2236cad5-5a72-4ddf-b00d-57c0238bdcf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6665611
+        "gn:id":6665611,
+        "ovtr:id":"2236cad5-5a72-4ddf-b00d-57c0238bdcf0"
     },
     "wof:country":"PE",
     "wof:geomhash":"9ac825a4d97308999ded26a0d4ea555a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327222253,
-    "wof:lastmodified":1566673811,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel de Yanuma",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

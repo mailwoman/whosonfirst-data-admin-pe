@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.28185,-14.61539,-74.24185,-14.57539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607772744569: \"78cc4e44-fd17-4dcb-811b-484964d04b91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3929223
+        "gn:id":3929223,
+        "ovtr:id":"78cc4e44-fd17-4dcb-811b-484964d04b91"
     },
     "wof:country":"PE",
     "wof:geomhash":"e3237755d2ac479515737b2ad4ac74f7",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344149983,
-    "wof:lastmodified":1566674153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Cruz de Pichigua",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.83083,-16.20278,-71.79083,-16.16278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128016163578: \"2b43b41f-588e-4e30-8c09-e759e63ef111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3949275
+        "gn:id":3949275,
+        "ovtr:id":"2b43b41f-588e-4e30-8c09-e759e63ef111"
     },
     "wof:country":"PE",
     "wof:geomhash":"2b179a0b6ecc0f13186df5677eebb66b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226248383,
-    "wof:lastmodified":1566677560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luzmirca",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

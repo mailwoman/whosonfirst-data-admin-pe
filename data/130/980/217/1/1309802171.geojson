@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.46813,-12.59449,-74.42813,-12.55449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803662798565: \"b5128904-05f0-4d67-a409-305b95544afb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8651552
+        "gn:id":8651552,
+        "ovtr:id":"b5128904-05f0-4d67-a409-305b95544afb"
     },
     "wof:country":"PE",
     "wof:geomhash":"ba77e472c1c510d22b1da181739bae40",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309802171,
-    "wof:lastmodified":1566676448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pumamarco",
     "wof:parent_id":421184603,
     "wof:placetype":"locality",

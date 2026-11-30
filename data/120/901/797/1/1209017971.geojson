@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.39615,-6.17443,-78.35615,-6.13443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633355123496: \"0bb5b1ba-e583-462c-a5fa-438483f684fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6377727
+        "gn:id":6377727,
+        "ovtr:id":"0bb5b1ba-e583-462c-a5fa-438483f684fc"
     },
     "wof:country":"PE",
     "wof:geomhash":"7ca5f20ecf341c2a8dce66fa628a6ba0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209017971,
-    "wof:lastmodified":1566675319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yungasuyo",
     "wof:parent_id":421172895,
     "wof:placetype":"locality",

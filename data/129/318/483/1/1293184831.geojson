@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.71133,-12.79978,-74.67133,-12.75978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312671239130: \"e6b48221-0aa1-4f94-9b11-76f9a8820af8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662006
+        "gn:id":8662006,
+        "ovtr:id":"e6b48221-0aa1-4f94-9b11-76f9a8820af8"
     },
     "wof:country":"PE",
     "wof:geomhash":"bbfd59464accbd0bd3086619577c8002",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293184831,
-    "wof:lastmodified":1566674791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamboraico",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

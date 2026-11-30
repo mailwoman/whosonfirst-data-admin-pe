@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.37,-13.58667,-74.33,-13.54667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507501102505: \"ebac83d9-cd74-4929-992d-6dfd4880a7c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927000
+        "gn:id":3927000,
+        "ovtr:id":"ebac83d9-cd74-4929-992d-6dfd4880a7c6"
     },
     "wof:country":"PE",
     "wof:geomhash":"78e820c4a39f9a359edd54553be02365",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326728909,
-    "wof:lastmodified":1566673712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Totorapampa",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

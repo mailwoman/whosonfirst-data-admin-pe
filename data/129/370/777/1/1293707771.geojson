@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.58028,-12.8308,-74.54028,-12.7908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650520994090: \"427d49c7-632e-4222-b1d8-e5af26697eec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661395
+        "gn:id":8661395,
+        "ovtr:id":"427d49c7-632e-4222-b1d8-e5af26697eec"
     },
     "wof:country":"PE",
     "wof:geomhash":"6ac446319875b2e49a3614a2fadee948",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293707771,
-    "wof:lastmodified":1566674627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sachaorco",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

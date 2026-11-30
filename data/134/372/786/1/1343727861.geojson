@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.19612,-16.66441,-71.15612,-16.62441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767835024354: \"7f2b4199-67d1-4ae3-b0dd-d3bb5dab0dde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3949507
+        "gn:id":3949507,
+        "ovtr:id":"7f2b4199-67d1-4ae3-b0dd-d3bb5dab0dde"
     },
     "wof:country":"PE",
     "wof:geomhash":"a2598e934e9f0d28e70bb8ee6d05da96",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343727861,
-    "wof:lastmodified":1566674455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cainatagen",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

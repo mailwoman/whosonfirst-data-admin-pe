@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.15333,-14.52,-72.11333,-14.48",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8419679382220: \"a787e06f-2b0a-4a65-9509-90581dc3e23e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945258
+        "gn:id":3945258,
+        "ovtr:id":"a787e06f-2b0a-4a65-9509-90581dc3e23e"
     },
     "wof:country":"PE",
     "wof:geomhash":"def3b2006b1aeba90bd7cdd2e7d08453",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309707901,
-    "wof:lastmodified":1566676386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casillo",
     "wof:parent_id":1108693903,
     "wof:placetype":"locality",

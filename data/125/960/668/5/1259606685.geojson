@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.51056,-15.71218,-72.47056,-15.67218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704713972933: \"bd4096a5-3ead-499f-a6b4-c8598c457770\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3954870
+        "gn:id":3954870,
+        "ovtr:id":"bd4096a5-3ead-499f-a6b4-c8598c457770"
     },
     "wof:country":"PE",
     "wof:geomhash":"73cd800f40757c6140eadcf93ccb5d0f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259606685,
-    "wof:lastmodified":1566677198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agua Santa",
     "wof:parent_id":421202523,
     "wof:placetype":"locality",

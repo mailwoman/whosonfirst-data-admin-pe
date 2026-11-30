@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.76399,-13.85665,-73.72399,-13.81665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515655940553: \"13c70a3c-bae3-4e57-afe6-4a4137b25882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3942138
+        "gn:id":3942138,
+        "ovtr:id":"13c70a3c-bae3-4e57-afe6-4a4137b25882"
     },
     "wof:country":"PE",
     "wof:geomhash":"e0dffa1fa90f4e0d95cbbab2a9462a79",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310700169,
-    "wof:lastmodified":1566675976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corral Pata",
     "wof:parent_id":1108693947,
     "wof:placetype":"locality",

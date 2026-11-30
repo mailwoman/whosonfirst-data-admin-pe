@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.29698,-13.73114,-72.25698,-13.69114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483497060267: \"55619619-3f86-44b4-9525-399e9482868a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6391804
+        "gn:id":6391804,
+        "ovtr:id":"55619619-3f86-44b4-9525-399e9482868a"
     },
     "wof:country":"PE",
     "wof:geomhash":"1c04c233feabd2e377deefee4df962ce",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293494471,
-    "wof:lastmodified":1566674653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marangalle",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

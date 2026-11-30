@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.85497,-4.729,-79.81497,-4.689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131295322047: \"4ab15833-2f76-4c46-bea7-15cd1e9baeb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6660849
+        "gn:id":6660849,
+        "ovtr:id":"4ab15833-2f76-4c46-bea7-15cd1e9baeb9"
     },
     "wof:country":"PE",
     "wof:geomhash":"d9f661865b11d7408165e63979f3f03d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343726579,
-    "wof:lastmodified":1566674453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arrepite Bajo",
     "wof:parent_id":421171561,
     "wof:placetype":"locality",

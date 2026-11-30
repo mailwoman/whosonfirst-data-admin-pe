@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.69389,-15.08222,-71.65389,-15.04222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222750562586: \"eb1124c4-8ab9-4fac-9d22-d854bb2165de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3941770
+        "gn:id":3941770,
+        "ovtr:id":"eb1124c4-8ab9-4fac-9d22-d854bb2165de"
     },
     "wof:country":"PE",
     "wof:geomhash":"a81189cf984805d13ee060e80851108a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327323677,
-    "wof:lastmodified":1566673884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Culcuyo",
     "wof:parent_id":421203205,
     "wof:placetype":"locality",

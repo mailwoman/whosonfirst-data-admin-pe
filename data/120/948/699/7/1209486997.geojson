@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.66692,-3.50581,-72.62692,-3.46581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808842296540: \"54695c8a-0be5-485f-8b83-e0f0f0ac8352\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6278784
+        "gn:id":6278784,
+        "ovtr:id":"54695c8a-0be5-485f-8b83-e0f0f0ac8352"
     },
     "wof:country":"PE",
     "wof:geomhash":"541df0f0c26a8ae2f51f02448c0ffe47",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209486997,
-    "wof:lastmodified":1566675383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caballocochillo",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.72954,-9.66009,-76.68954,-9.62009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806992711795: \"2b0483ff-f10f-4038-a4af-1bb9068c9985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6665718
+        "gn:id":6665718,
+        "ovtr:id":"2b0483ff-f10f-4038-a4af-1bb9068c9985"
     },
     "wof:country":"PE",
     "wof:geomhash":"3b249ecafb8326864b729ded90911010",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326608385,
-    "wof:lastmodified":1566673768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huanca Pampa",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

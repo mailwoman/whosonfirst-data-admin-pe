@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.12,-13.83667,-74.08,-13.79667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260864688324: \"cae03a8a-44e8-4a80-9e9b-178545287f91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944902
+        "gn:id":3944902,
+        "ovtr:id":"cae03a8a-44e8-4a80-9e9b-178545287f91"
     },
     "wof:country":"PE",
     "wof:geomhash":"14228cb93723d4006d9856dcde6ee551",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259872651,
-    "wof:lastmodified":1566677226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccotameza",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

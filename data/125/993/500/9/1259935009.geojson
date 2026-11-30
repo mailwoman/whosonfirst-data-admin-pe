@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.53775,-8.88355,-74.49775,-8.84355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685440727081: \"6fc92fd0-b67b-4261-ad82-8c23febb219d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3697883
+        "gn:id":3697883,
+        "ovtr:id":"6fc92fd0-b67b-4261-ad82-8c23febb219d"
     },
     "wof:country":"PE",
     "wof:geomhash":"524ae39f6ef206c10afa1654e0cc644b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259935009,
-    "wof:lastmodified":1566677179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Conchuri",
     "wof:parent_id":421171957,
     "wof:placetype":"locality",

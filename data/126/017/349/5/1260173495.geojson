@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.48755,-6.8315,-78.44755,-6.7915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250863096211: \"3a1cc040-bcad-4cf1-abc4-c8bb4d6ef7db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3752662
+        "gn:id":3752662,
+        "ovtr:id":"3a1cc040-bcad-4cf1-abc4-c8bb4d6ef7db"
     },
     "wof:country":"PE",
     "wof:geomhash":"bed2cafb875f3dcb4301fa2540457c88",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260173495,
-    "wof:lastmodified":1566675883,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Huayla",
     "wof:parent_id":421172423,
     "wof:placetype":"locality",

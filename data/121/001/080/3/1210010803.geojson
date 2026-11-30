@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.24333,-13.94333,-75.20333,-13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358122489162: \"965e5c31-0e89-4606-b322-0d06c2317ef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6369130
+        "gn:id":6369130,
+        "ovtr:id":"965e5c31-0e89-4606-b322-0d06c2317ef6"
     },
     "wof:country":"PE",
     "wof:geomhash":"261abeb5efaf3d39fc24c85b715c1ce5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210010803,
-    "wof:lastmodified":1566675673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerbabuenayoc",
     "wof:parent_id":421177937,
     "wof:placetype":"locality",

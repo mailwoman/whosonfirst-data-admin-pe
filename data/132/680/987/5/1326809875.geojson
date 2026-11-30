@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.72869,-11.38372,-75.68869,-11.34372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038182708477: \"ec820500-2de7-4067-a696-cbb0a6c8b0a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962160
+        "gn:id":3962160,
+        "ovtr:id":"ec820500-2de7-4067-a696-cbb0a6c8b0a3"
     },
     "wof:country":"PE",
     "wof:geomhash":"25e73bd93a9e379afd14ed6cf21e07a4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326809875,
-    "wof:lastmodified":1566673740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umanconcha",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

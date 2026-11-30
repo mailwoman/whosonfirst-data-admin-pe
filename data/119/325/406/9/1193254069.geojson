@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.61329,-16.0508,-70.57329,-16.0108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614652713020: \"59b13f93-f21e-4e36-9379-19dfae6ac1f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938722
+        "gn:id":3938722,
+        "ovtr:id":"59b13f93-f21e-4e36-9379-19dfae6ac1f4"
     },
     "wof:country":"PE",
     "wof:geomhash":"820052925ecf852a2fedde85bf1d590b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193254069,
-    "wof:lastmodified":1566675727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huilapuio",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

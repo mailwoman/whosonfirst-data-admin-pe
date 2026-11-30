@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.07,-14.17,-72.03,-14.13",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541755354074: \"6f5135e8-87c0-4ddd-b9e4-37a7adf145ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3937338
+        "gn:id":3937338,
+        "ovtr:id":"6f5135e8-87c0-4ddd-b9e4-37a7adf145ac"
     },
     "wof:country":"PE",
     "wof:geomhash":"1201848611f9073ded5715ddfeab3774",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360169439,
-    "wof:lastmodified":1566676304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laca Laca",
     "wof:parent_id":1108693903,
     "wof:placetype":"locality",

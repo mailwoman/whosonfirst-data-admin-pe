@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.30266,-13.23152,-74.26266,-13.19152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080871688722: \"7dfb5f87-ef00-489b-be1b-03fee4152796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8672398
+        "gn:id":8672398,
+        "ovtr:id":"7dfb5f87-ef00-489b-be1b-03fee4152796"
     },
     "wof:country":"PE",
     "wof:geomhash":"60bf83c6f783cc1616bb292721a62d2d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259782025,
-    "wof:lastmodified":1566677103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matarjocha",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

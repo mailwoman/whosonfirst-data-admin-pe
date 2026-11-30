@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.04397,-6.57401,-78.00397,-6.53401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548521825388: \"dad88726-40b4-4dd0-8af2-f0b4efc8c13e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693539
+        "gn:id":3693539,
+        "ovtr:id":"dad88726-40b4-4dd0-8af2-f0b4efc8c13e"
     },
     "wof:country":"PE",
     "wof:geomhash":"96372f66ad37a3ab0aa7728a9e7c6e4f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259988699,
-    "wof:lastmodified":1566677016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pisuquia",
     "wof:parent_id":421170663,
     "wof:placetype":"locality",

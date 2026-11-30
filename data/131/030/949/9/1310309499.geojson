@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.49224,-13.36481,-74.45224,-13.32481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241162340841: \"21f0060f-66f1-4fa0-a1a4-ac114d1b8c5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927035
+        "gn:id":3927035,
+        "ovtr:id":"21f0060f-66f1-4fa0-a1a4-ac114d1b8c5d"
     },
     "wof:country":"PE",
     "wof:geomhash":"bbeeffc8723a0b0b16d3583ebf38c7f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310309499,
-    "wof:lastmodified":1566676049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Totora Bamba",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

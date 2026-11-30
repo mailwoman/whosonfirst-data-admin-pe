@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.6925,-15.8475,-72.6525,-15.8075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763693295836: \"5f82401c-b294-4bbe-9816-d8abd785fdea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3951349
+        "gn:id":3951349,
+        "ovtr:id":"5f82401c-b294-4bbe-9816-d8abd785fdea"
     },
     "wof:country":"PE",
     "wof:geomhash":"9c5974a54321731c0b66431b41e4ea43",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259879601,
-    "wof:lastmodified":1566677225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quelkasca",
     "wof:parent_id":1108694027,
     "wof:placetype":"locality",

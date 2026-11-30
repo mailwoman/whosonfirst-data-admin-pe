@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.43206,-2.31142,-74.39206,-2.27142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769682144984: \"d29fc536-3ae4-4c1d-bf65-c342962e9331\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6277038
+        "gn:id":6277038,
+        "ovtr:id":"d29fc536-3ae4-4c1d-bf65-c342962e9331"
     },
     "wof:country":"PE",
     "wof:geomhash":"0b025324e66ecfad852c8f81e1ab767d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209296381,
-    "wof:lastmodified":1566675566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nueva Tipishca",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

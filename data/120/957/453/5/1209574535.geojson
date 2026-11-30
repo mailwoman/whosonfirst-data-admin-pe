@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.7053,-5.11144,-79.6653,-5.07144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695494855862: \"571fa423-6c2e-40b8-abb9-b05a4682353a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3761695
+        "gn:id":3761695,
+        "ovtr:id":"571fa423-6c2e-40b8-abb9-b05a4682353a"
     },
     "wof:country":"PE",
     "wof:geomhash":"cd35b2b4c67ee8db619005e2d6afa52c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209574535,
-    "wof:lastmodified":1566675470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Confeccionario",
     "wof:parent_id":421188857,
     "wof:placetype":"locality",

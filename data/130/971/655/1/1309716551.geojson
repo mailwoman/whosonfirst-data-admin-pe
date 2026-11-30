@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.12,-13.78667,-74.08,-13.74667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997348317416: \"01cd513b-8fda-4857-b022-c54e6a81feda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938431
+        "gn:id":3938431,
+        "ovtr:id":"01cd513b-8fda-4857-b022-c54e6a81feda"
     },
     "wof:country":"PE",
     "wof:geomhash":"8923c1b1f9ae11ba9dcf0b26dd84c169",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309716551,
-    "wof:lastmodified":1566676414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Illarumiccata",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

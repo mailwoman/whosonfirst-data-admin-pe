@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.38917,-12.71681,-74.34917,-12.67681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055214804403: \"76fa1ba9-017d-4901-995c-ff6feadb94d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8650952
+        "gn:id":8650952,
+        "ovtr:id":"76fa1ba9-017d-4901-995c-ff6feadb94d6"
     },
     "wof:country":"PE",
     "wof:geomhash":"68f91ac601eb3c236fb1e4d989fcf7f2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327430091,
-    "wof:lastmodified":1566674006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santiago de Accoc",
     "wof:parent_id":421184603,
     "wof:placetype":"locality",

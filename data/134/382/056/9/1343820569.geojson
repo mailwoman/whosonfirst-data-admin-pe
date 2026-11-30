@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.80415,-16.15934,-70.76415,-16.11934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717678804656: \"6f0a87d6-fafb-414f-88b8-db64be11dfbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927967
+        "gn:id":3927967,
+        "ovtr:id":"6f0a87d6-fafb-414f-88b8-db64be11dfbf"
     },
     "wof:country":"PE",
     "wof:geomhash":"2b19a266ffd3d0067e1b4c7b3403dcc7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343820569,
-    "wof:lastmodified":1566674266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambocucho",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.78382,-12.61518,-73.74382,-12.57518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972261376717: \"ef2791d0-50fa-4d40-95fe-ae33edc64fcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8689256
+        "gn:id":8689256,
+        "ovtr:id":"ef2791d0-50fa-4d40-95fe-ae33edc64fcb"
     },
     "wof:country":"PE",
     "wof:geomhash":"f9fa4c7926112f8813a99005a0ffa13d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309716561,
-    "wof:lastmodified":1566676409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quimbirialto",
     "wof:parent_id":421194085,
     "wof:placetype":"locality",

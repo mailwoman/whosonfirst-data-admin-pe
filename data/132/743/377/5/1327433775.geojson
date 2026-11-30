@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.78028,-9.28889,-77.74028,-9.24889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913299708074: \"4e9ac629-9bd6-4470-9f03-79005f2466f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6380051
+        "gn:id":6380051,
+        "ovtr:id":"4e9ac629-9bd6-4470-9f03-79005f2466f2"
     },
     "wof:country":"PE",
     "wof:geomhash":"b467069d4afb1230b1abecf948c75ad1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327433775,
-    "wof:lastmodified":1566674008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocshapachan",
     "wof:parent_id":421187867,
     "wof:placetype":"locality",

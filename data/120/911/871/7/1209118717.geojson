@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.58972,-9.29889,-77.54972,-9.25889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993619876893: \"a0710bf3-13e8-41d8-a62e-d137d1f085ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6380536
+        "gn:id":6380536,
+        "ovtr:id":"a0710bf3-13e8-41d8-a62e-d137d1f085ab"
     },
     "wof:country":"PE",
     "wof:geomhash":"787eb9997edf365982a00a7a98678a57",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209118717,
-    "wof:lastmodified":1566675559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caraspampa",
     "wof:parent_id":421194077,
     "wof:placetype":"locality",

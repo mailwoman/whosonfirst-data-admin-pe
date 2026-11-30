@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.06538,-9.8207,-76.02538,-9.7807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936941230447: \"10c16943-2a91-4289-94d1-adbadbc71183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670389
+        "gn:id":6670389,
+        "ovtr:id":"10c16943-2a91-4289-94d1-adbadbc71183"
     },
     "wof:country":"PE",
     "wof:geomhash":"b611d900b41dfe0a65b32b047a7a143a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276328035,
-    "wof:lastmodified":1566675047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiracalla",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

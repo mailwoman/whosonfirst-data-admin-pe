@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.29083,-5.92139,-77.25083,-5.88139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626029735651: \"f2eb4871-e688-4d87-abec-35f56e41faf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6389344
+        "gn:id":6389344,
+        "ovtr:id":"f2eb4871-e688-4d87-abec-35f56e41faf2"
     },
     "wof:country":"PE",
     "wof:geomhash":"42af9fa8385d35e4961bf698a23606d4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293840181,
-    "wof:lastmodified":1566674632,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Fernano",
     "wof:parent_id":421194089,
     "wof:placetype":"locality",

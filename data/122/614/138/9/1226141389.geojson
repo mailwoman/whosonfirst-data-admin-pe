@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.63446,-14.84717,-73.59446,-14.80717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042036289082: \"400d8f1b-dd8f-4132-a59e-e29843586840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939561
+        "gn:id":3939561,
+        "ovtr:id":"400d8f1b-dd8f-4132-a59e-e29843586840"
     },
     "wof:country":"PE",
     "wof:geomhash":"a783025aee360698a4c59f96e9183467",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226141389,
-    "wof:lastmodified":1566677500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huanca Huanca",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

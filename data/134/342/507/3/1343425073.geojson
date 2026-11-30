@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.01443,-14.35759,-69.97443,-14.31759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593288744469: \"15a2622d-042d-46c5-b039-3851064d1975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3965968
+        "gn:id":3965968,
+        "ovtr:id":"15a2622d-042d-46c5-b039-3851064d1975"
     },
     "wof:country":"PE",
     "wof:geomhash":"3ac910747e49391134e4097075acfeca",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343425073,
-    "wof:lastmodified":1566674406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Larja Juchu",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

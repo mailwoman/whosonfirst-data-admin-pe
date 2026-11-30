@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.35905,-13.16572,-75.31905,-13.12572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430850568531: \"f87b57bb-d6f6-48af-8a9c-6cd5ccc595d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932788
+        "gn:id":3932788,
+        "ovtr:id":"f87b57bb-d6f6-48af-8a9c-6cd5ccc595d9"
     },
     "wof:country":"PE",
     "wof:geomhash":"e6b96ec08466a094fd3a4bcc8da03740",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360168663,
-    "wof:lastmodified":1566676298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pata Corral",
     "wof:parent_id":1108693931,
     "wof:placetype":"locality",

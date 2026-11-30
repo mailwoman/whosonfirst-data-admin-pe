@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.29778,-13.82222,-72.25778,-13.78222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546643058157: \"c649e1d7-80cd-4c64-92ab-3d0d511505ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6391701
+        "gn:id":6391701,
+        "ovtr:id":"c649e1d7-80cd-4c64-92ab-3d0d511505ab"
     },
     "wof:country":"PE",
     "wof:geomhash":"978e74679384ceafcedabbc3cda4984c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360286321,
-    "wof:lastmodified":1566676315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chillahua",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

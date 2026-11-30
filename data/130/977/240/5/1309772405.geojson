@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.25024,-12.59509,-69.21024,-12.55509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884899638088: \"122fa7f0-f277-4966-a649-3be1fcd173ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11515892
+        "gn:id":11515892,
+        "ovtr:id":"122fa7f0-f277-4966-a649-3be1fcd173ae"
     },
     "wof:country":"PE",
     "wof:geomhash":"bf23081eb998f638b8e1662e922a963d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309772405,
-    "wof:lastmodified":1566676382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alta Pastora",
     "wof:parent_id":1108693891,
     "wof:placetype":"locality",

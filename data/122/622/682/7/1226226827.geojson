@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.41383,-14.28206,-71.37383,-14.24206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921755094763: \"467cfcb6-50e3-486b-84aa-58cc5709f4ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3953395
+        "gn:id":3953395,
+        "ovtr:id":"467cfcb6-50e3-486b-84aa-58cc5709f4ab"
     },
     "wof:country":"PE",
     "wof:geomhash":"14ac5c9173778a3d44b2fde4f0b31acd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226226827,
-    "wof:lastmodified":1566677519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llallapata",
     "wof:parent_id":421187839,
     "wof:placetype":"locality",

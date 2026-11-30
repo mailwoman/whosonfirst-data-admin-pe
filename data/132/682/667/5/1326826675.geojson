@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.21988,-13.53431,-72.17988,-13.49431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058845206983: \"db975d49-772f-4f0b-9211-9bf66a65ecd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938273
+        "gn:id":3938273,
+        "ovtr:id":"db975d49-772f-4f0b-9211-9bf66a65ecd2"
     },
     "wof:country":"PE",
     "wof:geomhash":"6180861111c5eb1696b6fcdb2985fa9b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326826675,
-    "wof:lastmodified":1566673899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inquilpata",
     "wof:parent_id":421187837,
     "wof:placetype":"locality",

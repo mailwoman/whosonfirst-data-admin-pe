@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.78028,-8.00364,-77.74028,-7.96364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737309865020: \"0f8f433c-22bb-4091-b76e-7b470369c2bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3743729
+        "gn:id":3743729,
+        "ovtr:id":"0f8f433c-22bb-4091-b76e-7b470369c2bc"
     },
     "wof:country":"PE",
     "wof:geomhash":"ad5e9a555ca52220d4923e6f78c681be",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310291021,
-    "wof:lastmodified":1566676114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacienda Shitabal",
     "wof:parent_id":421177079,
     "wof:placetype":"locality",

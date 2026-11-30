@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.99723,-17.24987,-70.95723,-17.20987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710347007658: \"63446bc6-1ad5-49cf-9108-812547359ad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3935970
+        "gn:id":3935970,
+        "ovtr:id":"63446bc6-1ad5-49cf-9108-812547359ad7"
     },
     "wof:country":"PE",
     "wof:geomhash":"40aad18d7999c83eb0bef1931a8b5ac1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360147361,
-    "wof:lastmodified":1566676239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Angulos",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

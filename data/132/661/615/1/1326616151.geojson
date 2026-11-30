@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.72828,-7.90403,-78.68828,-7.86403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757126446597: \"5b8cfd13-39c0-4917-b282-af2dbd399ef4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693827
+        "gn:id":3693827,
+        "ovtr:id":"5b8cfd13-39c0-4917-b282-af2dbd399ef4"
     },
     "wof:country":"PE",
     "wof:geomhash":"516d2429a3520fa2208ae9924f349209",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326616151,
-    "wof:lastmodified":1566673792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patanday",
     "wof:parent_id":421188717,
     "wof:placetype":"locality",

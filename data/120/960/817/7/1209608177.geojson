@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.35968,-13.1298,-74.31968,-13.0898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633424851056: \"69d90839-5a0e-4b5a-a3de-0bd1d5771fac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8669912
+        "gn:id":8669912,
+        "ovtr:id":"69d90839-5a0e-4b5a-a3de-0bd1d5771fac"
     },
     "wof:country":"PE",
     "wof:geomhash":"960824545eb8f58a53b93c298c3bf5a3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209608177,
-    "wof:lastmodified":1566675531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cochapampa",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

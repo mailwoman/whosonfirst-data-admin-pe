@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.51738,-12.86736,-74.47738,-12.82736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002227093140: \"0387683c-ff8d-40f0-bddc-814b4a2b099e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8651499
+        "gn:id":8651499,
+        "ovtr:id":"0387683c-ff8d-40f0-bddc-814b4a2b099e"
     },
     "wof:country":"PE",
     "wof:geomhash":"f95923c57dcb622a83a67592ba85f184",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276225865,
-    "wof:lastmodified":1566675120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huillhuec",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

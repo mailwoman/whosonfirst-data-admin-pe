@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.58816,-10.2572,-77.54816,-10.2172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725942237253: \"bc76a6d8-d0d1-4fec-958a-91323b54512a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936274
+        "gn:id":3936274,
+        "ovtr:id":"bc76a6d8-d0d1-4fec-958a-91323b54512a"
     },
     "wof:country":"PE",
     "wof:geomhash":"ba34eb40bd76c2586417d90b095dacda",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210024385,
-    "wof:lastmodified":1566675678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llama Rumi",
     "wof:parent_id":421202211,
     "wof:placetype":"locality",

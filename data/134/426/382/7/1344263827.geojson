@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.51101,-13.68891,-73.47101,-13.64891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618091551975: \"b76792c3-0962-403d-bd44-432727840e53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308346
+        "gn:id":6308346,
+        "ovtr:id":"b76792c3-0962-403d-bd44-432727840e53"
     },
     "wof:country":"PE",
     "wof:geomhash":"f47cca1fdad14ccb14c475208ccc311a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344263827,
-    "wof:lastmodified":1566674357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaupi Orcco",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

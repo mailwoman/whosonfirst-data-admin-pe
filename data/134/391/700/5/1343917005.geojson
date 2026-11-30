@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.30845,-4.65332,-81.26845,-4.61332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010555532337: \"65e48a46-2aaa-4573-a122-b9b5960bda73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3811305
+        "gn:id":3811305,
+        "ovtr:id":"65e48a46-2aaa-4573-a122-b9b5960bda73"
     },
     "wof:country":"PE",
     "wof:geomhash":"90d6e494ae9deec741667148027f5594",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343917005,
-    "wof:lastmodified":1566674066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seccion Ventitres",
     "wof:parent_id":421187177,
     "wof:placetype":"locality",

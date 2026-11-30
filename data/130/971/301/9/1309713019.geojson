@@ -29,6 +29,12 @@
     "lbl:bbox":"-72.32,-14.13667,-72.28,-14.09667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183752856835: \"2d0bb35e-4c41-4d32-b0d8-651f41563195\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943344
+        "gn:id":3943344,
+        "ovtr:id":"2d0bb35e-4c41-4d32-b0d8-651f41563195"
     },
     "wof:country":"PE",
     "wof:geomhash":"bc04ce78f677b5d3e06742f2cb0b68f3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309713019,
-    "wof:lastmodified":1566676408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuicune",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

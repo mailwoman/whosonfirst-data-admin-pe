@@ -29,6 +29,12 @@
     "lbl:bbox":"-72.17,-14.58667,-72.13,-14.54667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250816915877: \"fa194d1d-7994-445c-b03a-5c41c3b2268a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943903
+        "gn:id":3943903,
+        "ovtr:id":"fa194d1d-7994-445c-b03a-5c41c3b2268a"
     },
     "wof:country":"PE",
     "wof:geomhash":"084ffe20926b7211e01e9e7b9c914316",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293679105,
-    "wof:lastmodified":1566674737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilhuani",
     "wof:parent_id":1108693903,
     "wof:placetype":"locality",

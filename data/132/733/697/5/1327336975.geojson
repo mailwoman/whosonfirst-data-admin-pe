@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.83686,-6.54805,-77.79686,-6.50805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863925429113: \"7c84254d-fe6e-4356-889a-a04e1ed2a93d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6379212
+        "gn:id":6379212,
+        "ovtr:id":"7c84254d-fe6e-4356-889a-a04e1ed2a93d"
     },
     "wof:country":"PE",
     "wof:geomhash":"18e0e3ddde4ee55428f03157b9029f61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327336975,
-    "wof:lastmodified":1566673879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuequeta",
     "wof:parent_id":1108693895,
     "wof:placetype":"locality",

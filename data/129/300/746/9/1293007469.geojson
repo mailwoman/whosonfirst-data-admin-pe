@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.59778,-14.08583,-73.55778,-14.04583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824128748943: \"a83eafdc-2f2f-4bb9-b01f-5e34cef24960\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3958285
+        "gn:id":3958285,
+        "ovtr:id":"a83eafdc-2f2f-4bb9-b01f-5e34cef24960"
     },
     "wof:country":"PE",
     "wof:geomhash":"2357586914fcd83f1e1b8bdb7b1b06e0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293007469,
-    "wof:lastmodified":1566674519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tababamba",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

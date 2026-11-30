@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.35333,-13.55333,-74.31333,-13.51333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037723962716: \"070c8eb8-b12f-400d-912c-ab0ee87ffe1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3948588
+        "gn:id":3948588,
+        "ovtr:id":"070c8eb8-b12f-400d-912c-ab0ee87ffe1e"
     },
     "wof:country":"PE",
     "wof:geomhash":"806ccf6acef9a1af1de5f3d15acfe045",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242776309,
-    "wof:lastmodified":1566676881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Accoccasa",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

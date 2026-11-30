@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.60667,-17.5675,-69.56667,-17.5275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889716840842: \"86578dc2-855a-4ee2-9991-62d0af26a293\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930242
+        "gn:id":3930242,
+        "ovtr:id":"86578dc2-855a-4ee2-9991-62d0af26a293"
     },
     "wof:country":"PE",
     "wof:geomhash":"2c72fdf0cf7da5501f7520c45a44d357",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226100167,
-    "wof:lastmodified":1566677329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rosaspata",
     "wof:parent_id":421171961,
     "wof:placetype":"locality",

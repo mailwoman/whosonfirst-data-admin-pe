@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.06582,-13.67563,-73.02582,-13.63563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590955001520: \"456d8117-b8b6-4a75-802d-7249fa2a962e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6309105
+        "gn:id":6309105,
+        "ovtr:id":"456d8117-b8b6-4a75-802d-7249fa2a962e"
     },
     "wof:country":"PE",
     "wof:geomhash":"b9e6241af56f32c73397e012ca6bcbf2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243265059,
-    "wof:lastmodified":1566676973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampaura",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

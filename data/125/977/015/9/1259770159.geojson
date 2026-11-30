@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.60057,-11.55095,-75.56057,-11.51095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968831502836: \"f628fb13-deb1-497b-908a-0cdeac67a0f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670977
+        "gn:id":6670977,
+        "ovtr:id":"f628fb13-deb1-497b-908a-0cdeac67a0f8"
     },
     "wof:country":"PE",
     "wof:geomhash":"36fb1e888d782339f81c79f4aae487fd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259770159,
-    "wof:lastmodified":1566677071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apaicanchilla",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

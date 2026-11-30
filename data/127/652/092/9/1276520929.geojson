@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.85272,-6.07683,-79.81272,-6.03683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503616300146: \"a8ee953c-867c-4d43-8dc4-88203da01578\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3696732
+        "gn:id":3696732,
+        "ovtr:id":"a8ee953c-867c-4d43-8dc4-88203da01578"
     },
     "wof:country":"PE",
     "wof:geomhash":"971f2b60e940bb88a307e2a72ad257b4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276520929,
-    "wof:lastmodified":1566675191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Norlas",
     "wof:parent_id":421187855,
     "wof:placetype":"locality",

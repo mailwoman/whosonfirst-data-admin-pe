@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.47327,-10.22615,-76.43327,-10.18615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732882232163: \"77041e1a-5637-4b59-ad4d-81640c386072\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962521
+        "gn:id":3962521,
+        "ovtr:id":"77041e1a-5637-4b59-ad4d-81640c386072"
     },
     "wof:country":"PE",
     "wof:geomhash":"20cbe781ca091caeb10fb172bca94c0b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243165649,
-    "wof:lastmodified":1566676947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huancana",
     "wof:parent_id":1108693929,
     "wof:placetype":"locality",

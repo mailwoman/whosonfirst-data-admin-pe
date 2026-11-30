@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.06065,-12.79096,-74.02065,-12.75096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645196466956: \"67809ffa-567a-4f87-a1f7-0f98afe8b4ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647932
+        "gn:id":8647932,
+        "ovtr:id":"67809ffa-567a-4f87-a1f7-0f98afe8b4ee"
     },
     "wof:country":"PE",
     "wof:geomhash":"2d52533abf278711cb74ba25c5e0a4de",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360183117,
-    "wof:lastmodified":1566676295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tacohuani",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

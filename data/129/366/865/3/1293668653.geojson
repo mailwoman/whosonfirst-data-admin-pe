@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.30571,-11.90982,-75.26571,-11.86982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430314518913: \"d699ab31-8ba3-4452-88a5-68b95a18fe58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6674621
+        "gn:id":6674621,
+        "ovtr:id":"d699ab31-8ba3-4452-88a5-68b95a18fe58"
     },
     "wof:country":"PE",
     "wof:geomhash":"81c489d7e676f26c8aac28d693afd2a4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293668653,
-    "wof:lastmodified":1566674690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quichuay",
     "wof:parent_id":1108694037,
     "wof:placetype":"locality",

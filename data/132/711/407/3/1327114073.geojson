@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.75035,-11.37019,-74.71035,-11.33019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608101472854: \"3b2ba3a6-2c43-4778-a87f-242ecceef955\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6302954
+        "gn:id":6302954,
+        "ovtr:id":"3b2ba3a6-2c43-4778-a87f-242ecceef955"
     },
     "wof:country":"PE",
     "wof:geomhash":"843ff0adce9f6556087aa6c8307dd72c",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1327114073,
-    "wof:lastmodified":1566674046,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Dionisio",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

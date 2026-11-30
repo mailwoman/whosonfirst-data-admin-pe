@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.25333,-13.52,-74.21333,-13.48",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844347586430: \"db79826b-25b0-4cc3-8ea7-13ddaeebc3ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947138
+        "gn:id":3947138,
+        "ovtr:id":"db79826b-25b0-4cc3-8ea7-13ddaeebc3ec"
     },
     "wof:country":"PE",
     "wof:geomhash":"2f1aa767e6442ba588b019e28dd6bba5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226745951,
-    "wof:lastmodified":1566677355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atochuachanan",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

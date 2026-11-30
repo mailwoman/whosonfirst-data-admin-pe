@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.20513,-12.85585,-74.16513,-12.81585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815888585925: \"97872e4b-c966-4f8f-8b96-7576002f4393\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8650050
+        "gn:id":8650050,
+        "ovtr:id":"97872e4b-c966-4f8f-8b96-7576002f4393"
     },
     "wof:country":"PE",
     "wof:geomhash":"374ea3b0eb64bdec0ebd99c0bef03acb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226535349,
-    "wof:lastmodified":1566677637,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asiapampa",
     "wof:parent_id":421194081,
     "wof:placetype":"locality",

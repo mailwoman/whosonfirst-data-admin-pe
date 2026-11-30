@@ -29,6 +29,12 @@
     "lbl:bbox":"-75.15333,-14.47,-75.11333,-14.43",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491025607378: \"baf462b7-0c8e-4745-8bf8-0fdf1df1cf9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3943032
+        "gn:id":3943032,
+        "ovtr:id":"baf462b7-0c8e-4745-8bf8-0fdf1df1cf9d"
     },
     "wof:country":"PE",
     "wof:geomhash":"d781e8e55e433d11da31c045dfbe45e3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310182489,
-    "wof:lastmodified":1566676102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cieneguillas",
     "wof:parent_id":421197033,
     "wof:placetype":"locality",

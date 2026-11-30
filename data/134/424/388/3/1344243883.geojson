@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.79271,-11.4886,-75.75271,-11.4486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224240434319: \"3dbae5ce-53ff-4eb1-81f3-b4dba688b5d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962123
+        "gn:id":3962123,
+        "ovtr:id":"3dbae5ce-53ff-4eb1-81f3-b4dba688b5d3"
     },
     "wof:country":"PE",
     "wof:geomhash":"0ce1f54de166d6d6d8adda481318c657",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344243883,
-    "wof:lastmodified":1566674183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saniacancha",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

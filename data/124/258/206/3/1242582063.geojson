@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.26342,-13.27879,-74.22342,-13.23879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096987003400: \"fef27472-af45-4014-aca6-6aff7e18237c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3934203
+        "gn:id":3934203,
+        "ovtr:id":"fef27472-af45-4014-aca6-6aff7e18237c"
     },
     "wof:country":"PE",
     "wof:geomhash":"7a37ddbe47d93c9757a6b0166bbc9e61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242582063,
-    "wof:lastmodified":1566676725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocatunccasa",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

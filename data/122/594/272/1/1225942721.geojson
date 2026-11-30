@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.86584,-13.21268,-73.82584,-13.17268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227450157905: \"57c277c5-f534-460f-98b5-2086ee2a5ff0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938680
+        "gn:id":3938680,
+        "ovtr:id":"57c277c5-f534-460f-98b5-2086ee2a5ff0"
     },
     "wof:country":"PE",
     "wof:geomhash":"6a6154e5e520ed07da19a058b61c5804",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225942721,
-    "wof:lastmodified":1566677269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huinches",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

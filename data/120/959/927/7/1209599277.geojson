@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.93493,-12.32924,-74.89493,-12.28924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377774426582: \"304fadcc-1b39-4449-8801-3a5eda6d3a8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8663482
+        "gn:id":8663482,
+        "ovtr:id":"304fadcc-1b39-4449-8801-3a5eda6d3a8e"
     },
     "wof:country":"PE",
     "wof:geomhash":"3545214606f742183a84c4718381b5e2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209599277,
-    "wof:lastmodified":1566675502,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel de Haullhua",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

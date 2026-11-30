@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.63898,-16.31544,-70.59898,-16.27544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245161969779: \"ac007311-980c-4dc9-843b-4ce4b56bcbd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932563
+        "gn:id":3932563,
+        "ovtr:id":"ac007311-980c-4dc9-843b-4ce4b56bcbd6"
     },
     "wof:country":"PE",
     "wof:geomhash":"6a008102458556f822471163bd151c33",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293356073,
-    "wof:lastmodified":1566674711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pejraquen",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

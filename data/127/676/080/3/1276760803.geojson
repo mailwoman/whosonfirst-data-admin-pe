@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.40333,-13.58667,-74.36333,-13.54667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882527202373: \"25069bfa-f5ef-4f99-b80e-160239c03a17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936331
+        "gn:id":3936331,
+        "ovtr:id":"25069bfa-f5ef-4f99-b80e-160239c03a17"
     },
     "wof:country":"PE",
     "wof:geomhash":"6aa9b2eae27b1c2b27be6786339a20b0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276760803,
-    "wof:lastmodified":1566675126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llactauran",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

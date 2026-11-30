@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.72507,-7.06348,-79.68507,-7.02348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041523872220: \"365ffd47-fd78-40ea-96b5-c8b9e5557e82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3812498
+        "gn:id":3812498,
+        "ovtr:id":"365ffd47-fd78-40ea-96b5-c8b9e5557e82"
     },
     "wof:country":"PE",
     "wof:geomhash":"486b1ea9a92ed74fe7b387ef8f8fd676",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343232599,
-    "wof:lastmodified":1566674235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monte Cruz",
     "wof:parent_id":421185309,
     "wof:placetype":"locality",

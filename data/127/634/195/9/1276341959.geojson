@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.30922,-13.55305,-73.26922,-13.51305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639048763202: \"9dee265f-a108-4064-b2bb-cf629c2dd05a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6309048
+        "gn:id":6309048,
+        "ovtr:id":"9dee265f-a108-4064-b2bb-cf629c2dd05a"
     },
     "wof:country":"PE",
     "wof:geomhash":"9fffde7d26c0e64ff3ec46b32083fb4b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276341959,
-    "wof:lastmodified":1566675017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caquiabamba",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

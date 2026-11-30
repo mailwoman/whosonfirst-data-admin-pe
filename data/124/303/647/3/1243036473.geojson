@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.4438,-17.29729,-70.4038,-17.25729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617606160999: \"eeced8e4-e4cd-4505-a3cc-fdcef3e0dad6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3942253
+        "gn:id":3942253,
+        "ovtr:id":"eeced8e4-e4cd-4505-a3cc-fdcef3e0dad6"
     },
     "wof:country":"PE",
     "wof:geomhash":"569862a295a3e92dd1458089b7694e2b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243036473,
-    "wof:lastmodified":1566676797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corahuaya",
     "wof:parent_id":1108694031,
     "wof:placetype":"locality",

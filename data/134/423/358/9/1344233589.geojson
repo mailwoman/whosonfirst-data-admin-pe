@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.73648,-11.38945,-75.69648,-11.34945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385696559806: \"f0e3640c-f5d7-4872-b07b-a0f823f4bc54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962159
+        "gn:id":3962159,
+        "ovtr:id":"f0e3640c-f5d7-4872-b07b-a0f823f4bc54"
     },
     "wof:country":"PE",
     "wof:geomhash":"22b08149057029c932382044bd23ba19",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344233589,
-    "wof:lastmodified":1566674188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uchuracra",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

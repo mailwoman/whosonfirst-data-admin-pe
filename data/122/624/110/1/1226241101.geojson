@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.33667,-13.60333,-74.29667,-13.56333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586752628246: \"72ab8da1-b186-4a6a-99f4-a543e3aff4df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946059
+        "gn:id":3946059,
+        "ovtr:id":"72ab8da1-b186-4a6a-99f4-a543e3aff4df"
     },
     "wof:country":"PE",
     "wof:geomhash":"f72a3053b5b9850b16a50b9c49855155",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226241101,
-    "wof:lastmodified":1566677556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Callcabamba",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

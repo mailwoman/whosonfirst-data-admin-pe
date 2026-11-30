@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.55227,-14.97464,-73.51227,-14.93464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376753575486: \"e03ec050-d53c-42ed-b682-583b198fdf23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927977
+        "gn:id":3927977,
+        "ovtr:id":"e03ec050-d53c-42ed-b682-583b198fdf23"
     },
     "wof:country":"PE",
     "wof:geomhash":"51126f84b086262c7fe2add404d97ad9",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1242969409,
-    "wof:lastmodified":1566676908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambobamba",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

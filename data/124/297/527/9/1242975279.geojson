@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.35756,-13.36622,-74.31756,-13.32622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830643313781: \"0389fdbc-ef25-4d2e-9d25-67d49694e5fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927880
+        "gn:id":3927880,
+        "ovtr:id":"0389fdbc-ef25-4d2e-9d25-67d49694e5fb"
     },
     "wof:country":"PE",
     "wof:geomhash":"61f7f6bfc524a898fd730a77551d318f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242975279,
-    "wof:lastmodified":1566676930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tancarnioc",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

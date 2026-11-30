@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.52098,-16.0739,-70.48098,-16.0339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837827345530: \"f6b40086-c751-4671-b287-197e8ea07ac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946183
+        "gn:id":3946183,
+        "ovtr:id":"f6b40086-c751-4671-b287-197e8ea07ac5"
     },
     "wof:country":"PE",
     "wof:geomhash":"6a0b88003a7c0d659fecf03248323a8a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226118169,
-    "wof:lastmodified":1566677377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calaujata Chica",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

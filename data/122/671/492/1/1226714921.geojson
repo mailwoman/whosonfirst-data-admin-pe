@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.33841,-10.50941,-76.29841,-10.46941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671798277648: \"a8f35873-e66d-4f85-bafe-bfee68ef0cca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3963693
+        "gn:id":3963693,
+        "ovtr:id":"a8f35873-e66d-4f85-bafe-bfee68ef0cca"
     },
     "wof:country":"PE",
     "wof:geomhash":"c26425fcb15c4bb0be67644ea6da6822",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226714921,
-    "wof:lastmodified":1566677537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Challhuan",
     "wof:parent_id":1108693911,
     "wof:placetype":"locality",

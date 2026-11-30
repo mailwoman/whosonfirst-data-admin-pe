@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.79921,-12.92706,-74.75921,-12.88706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016278959380: \"b79d43ad-5c0f-4ada-9f85-09f14e202829\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8662455
+        "gn:id":8662455,
+        "ovtr:id":"b79d43ad-5c0f-4ada-9f85-09f14e202829"
     },
     "wof:country":"PE",
     "wof:geomhash":"05042daa89828f23ea7554670eaa1bc2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276430275,
-    "wof:lastmodified":1566674940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabla Pampa",
     "wof:parent_id":421188721,
     "wof:placetype":"locality",

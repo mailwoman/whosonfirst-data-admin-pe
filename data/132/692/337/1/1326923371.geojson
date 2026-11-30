@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.12,-13.70333,-74.08,-13.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853683997578: \"54ae826f-24b6-4c1e-b675-2ed2b524906f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944956
+        "gn:id":3944956,
+        "ovtr:id":"54ae826f-24b6-4c1e-b675-2ed2b524906f"
     },
     "wof:country":"PE",
     "wof:geomhash":"c548ec08777fc7625a28a090b815c915",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326923371,
-    "wof:lastmodified":1566673782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccochapucro",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

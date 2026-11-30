@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.32722,-17.64333,-71.28722,-17.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683189584803: \"e8318621-98f4-404c-b799-97aef1861c24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3941289
+        "gn:id":3941289,
+        "ovtr:id":"e8318621-98f4-404c-b799-97aef1861c24"
     },
     "wof:country":"PE",
     "wof:geomhash":"bdd07a5688c9c8dccd9e2a0f7ce4a814",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326906139,
-    "wof:lastmodified":1566673968,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Majuelo",
     "wof:parent_id":421185587,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.84002,-14.45989,-74.80002,-14.41989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539074958407: \"d22aa4f0-c427-48ba-92ce-4ab042e5ee43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926208
+        "gn:id":3926208,
+        "ovtr:id":"d22aa4f0-c427-48ba-92ce-4ab042e5ee43"
     },
     "wof:country":"PE",
     "wof:geomhash":"567b40b18c437170b6da70e305672616",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209313033,
-    "wof:lastmodified":1566675279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vigayoc",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

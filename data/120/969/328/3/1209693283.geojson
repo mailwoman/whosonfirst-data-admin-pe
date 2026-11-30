@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.18533,-13.26501,-76.14533,-13.22501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695698296681: \"516b1d52-2ba2-46ed-b951-2ee46b8d14c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -91,7 +97,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6667308
+        "gn:id":6667308,
+        "ovtr:id":"516b1d52-2ba2-46ed-b951-2ee46b8d14c4"
     },
     "wof:country":"PE",
     "wof:geomhash":"f995f31ffebcb85eaf065523300fa891",
@@ -105,7 +112,7 @@
         }
     ],
     "wof:id":1209693283,
-    "wof:lastmodified":1566675543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buenavista",
     "wof:parent_id":1108694021,
     "wof:placetype":"locality",

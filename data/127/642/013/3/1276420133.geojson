@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.48228,-11.92633,-75.44228,-11.88633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857061893720: \"b1c6f6a7-36f9-47b7-b552-65a0dc8ed939\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6674567
+        "gn:id":6674567,
+        "ovtr:id":"b1c6f6a7-36f9-47b7-b552-65a0dc8ed939"
     },
     "wof:country":"PE",
     "wof:geomhash":"c7ccf82663f9f0a793563890910274d5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276420133,
-    "wof:lastmodified":1566674967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuracancha",
     "wof:parent_id":421188715,
     "wof:placetype":"locality",

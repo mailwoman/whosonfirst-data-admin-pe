@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.53314,-5.16288,-79.49314,-5.12288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458614517801: \"17e157f5-c865-4210-b622-c6fd22213638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3696463
+        "gn:id":3696463,
+        "ovtr:id":"17e157f5-c865-4210-b622-c6fd22213638"
     },
     "wof:country":"PE",
     "wof:geomhash":"bf4dceb9e1f53854d92811d194ebcef2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209880639,
-    "wof:lastmodified":1566675645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huancacarpa Bajo",
     "wof:parent_id":421192883,
     "wof:placetype":"locality",

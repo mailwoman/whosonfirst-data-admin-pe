@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.50003,-5.67053,-79.46003,-5.63053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388721569676: \"ceb89252-b148-49d8-ad8a-f54f6817584a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -76,7 +82,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762036
+        "gn:id":3762036,
+        "ovtr:id":"ceb89252-b148-49d8-ad8a-f54f6817584a"
     },
     "wof:country":"PE",
     "wof:geomhash":"2881b6d2fd0e67e76d6097619c9d4080",
@@ -90,7 +97,7 @@
         }
     ],
     "wof:id":1259843977,
-    "wof:lastmodified":1566677084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerba Buena",
     "wof:parent_id":421192883,
     "wof:placetype":"locality",

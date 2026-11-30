@@ -27,6 +27,12 @@
     "lbl:bbox":"-77.01556,-9.88473,-76.97556,-9.84473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106971868837: \"698a070d-3bb2-480b-8de6-ed6c1758e232\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6666156
+        "gn:id":6666156,
+        "ovtr:id":"698a070d-3bb2-480b-8de6-ed6c1758e232"
     },
     "wof:country":"PE",
     "wof:geomhash":"cfc44d73c79430f4323406645f6978a9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260176969,
-    "wof:lastmodified":1566675885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huansala",
     "wof:parent_id":1108694009,
     "wof:placetype":"locality",

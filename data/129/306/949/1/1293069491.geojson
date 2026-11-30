@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.91889,-17.70972,-69.87889,-17.66972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440407954369: \"55b96cb4-2ae1-4d57-b3e7-5a38e52d334f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944266
+        "gn:id":3944266,
+        "ovtr:id":"55b96cb4-2ae1-4d57-b3e7-5a38e52d334f"
     },
     "wof:country":"PE",
     "wof:geomhash":"473f64eee335a573fbfdbc94c1c8f4c3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293069491,
-    "wof:lastmodified":1566674570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charicahua",
     "wof:parent_id":421171961,
     "wof:placetype":"locality",

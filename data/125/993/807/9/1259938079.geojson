@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.56761,-17.49089,-70.52761,-17.45089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321906894954: \"d80d260e-be7a-4447-b65f-4d1c1a2c4e28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -82,7 +88,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3941385
+        "gn:id":3941385,
+        "ovtr:id":"d80d260e-be7a-4447-b65f-4d1c1a2c4e28"
     },
     "wof:country":"PE",
     "wof:geomhash":"f7c74f7f7d37571d221424e1585edfbb",
@@ -96,7 +103,7 @@
         }
     ],
     "wof:id":1259938079,
-    "wof:lastmodified":1566677180,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Cairo",
     "wof:parent_id":1108694029,
     "wof:placetype":"locality",

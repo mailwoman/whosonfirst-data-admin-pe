@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.15767,-13.87162,-72.11767,-13.83162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190314129911: \"0e4c4abf-059c-4da4-8bcb-67c645cfeafc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944710
+        "gn:id":3944710,
+        "ovtr:id":"0e4c4abf-059c-4da4-8bcb-67c645cfeafc"
     },
     "wof:country":"PE",
     "wof:geomhash":"0b4e4127b37970bab2a50b5238cd3577",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360292441,
-    "wof:lastmodified":1566676305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chacaro",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

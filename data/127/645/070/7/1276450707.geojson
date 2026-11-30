@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.0575,-8.59417,-78.0175,-8.55417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086982694780: \"cd5d3168-0f89-4872-b4f6-5f101aeaaece\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6368374
+        "gn:id":6368374,
+        "ovtr:id":"cd5d3168-0f89-4872-b4f6-5f101aeaaece"
     },
     "wof:country":"PE",
     "wof:geomhash":"67a3deccf1159e5e508a2cb70a6db478",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276450707,
-    "wof:lastmodified":1566674963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cobamires",
     "wof:parent_id":1108694011,
     "wof:placetype":"locality",

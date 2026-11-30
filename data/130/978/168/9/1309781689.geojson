@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.70067,-16.04549,-70.66067,-16.00549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567629482845: \"ec1e242f-7bc0-4726-b532-794242134b5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931027
+        "gn:id":3931027,
+        "ovtr:id":"ec1e242f-7bc0-4726-b532-794242134b5d"
     },
     "wof:country":"PE",
     "wof:geomhash":"fd4cb76911666fbd441bcbdae51a701d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309781689,
-    "wof:lastmodified":1566676400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quello Quello",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

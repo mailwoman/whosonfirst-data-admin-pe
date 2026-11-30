@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.81888,-11.43215,-75.77888,-11.39215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073366433427: \"385eb5a7-3e91-4986-b922-26632a32e0b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962052
+        "gn:id":3962052,
+        "ovtr:id":"385eb5a7-3e91-4986-b922-26632a32e0b7"
     },
     "wof:country":"PE",
     "wof:geomhash":"7ae663a9776bea4dab9b8d21398339c4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260059655,
-    "wof:lastmodified":1566675918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Queropuquio",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.99043,-14.05439,-69.95043,-14.01439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937873247129: \"80c95154-f51e-4a08-a02d-3c9b650d2437\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3965696
+        "gn:id":3965696,
+        "ovtr:id":"80c95154-f51e-4a08-a02d-3c9b650d2437"
     },
     "wof:country":"PE",
     "wof:geomhash":"e742597fe6dba2b3f3eebefc8fc47ac8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293757567,
-    "wof:lastmodified":1566674876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oje Pata",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

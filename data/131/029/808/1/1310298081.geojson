@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.38765,-13.35281,-74.34765,-13.31281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119258257500: \"44c54450-468c-4ea6-9830-b735c51e1d52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8669645
+        "gn:id":8669645,
+        "ovtr:id":"44c54450-468c-4ea6-9830-b735c51e1d52"
     },
     "wof:country":"PE",
     "wof:geomhash":"1d3fe5c946c9ffd146ae6f9715daba24",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310298081,
-    "wof:lastmodified":1566676120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mitapasamanan",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

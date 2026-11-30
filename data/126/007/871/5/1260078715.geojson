@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.55667,-13.90472,-74.51667,-13.86472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365484669234: \"c25396e2-6247-4f32-9fa9-5ad9cf0dcf1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6365710
+        "gn:id":6365710,
+        "ovtr:id":"c25396e2-6247-4f32-9fa9-5ad9cf0dcf1e"
     },
     "wof:country":"PE",
     "wof:geomhash":"33be00d75239a2d94a22222206083fdd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260078715,
-    "wof:lastmodified":1566675820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huacoto",
     "wof:parent_id":1108693939,
     "wof:placetype":"locality",

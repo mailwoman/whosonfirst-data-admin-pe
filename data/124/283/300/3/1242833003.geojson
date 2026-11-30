@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.92014,-14.44193,-69.88014,-14.40193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416413344935: \"70455da6-e6a2-4e29-a280-c130a7ae04bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3966229
+        "gn:id":3966229,
+        "ovtr:id":"70455da6-e6a2-4e29-a280-c130a7ae04bf"
     },
     "wof:country":"PE",
     "wof:geomhash":"8218e7e96a33df6ff43c067896e9b3f5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242833003,
-    "wof:lastmodified":1566676868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tojra Jocha",
     "wof:parent_id":1108693915,
     "wof:placetype":"locality",

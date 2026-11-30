@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.10815,-9.54467,-78.06815,-9.50467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173166790849: \"c58f8e1b-3af1-4f9e-9145-a17d8dc752b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3696752
+        "gn:id":3696752,
+        "ovtr:id":"c58f8e1b-3af1-4f9e-9145-a17d8dc752b8"
     },
     "wof:country":"PE",
     "wof:geomhash":"3806f8ed0cac57e06f11eab216c66e0d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276126417,
-    "wof:lastmodified":1566675157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacienda Condor Arma",
     "wof:parent_id":1108694019,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.1502,-10.06886,-77.1102,-10.02886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620855737164: \"197b69f8-50e3-4e3b-8cc6-f58f64fbe251\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6664637
+        "gn:id":6664637,
+        "ovtr:id":"197b69f8-50e3-4e3b-8cc6-f58f64fbe251"
     },
     "wof:country":"PE",
     "wof:geomhash":"d151ccc50f82e66b1f20627dbaceff78",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193145005,
-    "wof:lastmodified":1566675723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Racra Chaca",
     "wof:parent_id":1108694009,
     "wof:placetype":"locality",

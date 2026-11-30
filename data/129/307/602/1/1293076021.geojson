@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.59134,-10.41959,-76.55134,-10.37959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103019872336: \"e21c8768-2dc3-43d8-9493-05b7a6fd712c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947736
+        "gn:id":3947736,
+        "ovtr:id":"e21c8768-2dc3-43d8-9493-05b7a6fd712c"
     },
     "wof:country":"PE",
     "wof:geomhash":"766dcf79c6c661462900a56ca26d0c65",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293076021,
-    "wof:lastmodified":1566674502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andahuaylla",
     "wof:parent_id":1108693911,
     "wof:placetype":"locality",

@@ -13,6 +13,28 @@
     "lbl:bbox":"-77.19758,-9.59908,-77.15758,-9.55908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421187375 name=Chav\u00edn culture language=eng privateuse=variant: \"These rows name the pre-Columbian Chav\u00edn culture and the archaeological site, not the town.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421187375 name=Chavin-cultuur language=nld privateuse=preferred: \"These rows name the pre-Columbian Chav\u00edn culture and the archaeological site, not the town.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421187375 name=Kultura Chav\u00edn language=pol privateuse=preferred: \"These rows name the pre-Columbian Chav\u00edn culture and the archaeological site, not the town.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421187375 name=\u0427\u0430\u0432\u0438\u043d \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430 language=ukr privateuse=preferred: \"These rows name the pre-Columbian Chav\u00edn culture and the archaeological site, not the town.\"",
+            "property":"name:ukr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421187375 name=Sitio arqueol\u00f3gico de Chav\u00edn language=spa privateuse=variant: \"These rows name the pre-Columbian Chav\u00edn culture and the archaeological site, not the town.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,9 +59,6 @@
     ],
     "name:eng_x_preferred":[
         "Chav\u00edn de Huantar"
-    ],
-    "name:eng_x_variant":[
-        "Chav\u00edn culture"
     ],
     "name:eus_x_preferred":[
         "Chav\u00edn de Hu\u00e1ntar"
@@ -80,14 +99,8 @@
     "name:mya_x_preferred":[
         "\u1001\u103b\u102c\u1017\u1004\u103a \u1012\u1031 \u101f\u103d\u1019\u103a\u1038\u1010\u102c\u1038"
     ],
-    "name:nld_x_preferred":[
-        "Chavin-cultuur"
-    ],
     "name:nno_x_preferred":[
         "Chav\u00edn"
-    ],
-    "name:pol_x_preferred":[
-        "Kultura Chav\u00edn"
     ],
     "name:pol_x_variant":[
         "Chav\u00edn de Huantar"
@@ -104,17 +117,11 @@
     "name:spa_x_preferred":[
         "Chav\u00edn de Hu\u00e1ntar"
     ],
-    "name:spa_x_variant":[
-        "Sitio arqueol\u00f3gico de Chav\u00edn"
-    ],
     "name:srp_x_preferred":[
         "\u0427\u0430\u0432\u0438\u043d \u0434\u0435 \u0425\u0443\u0430\u043d\u0442\u0430\u0440"
     ],
     "name:swe_x_preferred":[
         "Chavin"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0427\u0430\u0432\u0438\u043d \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"
     ],
     "name:ukr_x_variant":[
         "\u0427\u0430\u0432\u0456\u043d-\u0434\u0435-\u0423\u0430\u043d\u0442\u0430\u0440"
@@ -175,7 +182,7 @@
         }
     ],
     "wof:id":421187375,
-    "wof:lastmodified":1690850444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chav\u00edn de Huantar",
     "wof:parent_id":421187851,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.72301,-15.68952,-69.68301,-15.64952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112131249933: \"f71a8a6d-2ff9-44c6-9284-342d74d99961\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3934120
+        "gn:id":3934120,
+        "ovtr:id":"f71a8a6d-2ff9-44c6-9284-342d74d99961"
     },
     "wof:country":"PE",
     "wof:geomhash":"6e0d890e752fe4b5e1100869f7cf63eb",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1259447093,
-    "wof:lastmodified":1566677243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocosuyo",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

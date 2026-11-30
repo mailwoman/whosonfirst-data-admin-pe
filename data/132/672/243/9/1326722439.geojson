@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.25561,-7.58743,-78.21561,-7.54743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544161165024: \"6f51b2a5-7a5b-491a-bc87-23dd2aa93618\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3695387
+        "gn:id":3695387,
+        "ovtr:id":"6f51b2a5-7a5b-491a-bc87-23dd2aa93618"
     },
     "wof:country":"PE",
     "wof:geomhash":"30ed5943b7e53d1148da305178a35509",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326722439,
-    "wof:lastmodified":1566673707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liclispampa",
     "wof:parent_id":1108694045,
     "wof:placetype":"locality",

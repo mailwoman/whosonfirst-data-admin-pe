@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.08801,-16.16655,-71.04801,-16.12655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495706361968: \"abcae5a3-5a69-46f2-93f3-4ee46f505ff5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939807
+        "gn:id":3939807,
+        "ovtr:id":"abcae5a3-5a69-46f2-93f3-4ee46f505ff5"
     },
     "wof:country":"PE",
     "wof:geomhash":"e66def24ea5a5bec5f32f755041d6a70",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293589043,
-    "wof:lastmodified":1566674726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huallane",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

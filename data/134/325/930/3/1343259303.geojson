@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.21056,-13.23083,-72.17056,-13.19083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082838992105: \"17181985-be6e-40ab-8df4-bbd768d0738d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6393705
+        "gn:id":6393705,
+        "ovtr:id":"17181985-be6e-40ab-8df4-bbd768d0738d"
     },
     "wof:country":"PE",
     "wof:geomhash":"49f720a3f868746128b23ad8b6b7cbaf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343259303,
-    "wof:lastmodified":1566674274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marcacocha",
     "wof:parent_id":421183001,
     "wof:placetype":"locality",

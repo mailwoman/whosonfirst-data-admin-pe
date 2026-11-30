@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.36457,-15.53308,-71.32457,-15.49308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998234367403: \"ff3143a9-7534-4286-8bea-ee2f51889b2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3951601
+        "gn:id":3951601,
+        "ovtr:id":"ff3143a9-7534-4286-8bea-ee2f51889b2c"
     },
     "wof:country":"PE",
     "wof:geomhash":"997ce23954ae9dff23227c5bbb548fa7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259583067,
-    "wof:lastmodified":1566677191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llullhuasilla",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

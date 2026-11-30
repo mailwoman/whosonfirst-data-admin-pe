@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.39049,-13.57643,-73.35049,-13.53643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238668869531: \"8294e4b5-10cb-41bc-ab6d-3eee998ac6f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308200
+        "gn:id":6308200,
+        "ovtr:id":"8294e4b5-10cb-41bc-ab6d-3eee998ac6f8"
     },
     "wof:country":"PE",
     "wof:geomhash":"a9394aaad65d041d33672b867f441533",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343662687,
-    "wof:lastmodified":1566674298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huarampampa",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

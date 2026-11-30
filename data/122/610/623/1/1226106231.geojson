@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.76422,-16.25673,-69.72422,-16.21673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331475035822: \"d09a62f5-a388-4e3e-b416-2312293aeb37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3940584
+        "gn:id":3940584,
+        "ovtr:id":"d09a62f5-a388-4e3e-b416-2312293aeb37"
     },
     "wof:country":"PE",
     "wof:geomhash":"843e1efb0ca0463ca0c4ae71c8cabaaf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226106231,
-    "wof:lastmodified":1566677330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hachacachi",
     "wof:parent_id":1108693919,
     "wof:placetype":"locality",

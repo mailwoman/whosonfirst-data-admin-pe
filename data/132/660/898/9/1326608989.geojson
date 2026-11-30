@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.76273,-7.81481,-77.72273,-7.77481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849623541645: \"3b983f8e-3a4b-4270-8d59-471d78f01992\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3743701
+        "gn:id":3743701,
+        "ovtr:id":"3b983f8e-3a4b-4270-8d59-471d78f01992"
     },
     "wof:country":"PE",
     "wof:geomhash":"d287d98b84749ccba237e32f3fe54054",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326608989,
-    "wof:lastmodified":1566673769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huaman Marca",
     "wof:parent_id":421177079,
     "wof:placetype":"locality",

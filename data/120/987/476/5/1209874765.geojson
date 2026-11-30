@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.90215,-13.92994,-69.86215,-13.88994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567851713630: \"84774366-4bcd-477a-856f-89e274752d85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11558885
+        "gn:id":11558885,
+        "ovtr:id":"84774366-4bcd-477a-856f-89e274752d85"
     },
     "wof:country":"PE",
     "wof:geomhash":"deb82bc6570c19b0f91f32cc0aa1e54f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209874765,
-    "wof:lastmodified":1566675588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umachiquini",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

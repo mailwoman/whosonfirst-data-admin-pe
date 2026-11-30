@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.59958,-14.88122,-73.55958,-14.84122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135494281274: \"c7b7a3ef-efd6-454b-9d31-73dec7da22f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926346
+        "gn:id":3926346,
+        "ovtr:id":"c7b7a3ef-efd6-454b-9d31-73dec7da22f7"
     },
     "wof:country":"PE",
     "wof:geomhash":"0cbd5a8d3e514a19ce36867fde67418d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293776993,
-    "wof:lastmodified":1566674619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vado Pata",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

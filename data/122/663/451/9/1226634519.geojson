@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.88881,-9.08721,-76.84881,-9.04721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977130543488: \"1f5ece78-2ddc-4b42-8814-45e44e109b47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6675691
+        "gn:id":6675691,
+        "ovtr:id":"1f5ece78-2ddc-4b42-8814-45e44e109b47"
     },
     "wof:country":"PE",
     "wof:geomhash":"e06237e9bdda7f580ebaba048657d1ec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226634519,
-    "wof:lastmodified":1566677606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ararayoc",
     "wof:parent_id":1108693925,
     "wof:placetype":"locality",

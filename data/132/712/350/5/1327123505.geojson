@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.67336,-12.83184,-74.63336,-12.79184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974107287244: \"288defeb-2be8-48a3-ad8f-558ea509e323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661978
+        "gn:id":8661978,
+        "ovtr:id":"288defeb-2be8-48a3-ad8f-558ea509e323"
     },
     "wof:country":"PE",
     "wof:geomhash":"1c1dd5d35cc737198d8e34de10e30fd9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327123505,
-    "wof:lastmodified":1566673842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rayanniyoc",
     "wof:parent_id":421183855,
     "wof:placetype":"locality",

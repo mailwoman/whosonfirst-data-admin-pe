@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.54641,-13.65631,-75.50641,-13.61631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304503412966: \"69bcf2f5-a283-4c52-970c-248523af3b43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947853
+        "gn:id":3947853,
+        "ovtr:id":"69bcf2f5-a283-4c52-970c-248523af3b43"
     },
     "wof:country":"PE",
     "wof:geomhash":"347fa1b151116c08430b69116a6d3c89",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276740397,
-    "wof:lastmodified":1566674976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ancaya Pampa",
     "wof:parent_id":421198071,
     "wof:placetype":"locality",

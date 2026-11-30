@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.84723,-9.76319,-76.80723,-9.72319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190350612023: \"dbc1a1c7-2957-4244-96de-cb6bc992394f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6665891
+        "gn:id":6665891,
+        "ovtr:id":"dbc1a1c7-2957-4244-96de-cb6bc992394f"
     },
     "wof:country":"PE",
     "wof:geomhash":"d90fc850d583118741b81d5cb61ded09",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326818805,
-    "wof:lastmodified":1566673717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambillo",
     "wof:parent_id":421176081,
     "wof:placetype":"locality",

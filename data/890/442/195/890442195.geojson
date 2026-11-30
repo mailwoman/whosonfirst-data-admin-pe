@@ -16,6 +16,20 @@
     "lbl:bbox":"-74.95895,-14.85098,-74.91895,-14.81098",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890442195 name=Placa de Nazca language=por privateuse=preferred: \"Placa de Nazca is the Nazca tectonic plate, P\u0142askowy\u017c Nazca is the Nazca plateau and Provincia de Nazca is the province, none of them the town.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890442195 name=P\u0142askowy\u017c Nazca language=pol privateuse=preferred: \"Placa de Nazca is the Nazca tectonic plate, P\u0142askowy\u017c Nazca is the Nazca plateau and Provincia de Nazca is the province, none of them the town.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890442195 name=Provincia de Nazca language=spa privateuse=preferred: \"Placa de Nazca is the Nazca tectonic plate, P\u0142askowy\u017c Nazca is the Nazca plateau and Provincia de Nazca is the province, none of them the town.\"",
+            "property":"name:spa_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -139,14 +153,8 @@
     "name:nob_x_preferred":[
         "Nazca"
     ],
-    "name:pol_x_preferred":[
-        "P\u0142askowy\u017c Nazca"
-    ],
     "name:pol_x_variant":[
         "Nazca"
-    ],
-    "name:por_x_preferred":[
-        "Placa de Nazca"
     ],
     "name:por_x_variant":[
         "Nazca"
@@ -165,9 +173,6 @@
     ],
     "name:slv_x_preferred":[
         "Nazca"
-    ],
-    "name:spa_x_preferred":[
-        "Provincia de Nazca"
     ],
     "name:spa_x_variant":[
         "Nasca",
@@ -331,7 +336,7 @@
         }
     ],
     "wof:id":890442195,
-    "wof:lastmodified":1690850497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazca",
     "wof:parent_id":421180077,
     "wof:placetype":"locality",

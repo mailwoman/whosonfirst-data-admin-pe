@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.26724,-4.83168,-80.22724,-4.79168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462627781587: \"aa061119-253d-44c3-8879-829a640cf511\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3754384
+        "gn:id":3754384,
+        "ovtr:id":"aa061119-253d-44c3-8879-829a640cf511"
     },
     "wof:country":"PE",
     "wof:geomhash":"cb2403c3881564dd86a40982a55ea449",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193096145,
-    "wof:lastmodified":1566675689,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco de Yarachi",
     "wof:parent_id":1108693975,
     "wof:placetype":"locality",

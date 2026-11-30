@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.08667,-13.83667,-74.04667,-13.79667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481170693289: \"97ece843-4827-4d8a-be3a-618179392cd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938895
+        "gn:id":3938895,
+        "ovtr:id":"97ece843-4827-4d8a-be3a-618179392cd0"
     },
     "wof:country":"PE",
     "wof:geomhash":"44b245e79c16c37e4abeb3b1830c9a42",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343862771,
-    "wof:lastmodified":1566674447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayllarhuaycco",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

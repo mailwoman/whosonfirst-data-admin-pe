@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.27212,-6.95237,-76.23212,-6.91237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8959811018185: \"4bfdc632-c624-4f27-b742-af1ab68a1de5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7545746
+        "gn:id":7545746,
+        "ovtr:id":"4bfdc632-c624-4f27-b742-af1ab68a1de5"
     },
     "wof:country":"PE",
     "wof:geomhash":"b6d34ccc9c9440d7f0bd051dfece43df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243423055,
-    "wof:lastmodified":1566676957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tingo de Ponasa",
     "wof:parent_id":1108693999,
     "wof:placetype":"locality",

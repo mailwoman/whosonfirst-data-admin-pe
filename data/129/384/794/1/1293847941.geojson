@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.15652,-16.63183,-69.11652,-16.59183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394501733661: \"99463324-2cf1-4228-8c2e-8877063a5164\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6310589
+        "gn:id":6310589,
+        "ovtr:id":"99463324-2cf1-4228-8c2e-8877063a5164"
     },
     "wof:country":"PE",
     "wof:geomhash":"d16d51597d7b8f3b3adca82627d3870d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293847941,
-    "wof:lastmodified":1566674630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calasane",
     "wof:parent_id":421186269,
     "wof:placetype":"locality",

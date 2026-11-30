@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.1064,-11.68311,-75.0664,-11.64311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164191638051: \"06f229be-bc4c-49e9-98a0-2552fbbb22d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6674894
+        "gn:id":6674894,
+        "ovtr:id":"06f229be-bc4c-49e9-98a0-2552fbbb22d0"
     },
     "wof:country":"PE",
     "wof:geomhash":"18641a4b7ad5f9da22030bc900794725",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1225821881,
-    "wof:lastmodified":1566677669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cachupa",
     "wof:parent_id":1108694035,
     "wof:placetype":"locality",

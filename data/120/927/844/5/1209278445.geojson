@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.6482,-16.01021,-69.6082,-15.97021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587881222195: \"97a8f499-7765-4e62-bc32-4a642f4ba10c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3939596
+        "gn:id":3939596,
+        "ovtr:id":"97a8f499-7765-4e62-bc32-4a642f4ba10c"
     },
     "wof:country":"PE",
     "wof:geomhash":"04318b1647141c7db58c408a40e57162",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209278445,
-    "wof:lastmodified":1566675577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huanascuyo",
     "wof:parent_id":421200651,
     "wof:placetype":"locality",

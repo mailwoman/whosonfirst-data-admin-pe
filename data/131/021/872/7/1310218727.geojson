@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.90528,-6.55898,-77.86528,-6.51898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242974946018: \"708a20f7-049e-4ee2-baa1-45239646edc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6379227
+        "gn:id":6379227,
+        "ovtr:id":"708a20f7-049e-4ee2-baa1-45239646edc1"
     },
     "wof:country":"PE",
     "wof:geomhash":"4ca39f40e53214e970f1010632711370",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310218727,
-    "wof:lastmodified":1566676155,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel de Lluvil",
     "wof:parent_id":421170663,
     "wof:placetype":"locality",

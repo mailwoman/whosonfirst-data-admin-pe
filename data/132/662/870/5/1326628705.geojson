@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.43667,-13.68667,-74.39667,-13.64667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867618068520: \"058978cd-59d6-4321-b9c3-014c464eb0c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945104
+        "gn:id":3945104,
+        "ovtr:id":"058978cd-59d6-4321-b9c3-014c464eb0c7"
     },
     "wof:country":"PE",
     "wof:geomhash":"af7b7f1403893594f547594a262992b5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326628705,
-    "wof:lastmodified":1566673982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccagrehuasi",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

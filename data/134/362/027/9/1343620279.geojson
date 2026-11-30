@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.73203,-15.94852,-69.69203,-15.90852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157947860000: \"764d72df-7805-4d03-bf41-31f6accde0b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3927531
+        "gn:id":3927531,
+        "ovtr:id":"764d72df-7805-4d03-bf41-31f6accde0b3"
     },
     "wof:country":"PE",
     "wof:geomhash":"b63d0b5a17b649b90787ee69cf2d4a02",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343620279,
-    "wof:lastmodified":1566674077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tililaca",
     "wof:parent_id":421200651,
     "wof:placetype":"locality",

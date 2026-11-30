@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.2957,-13.78658,-73.2557,-13.74658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465149590895: \"6a29c11d-2518-4b86-a814-01a93bf331aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6308841
+        "gn:id":6308841,
+        "ovtr:id":"6a29c11d-2518-4b86-a814-01a93bf331aa"
     },
     "wof:country":"PE",
     "wof:geomhash":"837ed80f68e193e86e0c2663c960add3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326530783,
-    "wof:lastmodified":1566673998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chumbao Pallca",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.07,-13.62,-74.03,-13.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997204895909: \"f63cee87-2c35-4b27-9de2-2469df527784\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936413
+        "gn:id":3936413,
+        "ovtr:id":"f63cee87-2c35-4b27-9de2-2469df527784"
     },
     "wof:country":"PE",
     "wof:geomhash":"ddf95d91592737ff3f0d662c7ceea463",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343357665,
-    "wof:lastmodified":1566674314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linderopata",
     "wof:parent_id":1108693943,
     "wof:placetype":"locality",

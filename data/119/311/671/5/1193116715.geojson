@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.10422,-11.61226,-74.06422,-11.57226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154996385883: \"7e86742b-0305-44a8-96ec-47cb1ca37448\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969551
+        "gn:id":3969551,
+        "ovtr:id":"7e86742b-0305-44a8-96ec-47cb1ca37448"
     },
     "wof:country":"PE",
     "wof:geomhash":"85139b0c69741b5a994c4abf6872f7a1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193116715,
-    "wof:lastmodified":1566675766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca Sanibeni",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

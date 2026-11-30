@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.64812,-13.29219,-75.60812,-13.25219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517992088579: \"b2dbb722-12aa-4142-b8f0-dd045eff56a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945969
+        "gn:id":3945969,
+        "ovtr:id":"b2dbb722-12aa-4142-b8f0-dd045eff56a8"
     },
     "wof:country":"PE",
     "wof:geomhash":"a9ddfb6192c05854b1da7981e2e15de4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343345399,
-    "wof:lastmodified":1566674344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camayocc",
     "wof:parent_id":1108693931,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.34925,-6.8617,-78.30925,-6.8217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929942978471: \"b274e66b-f24a-435c-948f-785df73d252e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3752877
+        "gn:id":3752877,
+        "ovtr:id":"b274e66b-f24a-435c-948f-785df73d252e"
     },
     "wof:country":"PE",
     "wof:geomhash":"64ecda2024ee8735f76ae9436c60f950",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209098137,
-    "wof:lastmodified":1566675273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Conicorque",
     "wof:parent_id":421183859,
     "wof:placetype":"locality",

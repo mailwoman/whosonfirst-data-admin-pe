@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.70372,-15.38269,-72.66372,-15.34269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182949077169: \"e768c24a-190f-4e8b-8e2d-78533d196639\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931547
+        "gn:id":3931547,
+        "ovtr:id":"e768c24a-190f-4e8b-8e2d-78533d196639"
     },
     "wof:country":"PE",
     "wof:geomhash":"d2b51908648cd7dd084e0c843cd0a2bc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225950019,
-    "wof:lastmodified":1566677289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pucyo-Cucho",
     "wof:parent_id":1108694027,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.65023,-13.2869,-73.61023,-13.2469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784595427340: \"b7ae1fad-f076-4b9f-a899-d2234b9cbb55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6400464
+        "gn:id":6400464,
+        "ovtr:id":"b7ae1fad-f076-4b9f-a899-d2234b9cbb55"
     },
     "wof:country":"PE",
     "wof:geomhash":"69e1d0277bb62ce938776a40e1c98ba4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209912639,
-    "wof:lastmodified":1566675313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatun Marco",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

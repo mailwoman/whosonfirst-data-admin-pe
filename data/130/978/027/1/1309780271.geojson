@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.99824,-5.22909,-79.95824,-5.18909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189475657506: \"38c03a4a-4cdc-4713-ab9e-ed429ac80920\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693471
+        "gn:id":3693471,
+        "ovtr:id":"38c03a4a-4cdc-4713-ab9e-ed429ac80920"
     },
     "wof:country":"PE",
     "wof:geomhash":"441d915dca1b241829bc85fa75dd7a48",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309780271,
-    "wof:lastmodified":1566676406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polvasal",
     "wof:parent_id":421188857,
     "wof:placetype":"locality",

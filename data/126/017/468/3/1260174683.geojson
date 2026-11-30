@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.22102,-13.45402,-74.18102,-13.41402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280864883210: \"d10c7039-c64c-44ff-9ae6-3edbd42a9599\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8672748
+        "gn:id":8672748,
+        "ovtr:id":"d10c7039-c64c-44ff-9ae6-3edbd42a9599"
     },
     "wof:country":"PE",
     "wof:geomhash":"b0f41cb48b007930f5fc8fbadc504518",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260174683,
-    "wof:lastmodified":1566675885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pariahuanta",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

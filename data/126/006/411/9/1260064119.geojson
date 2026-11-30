@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.55754,-12.95934,-74.51754,-12.91934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688620995631: \"22d9af92-2a10-46ff-a491-50c4fed35e8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8661322
+        "gn:id":8661322,
+        "ovtr:id":"22d9af92-2a10-46ff-a491-50c4fed35e8c"
     },
     "wof:country":"PE",
     "wof:geomhash":"336137e65c071c3ef119f67b00161acb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260064119,
-    "wof:lastmodified":1566675852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nunyaccasa",
     "wof:parent_id":421188721,
     "wof:placetype":"locality",

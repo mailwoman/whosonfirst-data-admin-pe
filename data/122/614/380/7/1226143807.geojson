@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.62252,-13.98883,-73.58252,-13.94883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836121313332: \"2595eb51-00e2-47c6-bf30-07b496200397\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6375058
+        "gn:id":6375058,
+        "ovtr:id":"2595eb51-00e2-47c6-bf30-07b496200397"
     },
     "wof:country":"PE",
     "wof:geomhash":"4c0df036cb00eff40fade7a36f0b3f00",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226143807,
-    "wof:lastmodified":1566677503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruz Ccasa",
     "wof:parent_id":421170339,
     "wof:placetype":"locality",

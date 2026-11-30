@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.07097,-13.97211,-73.03097,-13.93211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250816280770: \"55b88ff3-720a-47ae-b95f-7ee7568f7990\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6309308
+        "gn:id":6309308,
+        "ovtr:id":"55b88ff3-720a-47ae-b95f-7ee7568f7990"
     },
     "wof:country":"PE",
     "wof:geomhash":"071d65b37c403dd010dfb399fb9e8ba2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226443445,
-    "wof:lastmodified":1566677324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccochapampa",
     "wof:parent_id":421175161,
     "wof:placetype":"locality",

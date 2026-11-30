@@ -29,6 +29,12 @@
     "lbl:bbox":"-78.72,-7.02,-78.68,-6.98",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663402165545: \"37fc273e-e6ab-4c7c-a9ae-804c0e0449ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3698409
+        "gn:id":3698409,
+        "ovtr:id":"37fc273e-e6ab-4c7c-a9ae-804c0e0449ca"
     },
     "wof:country":"PE",
     "wof:geomhash":"3760bd7f7169711cad18feb6b0366e90",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343756833,
-    "wof:lastmodified":1566674441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaupi-loma",
     "wof:parent_id":1108693981,
     "wof:placetype":"locality",

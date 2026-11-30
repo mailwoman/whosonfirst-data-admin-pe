@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.47056,-14.13055,-75.43056,-14.09055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664932212459: \"ba460654-cb13-42ab-809f-6bf2fda21e04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3960064
+        "gn:id":3960064,
+        "ovtr:id":"ba460654-cb13-42ab-809f-6bf2fda21e04"
     },
     "wof:country":"PE",
     "wof:geomhash":"6b65b763d14d3400e3f4c14397af4713",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310085937,
-    "wof:lastmodified":1566676053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orongo Cucho",
     "wof:parent_id":421182363,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.82,-4.93667,-79.78,-4.89667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848929330358: \"4b936b69-9856-4d82-823d-e184a97e4295\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3693779
+        "gn:id":3693779,
+        "ovtr:id":"4b936b69-9856-4d82-823d-e184a97e4295"
     },
     "wof:country":"PE",
     "wof:geomhash":"7eb2b05dba600f68ef30cf69f72c2b6e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242833495,
-    "wof:lastmodified":1566676872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pechuquis",
     "wof:parent_id":421171561,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.26234,-9.85782,-76.22234,-9.81782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136864029463: \"d47268ff-0264-41bc-a86e-49a382d1c102\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6670023
+        "gn:id":6670023,
+        "ovtr:id":"d47268ff-0264-41bc-a86e-49a382d1c102"
     },
     "wof:country":"PE",
     "wof:geomhash":"6f9cb8ca90b3ec839c99200ab0f6d20f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225823655,
-    "wof:lastmodified":1566677666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huacracancha",
     "wof:parent_id":421185313,
     "wof:placetype":"locality",

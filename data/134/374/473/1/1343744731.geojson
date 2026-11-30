@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.84337,-12.88481,-75.80337,-12.84481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295200426781: \"46d7c9d6-e668-46fc-8206-1aa2b623829f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3959219
+        "gn:id":3959219,
+        "ovtr:id":"46d7c9d6-e668-46fc-8206-1aa2b623829f"
     },
     "wof:country":"PE",
     "wof:geomhash":"cf9a8d3219c61bb4760e09289430ba2f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343744731,
-    "wof:lastmodified":1566674428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruzpampa",
     "wof:parent_id":1108693955,
     "wof:placetype":"locality",

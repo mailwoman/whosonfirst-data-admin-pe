@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.42306,-14.19924,-71.38306,-14.15924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727797111041: \"27041277-74b2-4f64-bf34-51029e9a6439\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3953741
+        "gn:id":3953741,
+        "ovtr:id":"27041277-74b2-4f64-bf34-51029e9a6439"
     },
     "wof:country":"PE",
     "wof:geomhash":"6f7fd1c3cdc5a61d6955f3f2669e78a1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259473135,
-    "wof:lastmodified":1566677114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gilanaca",
     "wof:parent_id":421187843,
     "wof:placetype":"locality",

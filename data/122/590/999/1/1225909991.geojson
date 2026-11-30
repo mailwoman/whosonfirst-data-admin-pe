@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.02633,-17.36985,-70.98633,-17.32985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916487900908: \"4a23d536-7b49-47ec-a76e-9e2fef90fdbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926125
+        "gn:id":3926125,
+        "ovtr:id":"4a23d536-7b49-47ec-a76e-9e2fef90fdbf"
     },
     "wof:country":"PE",
     "wof:geomhash":"098b02091767bd774a40e475859fc390",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1225909991,
-    "wof:lastmodified":1566677482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villalobos",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

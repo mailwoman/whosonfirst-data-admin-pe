@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.84465,-11.0273,-75.80465,-10.9873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622169369692: \"fb729e39-5b16-407d-99cc-1fca954daebb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3958253
+        "gn:id":3958253,
+        "ovtr:id":"fb729e39-5b16-407d-99cc-1fca954daebb"
     },
     "wof:country":"PE",
     "wof:geomhash":"4660ab9e5665843886f8d1fd6d8c1ebd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259670657,
-    "wof:lastmodified":1566677185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quisuar",
     "wof:parent_id":421184147,
     "wof:placetype":"locality",

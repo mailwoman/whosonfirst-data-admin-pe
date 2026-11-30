@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.8965,-14.17652,-69.8565,-14.13652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491089584168: \"43095c3f-181c-42ba-840b-f8906374a3d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3965753
+        "gn:id":3965753,
+        "ovtr:id":"43095c3f-181c-42ba-840b-f8906374a3d1"
     },
     "wof:country":"PE",
     "wof:geomhash":"d2e8f1f81b3360e4081a73c413a32c7f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293553451,
-    "wof:lastmodified":1566674582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carapatico",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.34318,-12.58118,-76.30318,-12.54118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925062042007: \"4a304913-7cbc-43f6-83e2-4f63da6022f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3946091
+        "gn:id":3946091,
+        "ovtr:id":"4a304913-7cbc-43f6-83e2-4f63da6022f6"
     },
     "wof:country":"PE",
     "wof:geomhash":"e0fd2519d4976ba21f3ef6380a648812",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1225818007,
-    "wof:lastmodified":1566677474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Callanga",
     "wof:parent_id":1108693957,
     "wof:placetype":"locality",

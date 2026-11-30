@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.63486,-13.56147,-74.59486,-13.52147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441884363958: \"c58a537c-f1b9-41e6-a1d8-6096908634fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3926686
+        "gn:id":3926686,
+        "ovtr:id":"c58a537c-f1b9-41e6-a1d8-6096908634fd"
     },
     "wof:country":"PE",
     "wof:geomhash":"ce7ca9941e9b36848130cd6ba81049c0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293103189,
-    "wof:lastmodified":1566674854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uchulla",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.31115,-13.20807,-74.27115,-13.16807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582194772948: \"94758b00-94d6-4e87-b5c6-ffc67794da47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3925678
+        "gn:id":3925678,
+        "ovtr:id":"94758b00-94d6-4e87-b5c6-ffc67794da47"
     },
     "wof:country":"PE",
     "wof:geomhash":"6eb5e13cd8f42005936eade09c6e0279",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259782009,
-    "wof:lastmodified":1566677105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanayaco",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

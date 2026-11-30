@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.62361,-10.23917,-76.58361,-10.19917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700328481999: \"3bd7b8d8-e3f1-46dc-88ef-76656f7f11ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6403431
+        "gn:id":6403431,
+        "ovtr:id":"3bd7b8d8-e3f1-46dc-88ef-76656f7f11ab"
     },
     "wof:country":"PE",
     "wof:geomhash":"f2fd2d4af9e516175d46c3e1557e2e6b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344250727,
-    "wof:lastmodified":1566674143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orospuquio",
     "wof:parent_id":421181301,
     "wof:placetype":"locality",

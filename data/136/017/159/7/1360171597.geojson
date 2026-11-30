@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.92513,-11.74347,-75.88513,-11.70347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488359514943: \"f519af49-2e32-41a3-8f9c-28a7ae19dc0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938959
+        "gn:id":3938959,
+        "ovtr:id":"f519af49-2e32-41a3-8f9c-28a7ae19dc0e"
     },
     "wof:country":"PE",
     "wof:geomhash":"ca2399f4ed086fb7b642f3f5ddcc4647",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360171597,
-    "wof:lastmodified":1566676309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayhuay",
     "wof:parent_id":421182239,
     "wof:placetype":"locality",

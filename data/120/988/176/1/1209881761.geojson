@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.55431,-16.12083,-70.51431,-16.08083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638129138175: \"36990478-89bc-4c9a-ad47-de3f5d7452fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932836
+        "gn:id":3932836,
+        "ovtr:id":"36990478-89bc-4c9a-ad47-de3f5d7452fe"
     },
     "wof:country":"PE",
     "wof:geomhash":"480469df71ccbb72e99fcde92831aac6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209881761,
-    "wof:lastmodified":1566675650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pascaymayo",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

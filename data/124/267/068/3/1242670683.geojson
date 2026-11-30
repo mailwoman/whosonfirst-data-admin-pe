@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.27875,-13.09398,-74.23875,-13.05398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119978443403: \"d5a85070-0dc5-46ae-8a1b-8a9bc19d48a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8670083
+        "gn:id":8670083,
+        "ovtr:id":"d5a85070-0dc5-46ae-8a1b-8a9bc19d48a1"
     },
     "wof:country":"PE",
     "wof:geomhash":"9723362e2e78f6ff254737454fc598f4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242670683,
-    "wof:lastmodified":1566676717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinpapata",
     "wof:parent_id":421185311,
     "wof:placetype":"locality",

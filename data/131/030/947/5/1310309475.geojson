@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.99472,-13.62613,-73.95472,-13.58613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636192848479: \"08f71b66-80b7-415a-bb50-e7c5781d7d4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6374364
+        "gn:id":6374364,
+        "ovtr:id":"08f71b66-80b7-415a-bb50-e7c5781d7d4a"
     },
     "wof:country":"PE",
     "wof:geomhash":"aba945c31088e52f94b42509962ecf8c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310309475,
-    "wof:lastmodified":1566676048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccachubamba",
     "wof:parent_id":1108693943,
     "wof:placetype":"locality",

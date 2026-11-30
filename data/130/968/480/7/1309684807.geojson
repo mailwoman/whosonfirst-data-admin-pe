@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.58208,-11.09719,-77.54208,-11.05719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123006486876: \"c2703831-003b-4b3c-996e-da5e5878c04a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969992
+        "gn:id":3969992,
+        "ovtr:id":"c2703831-003b-4b3c-996e-da5e5878c04a"
     },
     "wof:country":"PE",
     "wof:geomhash":"eb4bb69704a402c7eb2de36793bea188",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309684807,
-    "wof:lastmodified":1566676425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayabal",
     "wof:parent_id":1108693961,
     "wof:placetype":"locality",

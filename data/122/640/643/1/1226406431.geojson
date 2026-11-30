@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.75461,-14.03256,-69.71461,-13.99256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114772107612: \"f25619c6-b728-4d4c-9fc6-6c5f29843521\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3965635
+        "gn:id":3965635,
+        "ovtr:id":"f25619c6-b728-4d4c-9fc6-6c5f29843521"
     },
     "wof:country":"PE",
     "wof:geomhash":"a8c7acf2ac04d75b847f06261a8ea9df",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226406431,
-    "wof:lastmodified":1566677540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pata Quitun",
     "wof:parent_id":421183857,
     "wof:placetype":"locality",

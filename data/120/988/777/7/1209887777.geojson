@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.30947,-3.10124,-75.26947,-3.06124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214807841821: \"6e3459e9-9431-4d89-8b24-2bdf333aaf2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3752472
+        "gn:id":3752472,
+        "ovtr:id":"6e3459e9-9431-4d89-8b24-2bdf333aaf2d"
     },
     "wof:country":"PE",
     "wof:geomhash":"f5610c3f43d079da2601f53606d3b561",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209887777,
-    "wof:lastmodified":1566675647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampahermosa",
     "wof:parent_id":421175173,
     "wof:placetype":"locality",

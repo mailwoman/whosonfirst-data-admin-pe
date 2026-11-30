@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.48983,-4.56841,-80.44983,-4.52841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889042964934: \"9a5fe3d4-ee5c-4fde-ab01-365b89439abe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3754774
+        "gn:id":3754774,
+        "ovtr:id":"9a5fe3d4-ee5c-4fde-ab01-365b89439abe"
     },
     "wof:country":"PE",
     "wof:geomhash":"3fbe7c702559be08f5b9c9e00e730cee",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276941829,
-    "wof:lastmodified":1566675037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Linderos",
     "wof:parent_id":1108693969,
     "wof:placetype":"locality",

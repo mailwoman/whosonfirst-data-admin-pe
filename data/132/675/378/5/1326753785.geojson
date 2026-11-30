@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.17833,-15.64611,-71.13833,-15.60611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447294077772: \"17a098d3-dd2f-4de0-bb99-b9d926a5ea06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3951645
+        "gn:id":3951645,
+        "ovtr:id":"17a098d3-dd2f-4de0-bb99-b9d926a5ea06"
     },
     "wof:country":"PE",
     "wof:geomhash":"b33e2395d89132d5a9620a6d6161b14c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326753785,
-    "wof:lastmodified":1566673715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canllutana",
     "wof:parent_id":421193379,
     "wof:placetype":"locality",

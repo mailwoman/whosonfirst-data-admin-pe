@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.89586,-16.4724,-71.85586,-16.4324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167999753632: \"2be2637a-fa28-4443-9a0e-6ba2fb085058\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6660232
+        "gn:id":6660232,
+        "ovtr:id":"2be2637a-fa28-4443-9a0e-6ba2fb085058"
     },
     "wof:country":"PE",
     "wof:geomhash":"1375683a06a24aca552cd78ee1b06a0d",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1293807239,
-    "wof:lastmodified":1566674830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonzalez",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

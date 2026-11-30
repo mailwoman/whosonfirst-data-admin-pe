@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.96255,-11.57067,-75.92255,-11.53067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648268847532: \"d5af0ce6-e80b-4d9c-8b0a-e061384e3998\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6671381
+        "gn:id":6671381,
+        "ovtr:id":"d5af0ce6-e80b-4d9c-8b0a-e061384e3998"
     },
     "wof:country":"PE",
     "wof:geomhash":"8c0dd3e18c15f01843f4f436ef2fe532",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209401697,
-    "wof:lastmodified":1566675423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Rosa de Saco",
     "wof:parent_id":421182239,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.26042,-6.78482,-78.22042,-6.74482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586924663257: \"c5e13bf6-76bc-476f-94f4-e5748e5f0218\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3752107
+        "gn:id":3752107,
+        "ovtr:id":"c5e13bf6-76bc-476f-94f4-e5748e5f0218"
     },
     "wof:country":"PE",
     "wof:geomhash":"851aa6f33ea59bdd4a2348026a4637f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209737129,
-    "wof:lastmodified":1566675593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rosa Pata",
     "wof:parent_id":421183859,
     "wof:placetype":"locality",

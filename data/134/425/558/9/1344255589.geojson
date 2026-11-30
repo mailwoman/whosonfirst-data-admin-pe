@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.82054,-15.27262,-73.78054,-15.23262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906854785625: \"df639a97-a794-423e-b258-47ec368686d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11008828
+        "gn:id":11008828,
+        "ovtr:id":"df639a97-a794-423e-b258-47ec368686d1"
     },
     "wof:country":"PE",
     "wof:geomhash":"24612e09678bff87addd29e131970e4c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344255589,
-    "wof:lastmodified":1566674139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuraccloma",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

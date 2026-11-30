@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.01537,-12.27675,-74.97537,-12.23675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932038854708: \"74fa877e-bcfb-432a-8e4b-5088e81875e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8663569
+        "gn:id":8663569,
+        "ovtr:id":"74fa877e-bcfb-432a-8e4b-5088e81875e2"
     },
     "wof:country":"PE",
     "wof:geomhash":"c95ff95326fc3296e552e4b17c3c9a45",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343758439,
-    "wof:lastmodified":1566674438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Churampe",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

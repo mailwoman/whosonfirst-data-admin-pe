@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.28714,-14.56238,-74.24714,-14.52238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968989251927: \"ad36c3f1-7d35-4106-968d-b66c62da6dd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3944925
+        "gn:id":3944925,
+        "ovtr:id":"ad36c3f1-7d35-4106-968d-b66c62da6dd6"
     },
     "wof:country":"PE",
     "wof:geomhash":"9f912884f77021f10a38b2130e8944d9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343357671,
-    "wof:lastmodified":1566674313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccontac",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

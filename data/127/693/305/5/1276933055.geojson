@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.28861,-6.11083,-77.24861,-6.07083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852124660391: \"ef0a77ec-f88c-4db7-8881-993d773ff353\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6389166
+        "gn:id":6389166,
+        "ovtr:id":"ef0a77ec-f88c-4db7-8881-993d773ff353"
     },
     "wof:country":"PE",
     "wof:geomhash":"ba5901c65e3b0e3288367af9c474ad6d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276933055,
-    "wof:lastmodified":1566675043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naciente de Rio Negro",
     "wof:parent_id":421194089,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.36162,-3.82871,-73.32162,-3.78871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041612964509: \"37ae208a-6312-4680-b960-79295305d795\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3827805
+        "gn:id":3827805,
+        "ovtr:id":"37ae208a-6312-4680-b960-79295305d795"
     },
     "wof:country":"PE",
     "wof:geomhash":"ab0c81b52b7151f5d6b480c0c782131b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326601627,
-    "wof:lastmodified":1566673764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Tomas",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.23917,-11.90278,-74.19917,-11.86278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422423658300: \"44e8ba3f-0a37-4c44-a26d-ef50dac19744\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969518
+        "gn:id":3969518,
+        "ovtr:id":"44e8ba3f-0a37-4c44-a26d-ef50dac19744"
     },
     "wof:country":"PE",
     "wof:geomhash":"801ea58a1b0888adf76ee815a2cbad94",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310085215,
-    "wof:lastmodified":1566676055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alto Tincabeni",
     "wof:parent_id":421203221,
     "wof:placetype":"locality",

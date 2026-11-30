@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.64391,-16.16421,-70.60391,-16.12421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114216586980: \"57e78ac6-a409-43fb-ae76-0f5acce0f229\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938132
+        "gn:id":3938132,
+        "ovtr:id":"57e78ac6-a409-43fb-ae76-0f5acce0f229"
     },
     "wof:country":"PE",
     "wof:geomhash":"9ca67e400b36983288efd15d131d84b2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226104689,
-    "wof:lastmodified":1566677331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isquirpa",
     "wof:parent_id":421171959,
     "wof:placetype":"locality",

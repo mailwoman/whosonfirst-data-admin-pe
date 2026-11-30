@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.25963,-15.41647,-74.21963,-15.37647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004469721560: \"759b781a-87eb-480c-a208-e17989e284c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945650
+        "gn:id":3945650,
+        "ovtr:id":"759b781a-87eb-480c-a208-e17989e284c5"
     },
     "wof:country":"PE",
     "wof:geomhash":"ccd801e4044bb1aef060f7e0450fb981",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259488963,
-    "wof:lastmodified":1566677068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capillayoj",
     "wof:parent_id":1108693937,
     "wof:placetype":"locality",

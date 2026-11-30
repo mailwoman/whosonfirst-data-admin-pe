@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.76376,-11.43621,-75.72376,-11.39621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284121294846: \"411b5699-13ee-4b74-addd-2f7a5a961fbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3962111
+        "gn:id":3962111,
+        "ovtr:id":"411b5699-13ee-4b74-addd-2f7a5a961fbc"
     },
     "wof:country":"PE",
     "wof:geomhash":"cb5cf74f9873ff4fe6b0c1ed6fd0dca2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343641029,
-    "wof:lastmodified":1566674127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuchupampa",
     "wof:parent_id":421170675,
     "wof:placetype":"locality",

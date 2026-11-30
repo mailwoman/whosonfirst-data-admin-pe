@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.60333,-13.57,-74.56333,-13.53",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261436718486: \"b0755e63-ddbd-4c70-8c95-bd0c9da037fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945307
+        "gn:id":3945307,
+        "ovtr:id":"b0755e63-ddbd-4c70-8c95-bd0c9da037fa"
     },
     "wof:country":"PE",
     "wof:geomhash":"2d2e0bf4da7b247ac78b256ad1a36cad",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209110547,
-    "wof:lastmodified":1566675557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casapampa",
     "wof:parent_id":1108693941,
     "wof:placetype":"locality",

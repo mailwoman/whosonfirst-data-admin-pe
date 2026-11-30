@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.32,-14.00806,-72.28,-13.96806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211913988454: \"e050de3c-ccbb-4095-ac1e-0b84fad7a3bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945334
+        "gn:id":3945334,
+        "ovtr:id":"e050de3c-ccbb-4095-ac1e-0b84fad7a3bb"
     },
     "wof:country":"PE",
     "wof:geomhash":"8643c5439c72001c51a6b75602311fa2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209522323,
-    "wof:lastmodified":1566675367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casacancha",
     "wof:parent_id":1108693907,
     "wof:placetype":"locality",

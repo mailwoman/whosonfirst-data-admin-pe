@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.0322,-17.37599,-70.9922,-17.33599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832666901778: \"ce1288e8-3d4f-4fb2-aebc-da72fefa2d06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3930293
+        "gn:id":3930293,
+        "ovtr:id":"ce1288e8-3d4f-4fb2-aebc-da72fefa2d06"
     },
     "wof:country":"PE",
     "wof:geomhash":"f40942d4bd8eab46bbe8498795ed4207",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310666379,
-    "wof:lastmodified":1566676162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodriguez Piedra",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

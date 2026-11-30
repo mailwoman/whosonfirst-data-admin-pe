@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.06674,-13.34377,-72.02674,-13.30377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640147738353: \"a068a9a2-fb9f-4076-b645-4ccce89176da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3938865
+        "gn:id":3938865,
+        "ovtr:id":"a068a9a2-fb9f-4076-b645-4ccce89176da"
     },
     "wof:country":"PE",
     "wof:geomhash":"11b34156ac969c5e0ab0f3ba5e343a11",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209411863,
-    "wof:lastmodified":1566675415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayocari",
     "wof:parent_id":421183001,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.01321,-9.13106,-76.97321,-9.09106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767539078033: \"0343ad71-2f8b-4d29-a984-7af2297978f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6675707
+        "gn:id":6675707,
+        "ovtr:id":"0343ad71-2f8b-4d29-a984-7af2297978f3"
     },
     "wof:country":"PE",
     "wof:geomhash":"afb66286d4b4a57c332aaacc733e84a4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243080227,
-    "wof:lastmodified":1566676616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cocabamba",
     "wof:parent_id":1108694017,
     "wof:placetype":"locality",

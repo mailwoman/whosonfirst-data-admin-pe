@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.69669,-9.85841,-76.65669,-9.81841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668050316818: \"1e3dc4ac-65c2-4cb9-ade7-a02224483e98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6666106
+        "gn:id":6666106,
+        "ovtr:id":"1e3dc4ac-65c2-4cb9-ade7-a02224483e98"
     },
     "wof:country":"PE",
     "wof:geomhash":"e431aedf3d0e399e67557d3a9246c817",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309900825,
-    "wof:lastmodified":1566676369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huallpayunca",
     "wof:parent_id":421194939,
     "wof:placetype":"locality",

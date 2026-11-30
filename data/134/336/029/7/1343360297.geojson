@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.28861,-14.1525,-73.24861,-14.1125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575278716693: \"9205142c-f6db-4b5d-b3ee-dfea2bbc05bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3948878
+        "gn:id":3948878,
+        "ovtr:id":"9205142c-f6db-4b5d-b3ee-dfea2bbc05bf"
     },
     "wof:country":"PE",
     "wof:geomhash":"bb7a1171742a20bc84b3d5ae55f16ad6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343360297,
-    "wof:lastmodified":1566674063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huayllo",
     "wof:parent_id":421175161,
     "wof:placetype":"locality",

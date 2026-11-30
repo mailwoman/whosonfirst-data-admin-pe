@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.48667,-13.77,-74.44667,-13.73",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099041439781: \"49e37346-7d04-4f93-b40b-78a67d851b42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3945019
+        "gn:id":3945019,
+        "ovtr:id":"49e37346-7d04-4f93-b40b-78a67d851b42"
     },
     "wof:country":"PE",
     "wof:geomhash":"5655d4145e64e636bc78b9314c96aae8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276332751,
-    "wof:lastmodified":1566675012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ccatunmachay",
     "wof:parent_id":1108693945,
     "wof:placetype":"locality",

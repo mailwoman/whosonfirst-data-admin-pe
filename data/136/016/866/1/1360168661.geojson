@@ -27,6 +27,12 @@
     "lbl:bbox":"-74.77556,-13.95611,-74.73556,-13.91611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270124426158: \"12e0911a-3c17-4d0b-8044-7eeb794f6ce6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6365669
+        "gn:id":6365669,
+        "ovtr:id":"12e0911a-3c17-4d0b-8044-7eeb794f6ce6"
     },
     "wof:country":"PE",
     "wof:geomhash":"37794696aeb63038eeba477c772f7807",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360168661,
-    "wof:lastmodified":1566676297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruvaccancha",
     "wof:parent_id":1108693939,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.61157,-17.01657,-70.57157,-16.97657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759971267014: \"882cb9bc-307d-4d06-a7b8-2aec5a4b1303\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3947263
+        "gn:id":3947263,
+        "ovtr:id":"882cb9bc-307d-4d06-a7b8-2aec5a4b1303"
     },
     "wof:country":"PE",
     "wof:geomhash":"549dbab98f335cb3216b2652443a6a36",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226020605,
-    "wof:lastmodified":1566677407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arundaya",
     "wof:parent_id":421193431,
     "wof:placetype":"locality",

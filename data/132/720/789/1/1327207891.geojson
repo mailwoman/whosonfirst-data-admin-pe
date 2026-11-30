@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.22779,-16.48852,-69.18779,-16.44852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024076310107: \"5da33b3e-cce1-4c49-aa54-a01fe000322f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3937937
+        "gn:id":3937937,
+        "ovtr:id":"5da33b3e-cce1-4c49-aa54-a01fe000322f"
     },
     "wof:country":"PE",
     "wof:geomhash":"6a31cf4fe8f125c44c7415ef21ed6b3e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327207891,
-    "wof:lastmodified":1566674058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jancopoto",
     "wof:parent_id":421186269,
     "wof:placetype":"locality",

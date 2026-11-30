@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.93451,-12.42859,-74.89451,-12.38859",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063146048220: \"7cb2b73d-3708-4e41-9dbd-5d23788adabb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664086
+        "gn:id":8664086,
+        "ovtr:id":"7cb2b73d-3708-4e41-9dbd-5d23788adabb"
     },
     "wof:country":"PE",
     "wof:geomhash":"49b34d10e99db3743628d44ae918414e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243548753,
-    "wof:lastmodified":1566676596,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Vicente de Oyqui",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",

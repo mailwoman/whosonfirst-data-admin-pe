@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.9687,-12.01912,-74.9287,-11.97912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299479523005: \"a20abe1a-6c1e-4855-bacc-54d0f864c034\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6307270
+        "gn:id":6307270,
+        "ovtr:id":"a20abe1a-6c1e-4855-bacc-54d0f864c034"
     },
     "wof:country":"PE",
     "wof:geomhash":"2e3bbb1a5b04521a92e6b00d68f8dc32",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276954981,
-    "wof:lastmodified":1566675065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palta Rumi",
     "wof:parent_id":1108694037,
     "wof:placetype":"locality",

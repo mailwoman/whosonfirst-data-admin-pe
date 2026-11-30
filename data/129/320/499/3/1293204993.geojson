@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.7318,-12.69478,-73.6918,-12.65478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695645537182: \"ae6d82e5-1d2e-4c5a-9d24-22fac9f23d88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3935759
+        "gn:id":3935759,
+        "ovtr:id":"ae6d82e5-1d2e-4c5a-9d24-22fac9f23d88"
     },
     "wof:country":"PE",
     "wof:geomhash":"6965968e25f6accda4b36dcafc37545f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293204993,
-    "wof:lastmodified":1566674785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luisiana",
     "wof:parent_id":421202681,
     "wof:placetype":"locality",

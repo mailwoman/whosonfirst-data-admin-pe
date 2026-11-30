@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.5642,-10.88255,-77.5242,-10.84255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859968093289: \"bc88917f-cbbb-41d8-8a6d-5504f876954e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3936285
+        "gn:id":3936285,
+        "ovtr:id":"bc88917f-cbbb-41d8-8a6d-5504f876954e"
     },
     "wof:country":"PE",
     "wof:geomhash":"690221e62b7725e7f97b04be04540d8c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209186827,
-    "wof:lastmodified":1566675584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llama Huaca",
     "wof:parent_id":1108693959,
     "wof:placetype":"locality",

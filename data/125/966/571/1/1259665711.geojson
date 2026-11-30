@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.33265,-3.80018,-73.29265,-3.76018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095298001523: \"a9fb2d22-2883-4874-9dd5-4452ea12f972\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3827832
+        "gn:id":3827832,
+        "ovtr:id":"a9fb2d22-2883-4874-9dd5-4452ea12f972"
     },
     "wof:country":"PE",
     "wof:geomhash":"3783d295beca08cb9401365b952196a3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259665711,
-    "wof:lastmodified":1566677165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumo Cocha",
     "wof:parent_id":421182241,
     "wof:placetype":"locality",

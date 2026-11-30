@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.01077,-16.12629,-70.97077,-16.08629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758486198845: \"cd406a53-59b8-408d-a7b4-bec2baa09530\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3932698
+        "gn:id":3932698,
+        "ovtr:id":"cd406a53-59b8-408d-a7b4-bec2baa09530"
     },
     "wof:country":"PE",
     "wof:geomhash":"ef4a61a63ea462de2bd7d81fdc913c63",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343566927,
-    "wof:lastmodified":1566674317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patimayo",
     "wof:parent_id":421198069,
     "wof:placetype":"locality",

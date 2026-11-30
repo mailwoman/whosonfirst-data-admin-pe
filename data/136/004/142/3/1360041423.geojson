@@ -28,6 +28,12 @@
     "lbl:bbox":"-69.74586,-17.36816,-69.70586,-17.32816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356988885495: \"dc829ebf-83cf-4d9c-a23b-49119da49fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3948288
+        "gn:id":3948288,
+        "ovtr:id":"dc829ebf-83cf-4d9c-a23b-49119da49fea"
     },
     "wof:country":"PE",
     "wof:geomhash":"33a4675b8487dd02675c7cd9ab7a4381",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360041423,
-    "wof:lastmodified":1566676336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aichuta Grande",
     "wof:parent_id":1108694033,
     "wof:placetype":"locality",

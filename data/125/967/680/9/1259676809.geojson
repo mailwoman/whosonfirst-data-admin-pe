@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.88079,-14.58313,-74.84079,-14.54313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680358597048: \"60d5898c-b64e-47a4-ab3a-95d95dd40673\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3931402
+        "gn:id":3931402,
+        "ovtr:id":"60d5898c-b64e-47a4-ab3a-95d95dd40673"
     },
     "wof:country":"PE",
     "wof:geomhash":"cc078819d3a4d13eaf65edb3b0495418",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259676809,
-    "wof:lastmodified":1566677184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pullullo",
     "wof:parent_id":421193433,
     "wof:placetype":"locality",

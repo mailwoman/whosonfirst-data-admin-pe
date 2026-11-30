@@ -28,6 +28,12 @@
     "lbl:bbox":"-74.63606,-12.08678,-74.59606,-12.04678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384414005514: \"adfe1b0f-cb3b-4a30-8105-7d3d9b45101e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664941
+        "gn:id":8664941,
+        "ovtr:id":"adfe1b0f-cb3b-4a30-8105-7d3d9b45101e"
     },
     "wof:country":"PE",
     "wof:geomhash":"880d876874d31811436f34c5d97334ef",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343444987,
-    "wof:lastmodified":1566674457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colpapampa",
     "wof:parent_id":421170673,
     "wof:placetype":"locality",
